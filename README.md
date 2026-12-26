@@ -1,5 +1,9 @@
 # 游园：修缮志 · 苏州园林
 
+## 导出 Windows 试玩版
+
+从菜单 Garden 选择「构建 Windows 演示版」，在空目录中保存 GardenWalk.exe。参见 [换机与构建](PORTABILITY.md)。
+
 在园林中游览、拍摄和修缮，透过窗洞取景，完成牌匾、石景和书斋等互动。
 
 [下载与试玩](https://github.com/HECAI200510/Suzhou-Garden/releases/tag/snapshot-2026-12-25) · [换机与维护](PORTABILITY.md) · [全部项目](https://github.com/HECAI200510/Game-Projects)

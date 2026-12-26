@@ -61,3 +61,7 @@ cd Suzhou-Garden
 SHA256SUMS.txt 对应同版本的发布附件。可以用 PowerShell 的 `Get-FileHash -Algorithm SHA256 -LiteralPath 文件名` 核对下载结果。完整清单也保存在 [releases.json](Portability/releases.json)。
 
 仓库只对已授权的账号可见。它记录的是 `snapshot-2026-12-25` 这一版。依赖缓存、个人密钥、签名私钥、游戏存档和临时测试现场保留在本机。历史文档中的旧盘符按新电脑位置调整。对外分发含第三方元素的文件前，请核对各自的授权范围。
+
+## Windows x64 复现
+
+用 Unity 2022.3.62f3 打开 RecoveredGarden/ExportedProject，等待导入完成。交互构建请从 Garden 菜单选空目录。命令行请在空的输出目录中指定 GARDEN_PROJECT_BUILD 环境变量为完整的 .exe 路径，然后使用 -batchmode -quit -buildTarget Win64 -executeMethod AtelierGardenPlayer.Build。未指定时写入工程上级的 Player/GardenWalk.exe。目录非空时会拒绝写入。构建使用 Assets/Scenes/level0.unity 作为入口，发布时保留同目录依赖。
