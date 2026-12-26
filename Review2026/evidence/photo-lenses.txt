@@ -1,0 +1,9 @@
+louchuang Window lens (-5.97, 1.24, -2.10) (3.55, 2.16, 0.36) trigger=True
+kuangjing 凤尾竹盆栽 (1) (-2.52, 1.61, -76.44) (0.64, 0.90, 0.56) trigger=True
+zhaobi_full xiufu (2.35, 0.42, 7.96) (2.37, 2.31, 0.30) trigger=False
+jiejing GameObject (1.20, 15.32, -113.77) (11.10, 15.96, 1.65) trigger=True
+loujing rigui (-2.50, 1.77, -99.26) (1.50, 1.81, 1.50) trigger=True
+duijing_ting d9a1112e255940e18048e9f851dcab9a (2.30, 2.44, -24.89) (2.20, 1.50, 2.18) trigger=False
+louchuang 瓦 (5) (-4.11, 1.33, 0.55) (3.72, 3.08, 1.27) trigger=False
+zhaobi_full 完好2  (2.35, 1.00, 7.93) (2.42, 1.79, 0.61) trigger=False
+kuangjing 凤尾竹 (1) (-1.25, 3.10, -89.48) (3.30, 3.70, 1.10) trigger=True

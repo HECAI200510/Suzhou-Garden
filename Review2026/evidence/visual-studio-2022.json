@@ -1,0 +1,23 @@
+{
+  "checkedUtc": "2026-12-24T20:26:33.0908690Z",
+  "installedEditor": "2022.3.62f3\tx86_64\tC:\\Program Files\\Unity\\Hub\\Editor\\2022.3.62f3\\Editor\\Unity.exe\tfalse\tAndroid Build Support, Android SDK & NDK Tools, Documentation, 简体中文",
+  "hubListModule": "visualstudio\tMicrosoft Visual Studio Community 2022\tDev tools\t已安装\t1.58 GB\t1.59 GB",
+  "vswhereRequires": [
+    "Microsoft.VisualStudio.Workload.ManagedGame",
+    "Microsoft.VisualStudio.Component.Unity"
+  ],
+  "visualStudio": {
+    "installationVersion": "17.14.37411.7",
+    "installationPath": "C:\\Program Files\\Microsoft Visual Studio\\2022\\Community",
+    "isComplete": true,
+    "isLaunchable": true,
+    "isRebootRequired": false
+  },
+  "unity": [
+    "GARDEN_VS_SELECTION already_selected",
+    "GARDEN_VS_OK 2022 Microsoft.Unity.VisualStudio.Editor.VisualStudioEditor project=ExportedProject.sln",
+    "GARDEN_VS_DEFAULT Microsoft.Unity.VisualStudio.Editor.VisualStudioEditor True"
+  ],
+  "projectAdapter": "2.0.22",
+  "buildLog": "../Maintenance/vs-final.log"
+}

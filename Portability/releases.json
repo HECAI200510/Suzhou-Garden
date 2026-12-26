@@ -1,0 +1,45 @@
+{
+  "project": "Suzhou-Garden",
+  "tag": "snapshot-2026-12-25",
+  "assets": [
+    {
+      "name": "Garden-Showcase.zip",
+      "label": "六景离线影册 · 30 张实机截图与操作路线",
+      "role": "screenshots",
+      "bytes": 64579741,
+      "sha256": "e17c9f35b6775b01a1f459d3f3a4848caae264d558c5d3839f56b7e246aa3965",
+      "url": "https://github.com/HECAI200510/Suzhou-Garden/releases/download/snapshot-2026-12-25/Garden-Showcase.zip",
+      "original": "Garden-Showcase.zip",
+      "files": 32
+    },
+    {
+      "name": "Garden-Terrain-Surveys.zip",
+      "label": "地形和墙体测量数据 · 解压到仓库根目录",
+      "role": "authoring",
+      "bytes": 66407227,
+      "sha256": "db056547e2ceccc597a73eb08add8e444664ac4f1aa52821343d2de12c9e3646",
+      "url": "https://github.com/HECAI200510/Suzhou-Garden/releases/download/snapshot-2026-12-25/Garden-Terrain-Surveys.zip",
+      "original": "Garden-Terrain-Surveys.zip",
+      "files": 2
+    },
+    {
+      "name": "Garden-Wall-PCG.zip",
+      "label": "三面园墙 Blender 工程、生成脚本和数据",
+      "role": "source",
+      "bytes": 16211951,
+      "sha256": "a19295990b537ed756367a38a0d9a5aa6fb4b399840e1e00d4611a0c8dfc93db",
+      "url": "https://github.com/HECAI200510/Suzhou-Garden/releases/download/snapshot-2026-12-25/Garden-Wall-PCG.zip",
+      "original": "Garden-Wall-PCG.zip",
+      "files": 14
+    },
+    {
+      "name": "SHA256SUMS.txt",
+      "label": "下载文件校验码",
+      "role": "manifest",
+      "bytes": 265,
+      "sha256": "03aca5826ecfd85e19f4b74bc1f53b245af003d05ffcbb721f8b429f1956e81b",
+      "url": "https://github.com/HECAI200510/Suzhou-Garden/releases/download/snapshot-2026-12-25/SHA256SUMS.txt",
+      "original": "SHA256SUMS.txt"
+    }
+  ]
+}

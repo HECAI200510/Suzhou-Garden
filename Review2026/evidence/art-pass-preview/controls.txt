@@ -1,0 +1,42 @@
+01-menu.png   controls=14   narrative=0
+01-menu-4x3.png   controls=14   narrative=0
+01-menu-wide.png   controls=14   narrative=0
+01-extras.png   controls=6   narrative=0
+01-settings.png   controls=12   narrative=0
+01-settings-4x3.png   controls=12   narrative=0
+02-gameplay.png   controls=15   narrative=0
+03-guide.png   controls=15   narrative=0
+guide 1   controls=15   narrative=0
+guide 2   controls=13   narrative=0
+guide 3   controls=15   narrative=0
+guide 4   controls=16   narrative=0
+guide 5   controls=12   narrative=0
+guide 6   controls=13   narrative=0
+guide 7   controls=14   narrative=0
+guide 8   controls=14   narrative=0
+guide 9   controls=12   narrative=0
+guide 10   controls=16   narrative=0
+guide 11   controls=14   narrative=0
+guide 12   controls=15   narrative=0
+guide 13   controls=13   narrative=0
+guide 14   controls=17   narrative=0
+guide 15   controls=17   narrative=0
+guide 16   controls=17   narrative=0
+guide 17   controls=17   narrative=0
+guide 18   controls=16   narrative=0
+guide 19   controls=15   narrative=0
+04-configuration.png   controls=20   narrative=0
+05-dialogue.png   controls=19   narrative=3
+05-dialogue-4x3.png   controls=19   narrative=3
+05-dialogue-wide.png   controls=19   narrative=3
+06-broken-wall.png   controls=15   narrative=0
+07-past-wall.png   controls=6   narrative=0
+08-viewfinder.png   controls=11   narrative=0
+09-result.png   controls=8   narrative=0
+10-album.png   controls=9   narrative=0
+11-reading.png   controls=15   narrative=294
+11-reading-4x3.png   controls=15   narrative=294
+11-reading-wide.png   controls=15   narrative=294
+11-reading-end.png   controls=15   narrative=294
+last character in viewport=True
+12-repaired-wall.png   controls=8   narrative=0

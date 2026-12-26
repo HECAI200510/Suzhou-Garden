@@ -1,0 +1,25 @@
+{
+    "replacedRoots": [
+        "新场景/地形/围墙/围墙 (15)",
+        "新场景/地形/围墙/围墙 (14)",
+        "新场景/地形/围墙/围墙 (13)",
+        "新场景/地形/围墙/围墙 (16)"
+    ],
+    "boundsMatch": true,
+    "solidAtJoints": true,
+    "interactionsPreserved": true,
+    "renderers": 10,
+    "triangles": 27004,
+    "center": {
+        "x": -14.676983833312989,
+        "y": 0.21999740600585938,
+        "z": -21.32347297668457
+    },
+    "size": {
+        "x": 11.516241073608399,
+        "y": 7.440005302429199,
+        "z": 49.6505241394043
+    },
+    "scene": "Assets/Scenes/level0.unity",
+    "prefab": "Assets/ArtPass/Walls/WestWall_PCG.prefab"
+}

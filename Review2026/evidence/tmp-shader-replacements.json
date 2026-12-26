@@ -1,0 +1,37 @@
+[
+  {
+    "source": "C:\\Users\\hecai65647\\Desktop\\SuZhouYuanlin.demo\\Review2026\\repair-prep\\TMPShaders\\TMP_SDF-Mobile Masking.shader",
+    "target": "Assets\\Shader\\TextMeshPro_Mobile_Distance Field - Masking.shader",
+    "name": "TextMeshPro/Mobile/Distance Field - Masking"
+  },
+  {
+    "source": "C:\\Users\\hecai65647\\Desktop\\SuZhouYuanlin.demo\\Review2026\\repair-prep\\TMPShaders\\TMP_SDF-Mobile Overlay.shader",
+    "target": "Assets\\Shader\\TextMeshPro_Mobile_Distance Field Overlay.shader",
+    "name": "TextMeshPro/Mobile/Distance Field Overlay"
+  },
+  {
+    "source": "C:\\Users\\hecai65647\\Desktop\\SuZhouYuanlin.demo\\Review2026\\repair-prep\\TMPShaders\\TMP_SDF-Mobile.shader",
+    "target": "Assets\\Shader\\TextMeshPro_Mobile_Distance Field.shader",
+    "name": "TextMeshPro/Mobile/Distance Field"
+  },
+  {
+    "source": "C:\\Users\\hecai65647\\Desktop\\SuZhouYuanlin.demo\\Review2026\\repair-prep\\TMPShaders\\TMP_SDF-Surface-Mobile.shader",
+    "target": "Assets\\Shader\\TextMeshPro_Mobile_Distance Field (Surface).shader",
+    "name": "TextMeshPro/Mobile/Distance Field (Surface)"
+  },
+  {
+    "source": "C:\\Users\\hecai65647\\Desktop\\SuZhouYuanlin.demo\\Review2026\\repair-prep\\TMPShaders\\TMP_SDF-Surface.shader",
+    "target": "Assets\\Shader\\TextMeshPro_Distance Field (Surface).shader",
+    "name": "TextMeshPro/Distance Field (Surface)"
+  },
+  {
+    "source": "C:\\Users\\hecai65647\\Desktop\\SuZhouYuanlin.demo\\Review2026\\repair-prep\\TMPShaders\\TMP_SDF.shader",
+    "target": "Assets\\Shader\\TextMeshPro_Distance Field.shader",
+    "name": "TextMeshPro/Distance Field"
+  },
+  {
+    "source": "C:\\Users\\hecai65647\\Desktop\\SuZhouYuanlin.demo\\Review2026\\repair-prep\\TMPShaders\\TMP_Sprite.shader",
+    "target": "Assets\\Shader\\TextMeshPro_Sprite.shader",
+    "name": "TextMeshPro/Sprite"
+  }
+]

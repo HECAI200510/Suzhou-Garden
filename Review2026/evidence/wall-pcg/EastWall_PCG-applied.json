@@ -1,0 +1,23 @@
+{
+    "replacedRoots": [
+        "新场景/地形/围墙/围墙 (10)",
+        "新场景/地形/围墙/围墙 (11)"
+    ],
+    "boundsMatch": true,
+    "solidAtJoints": true,
+    "interactionsPreserved": true,
+    "renderers": 10,
+    "triangles": 16548,
+    "center": {
+        "x": 7.943535804748535,
+        "y": 0.21999692916870118,
+        "z": -26.200519561767579
+    },
+    "size": {
+        "x": 4.124048233032227,
+        "y": 7.440003395080566,
+        "z": 31.86065673828125
+    },
+    "scene": "Assets/Scenes/level0.unity",
+    "prefab": "Assets/ArtPass/Walls/EastWall_PCG.prefab"
+}

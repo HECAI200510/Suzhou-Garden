@@ -1,0 +1,39 @@
+{
+    "labels": [
+        {
+            "prefab": "SettingPanel",
+            "text": "返回",
+            "font": "STHUPO",
+            "white": true,
+            "blackOutline": true
+        },
+        {
+            "prefab": "SettingPanel",
+            "text": "音乐",
+            "font": "STHUPO",
+            "white": true,
+            "blackOutline": true
+        },
+        {
+            "prefab": "SettingPanel",
+            "text": "音效",
+            "font": "STHUPO",
+            "white": true,
+            "blackOutline": true
+        },
+        {
+            "prefab": "ExtraPanel",
+            "text": "苏州园林",
+            "font": "STHUPO",
+            "white": true,
+            "blackOutline": true
+        },
+        {
+            "prefab": "ExtraPanel",
+            "text": "返回",
+            "font": "STHUPO",
+            "white": true,
+            "blackOutline": true
+        }
+    ]
+}

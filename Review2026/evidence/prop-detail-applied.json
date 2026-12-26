@@ -1,0 +1,102 @@
+{
+    "objects": [
+        {
+            "path": "C区：藕香水榭（对景·东岸）/枯枝",
+            "source": "Assets/Mesh/node_0_3.asset",
+            "original": 1499550,
+            "near": 109900,
+            "far": 16981
+        },
+        {
+            "path": "E区：湖心亭（框景）/对应/竹子 (1)",
+            "source": "Assets/Mesh/node_0_11.asset",
+            "original": 988680,
+            "near": 112000,
+            "far": 25301
+        },
+        {
+            "path": "F区：叠翠假山（漏景）/Properity/玄武",
+            "source": "Assets/Mesh/node_0_0.asset",
+            "original": 1499938,
+            "near": 112000,
+            "far": 21726
+        },
+        {
+            "path": "合上来的书",
+            "source": "Assets/Mesh/node_0_7.asset",
+            "original": 1499906,
+            "near": 111999,
+            "far": 21137
+        },
+        {
+            "path": "F区：叠翠假山（漏景）/Decay/bf (1)/青龙 (1)",
+            "source": "Assets/Mesh/node_0_10.asset",
+            "original": 1500002,
+            "near": 112000,
+            "far": 18499
+        },
+        {
+            "path": "F区：叠翠假山（漏景）/Properity/白虎",
+            "source": "Assets/Mesh/node_0_9.asset",
+            "original": 1497942,
+            "near": 112000,
+            "far": 18500
+        },
+        {
+            "path": "F区：叠翠假山（漏景）/Properity/朱雀",
+            "source": "Assets/Mesh/node_0.asset",
+            "original": 1500000,
+            "near": 112000,
+            "far": 19625
+        },
+        {
+            "path": "F区：叠翠假山（漏景）/Decay/bf/白虎 (1)",
+            "source": "Assets/Mesh/node_0_9.asset",
+            "original": 1497942,
+            "near": 112000,
+            "far": 18500
+        },
+        {
+            "path": "书 (2)",
+            "source": "Assets/Mesh/node_0_15.asset",
+            "original": 1499824,
+            "near": 111999,
+            "far": 24577
+        },
+        {
+            "path": "E区：湖心亭（框景）/植物兴盛/竹子",
+            "source": "Assets/Mesh/node_0_11.asset",
+            "original": 988680,
+            "near": 112000,
+            "far": 25301
+        },
+        {
+            "path": "F区：叠翠假山（漏景）/Decay/bf (2)/朱雀 (1)",
+            "source": "Assets/Mesh/node_0.asset",
+            "original": 1500000,
+            "near": 112000,
+            "far": 19625
+        },
+        {
+            "path": "F区：叠翠假山（漏景）/Decay/bf (3)/玄武 (1)",
+            "source": "Assets/Mesh/node_0_0.asset",
+            "original": 1499938,
+            "near": 112000,
+            "far": 21726
+        },
+        {
+            "path": "F区：叠翠假山（漏景）/Properity/青龙",
+            "source": "Assets/Mesh/node_0_10.asset",
+            "original": 1500002,
+            "near": 112000,
+            "far": 18499
+        },
+        {
+            "path": "C区：藕香水榭（对景·东岸）/茶具1",
+            "source": "Assets/Mesh/node_0_6.asset",
+            "original": 1499884,
+            "near": 111999,
+            "far": 18500
+        }
+    ]
+}

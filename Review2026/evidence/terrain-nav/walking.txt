@@ -1,0 +1,44 @@
+Editor controller traversal, walking only. Each leg is replayed with CharacterController.Move.
+The start, landing, summit and courtyard use the actual tour transition endpoints. The guide moves independently.
+Player radius 0.218 h 1.457 step 0.218
+PAVILION Decay up and down start 0.717 crest (2.664, 1.786, -20.990) returned (-0.095, 0.717, -18.094) deepest -2.552
+PAVILION Prosperity up and down start 0.717 crest (2.664, 1.786, -20.990) returned (-0.095, 0.717, -18.094) deepest 0.328
+WALK pickup tool_clean from (1.79, 0.72, 9.64) to (3.60, 0.72, 7.43) length 3.7 m, 13 steps, tried 107
+WALK entry from (3.60, 0.72, 7.43) to (1.00, 0.72, 7.45) length 2.6 m, 9 steps, tried 11
+WALK pickup fragment01 from (1.00, 0.72, 7.45) to (1.00, 0.72, 2.97) length 4.5 m, 14 steps, tried 15
+WALK pickup fragment03 from (1.00, 0.72, 2.97) to (1.23, 0.72, 1.79) length 1.3 m, 4 steps, tried 5
+WALK pickup fragment02 from (1.23, 0.72, 1.79) to (1.23, 0.72, -0.77) length 2.6 m, 8 steps, tried 9
+WALK pickup fragment06 from (1.23, 0.72, -0.77) to (-1.87, 0.72, -0.90) length 3.1 m, 10 steps, tried 11
+WALK pickup fragment04 from (-1.87, 0.72, -0.90) to (-2.33, 0.72, -2.95) length 2.2 m, 7 steps, tried 8
+WALK pickup fragment05 from (-2.33, 0.72, -2.95) to (-3.91, 0.72, -5.18) length 2.9 m, 9 steps, tried 10
+WALK pickup fragment07 from (-3.91, 0.72, -5.18) to (-4.14, 0.72, -5.40) length 0.3 m, 1 steps, tried 2
+WALK repair fragment01 from (-4.14, 0.72, -5.40) to (-5.04, 0.72, -3.54) length 2.2 m, 7 steps, tried 55
+WALK pickup stone from (-5.04, 0.72, -3.54) to (-6.28, 0.72, -16.25) length 18.1 m, 56 steps, tried 710
+WALK pickup suipian1 from (-6.28, 0.72, -16.25) to (-11.85, 2.33, -16.00) length 8.9 m, 27 steps, tried 203
+WALK pickup suipian from (-11.85, 2.33, -16.00) to (-13.40, 2.33, -16.91) length 1.9 m, 6 steps, tried 7
+WALK repair suipian from (-13.40, 2.33, -16.91) to (-14.49, 2.33, -16.45) length 1.3 m, 4 steps, tried 5
+WALK pickup stone1 from (-14.49, 2.33, -16.45) to (-8.67, 0.72, -22.29) length 9.1 m, 27 steps, tried 28
+WALK repair stone from (-8.67, 0.72, -22.29) to (-9.80, 0.72, -20.84) length 1.9 m, 6 steps, tried 7
+WALK pickup leg from (-9.80, 0.72, -20.84) to (3.21, 1.79, -23.30) length 17.8 m, 58 steps, tried 693
+WALK repair leg from (3.21, 1.79, -23.30) to (3.21, 1.79, -23.30) length 0.0 m, 0 steps, tried 1
+WALK pickup budding_branch from (3.21, 1.79, -23.30) to (1.06, 1.79, -23.07) length 2.2 m, 7 steps, tried 8
+WALK repair budding_branch from (1.06, 1.79, -23.07) to (0.74, 1.79, -23.07) length 0.3 m, 1 steps, tried 2
+WALK plaque from (0.74, 1.79, -23.07) to (0.74, 1.79, -23.07) length 0.0 m, 0 steps, tried 1
+WALK boat from (0.74, 1.79, -23.07) to (0.74, 1.79, -25.63) length 2.6 m, 8 steps, tried 9
+WALK pickup fenweizhu from (-3.72, 1.64, -65.25) to (-6.21, 1.87, -70.62) length 6.4 m, 20 steps, tried 21
+WALK pickup lanhua from (-6.21, 1.87, -70.62) to (-6.21, 1.87, -75.10) length 4.5 m, 14 steps, tried 15
+WALK pickup heisong from (-6.21, 1.87, -75.10) to (-5.30, 1.87, -77.92) length 3.2 m, 10 steps, tried 11
+WALK pickup zhuzi from (-5.30, 1.87, -77.92) to (-0.29, 1.84, -74.49) length 6.4 m, 21 steps, tried 23
+WALK repair zhuzi from (-0.29, 1.84, -74.49) to (-2.16, 1.83, -75.40) length 2.3 m, 7 steps, tried 8
+WALK repair fenweizhu from (-2.16, 1.83, -75.40) to (-2.16, 1.83, -75.40) length 0.0 m, 0 steps, tried 1
+WALK repair lanhua from (-2.16, 1.83, -75.40) to (-2.93, 1.86, -75.85) length 1.0 m, 3 steps, tried 4
+WALK repair heisong from (-2.93, 1.86, -75.85) to (-3.38, 1.80, -76.94) length 1.3 m, 4 steps, tried 5
+WALK gate discs from (-3.38, 1.80, -76.94) to (0.06, 1.92, -89.25) length 15.0 m, 44 steps, tried 103
+WALK sundial from (0.06, 1.92, -89.25) to (-2.31, 1.92, -98.04) length 10.0 m, 32 steps, tried 44
+WALK pickup tool_clean1 from (3.48, 16.36, -122.10) to (3.48, 16.36, -122.10) length 0.0 m, 0 steps, tried 1
+WALK vine tengwan(easy).3 (3) from (3.48, 16.36, -122.10) to (3.25, 16.36, -120.91) length 1.3 m, 4 steps, tried 5
+WALK vine tengwan(easy).3 (2) from (3.25, 16.36, -120.91) to (3.57, 16.36, -120.91) length 0.3 m, 1 steps, tried 2
+WALK study exit from (3.57, 16.36, -120.91) to (3.57, 16.36, -122.51) length 1.6 m, 5 steps, tried 6
+WALK study door from (5.04, 1.87, -129.83) to (5.04, 1.92, -131.11) length 1.3 m, 4 steps, tried 5
+WALK book from (5.04, 1.92, -131.11) to (5.27, 1.87, -133.90) length 2.9 m, 9 steps, tried 10
+Verified 38, unreached 0

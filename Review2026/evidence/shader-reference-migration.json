@@ -1,0 +1,687 @@
+{
+  "matched": 42,
+  "changes": [
+    {
+      "path": "Assets\\Material\\00000000E16A.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\00000000E61B.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\a04028e97afc6a8e2269f34485123696_Material1.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\BackColor.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\bark1.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Blinds_Cellular_White.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\book1.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\book2.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Color_002.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Color_003.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Color_007.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Color_A20.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Color_B01.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Color_B11.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Color_L16.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Concrete_Aggregate_Smoke.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Default Material.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\EthanWhite.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\FrontColor.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\FrontColor_0.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\lambert4.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\lambert6_Base_color.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Lime._flower4_F.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Lime._flower5.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Lime._flower7.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Lime._leaf1_F.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Lime._leaf2_F.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Lime._leaf3_F.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Lime._leaf4_F.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Lime._leaf5_F.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Lime._leaf6_F.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Lime._trunk1.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Lime._vray_Color_002_001.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Lime._vray_Material12.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Lime._vray_Material23_001.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Lime._vray_Material25_001.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Lime._vray_Material35_001.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Lime._vray_Material41.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Lime._vray_Material7_001.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Lime._vray__Color_006_4_001.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Lime._vray__Stone_Pavers_Flagstone_Gray_1_001.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\LimeExp_001_Lime._maxtree_leaf12_front.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\LimeExp_001_Lime._maxtree_trunk12.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Lit.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Material.001.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Material.001_0.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Material.001_1.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Material.001_2.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Material.001_3.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Material.001_4.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Material.001_5.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Material.002.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Material.002_0.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Material.002_1.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Material.002_2.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Material.002_3.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Material.002_4.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Material.002_5.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Material.003.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Material.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Material_0.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Material_1.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Material_2.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Material__112.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Material__112_0.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\meirenkao.v11-aiStandardSurface5.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\M_03___Default1.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\M_1111.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\M_column_metal.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\M_lanterns_fareast.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\M_leaves_standard 3.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\M_leaves_standard 4.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\M_leaves_standard.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\M_metal_details.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\M_pillarparts.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\M_rooftiles.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\M_rooftiles_fareast.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\M_rooftop_metal.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\M_stone_bricks.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\M_tree_base 1.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\M_tree_base.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\M_wall_clean_base 1.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\M_windows.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\M_windows_fareast.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\M_woodparts.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\M_wood_beams 1.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\M_wood_beams_02.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\M_wood_beams_new.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\M_wood_texture 1.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\M_wood_texture.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\shuzhaiqiang.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\shuzhaiwaiqiang.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\standardSurface1.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\standardSurface1_Base_color 1.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\standardSurface1_Base_color 1_0.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\standardSurface1_Base_color.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\standardSurface1_Base_color_0.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\standardSurface1_Base_color_1.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\standardSurface1_Base_color_2.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\standardSurface1_Base_color_3.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\standardSurface1_Base_color_4.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\standardSurface1_Base_color_5.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\standardSurface1_Base_color_6.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\standardSurface1_Base_color_7.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\standardSurface1_Base_color_8.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\standardSurface3.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\stone1.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Stone_Vein_Gray.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\texture_pbr_20250901 1.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\texture_pbr_20250901 1_0.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\texture_pbr_20250901.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\Tile_Navy.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\wa.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\White1.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\zhuzi.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\_00000000E16A.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\_1.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\_16.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\_1_0.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\_39.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\_43.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\_44.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\_51.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\_54.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\_5c42f321.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\_88.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\_88_1.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\_88_2.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\_Brown_1.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\_Color_A09_1.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\_Color_A10_2.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\_Color_A17_2.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\_Color_B22_1.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\_Color_F21_1.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\_Color_H14_1.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\_Color_L12_1.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\_DarkGreen_.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\_DarkRed_.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\_DarkSlateGray_1.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\_ForestGreen_3.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\_Sienna_.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\_Silver_.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\_StandingSeam_Green_1.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\_StandingSeam_Metal_Roof_1.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\_Terrazzo_.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\_Terrazzo__0.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\叶3.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\微信图片_20260322180039_1008_85.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\微信图片_20260322193620_1022_85.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\杆.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\Material\\梢.mat",
+      "references": 1
+    },
+    {
+      "path": "Assets\\MonoBehaviour\\PostProcessData.asset",
+      "references": 15
+    },
+    {
+      "path": "Assets\\MonoBehaviour\\SSAO.asset",
+      "references": 1
+    },
+    {
+      "path": "Assets\\MonoBehaviour\\SSAO_0.asset",
+      "references": 1
+    },
+    {
+      "path": "Assets\\MonoBehaviour\\URP-Balanced-Renderer.asset",
+      "references": 18
+    },
+    {
+      "path": "Assets\\MonoBehaviour\\URP-HighFidelity-Renderer.asset",
+      "references": 18
+    },
+    {
+      "path": "Assets\\MonoBehaviour\\URP-Performant-Renderer.asset",
+      "references": 18
+    },
+    {
+      "path": "Assets\\MonoBehaviour\\XRSystemData.asset",
+      "references": 2
+    }
+  ],
+  "retire": [
+    "Assets/Shader/Shader Graphs_ArnoldStandardSurface.shader",
+    "Assets/Shader/Hidden_Universal Render Pipeline_Blit.shader",
+    "Assets/Shader/Hidden_Universal Render Pipeline_BokehDepthOfField.shader",
+    "Assets/Shader/Hidden_Universal Render Pipeline_FallbackError.shader",
+    "Assets/Shader/Hidden_Universal Render Pipeline_UberPost.shader",
+    "Assets/Shader/Hidden_Universal Render Pipeline_CameraMotionVectors.shader",
+    "Assets/Shader/Hidden_Universal Render Pipeline_MaterialError.shader",
+    "Assets/Shader/Hidden_Universal Render Pipeline_Sampling.shader",
+    "Assets/Shader/Shader Graphs_PhysicalMaterial3DsMax.shader",
+    "Assets/Shader/Hidden_Universal Render Pipeline_XR_XRMirrorView.shader",
+    "Assets/Shader/Hidden_Universal Render Pipeline_FallbackLoading.shader",
+    "Assets/Shader/Hidden_Shader Graph_FallbackError.shader",
+    "Assets/Shader/Hidden_Universal Render Pipeline_TemporalAA.shader",
+    "Assets/Shader/Hidden_Universal_CoreBlit.shader",
+    "Assets/Shader/Hidden_Universal Render Pipeline_PaniniProjection.shader",
+    "Assets/Shader/Hidden_Core_FallbackError.shader",
+    "Assets/Shader/Hidden_Universal_BlitHDROverlay.shader",
+    "Assets/Shader/Hidden_TerrainEngine_Details_UniversalPipeline_Vertexlit.shader",
+    "Assets/Shader/Hidden_Universal Render Pipeline_LutBuilderHdr.shader",
+    "Assets/Shader/Hidden_Universal Render Pipeline_SubpixelMorphologicalAntialiasing.shader",
+    "Assets/Shader/Hidden_Universal Render Pipeline_CopyDepth.shader",
+    "Assets/Shader/Hidden_Universal Render Pipeline_StencilDeferred.shader",
+    "Assets/Shader/Universal Render Pipeline_Nature_SpeedTree8_PBRLit.shader",
+    "Assets/Shader/Hidden_Universal Render Pipeline_LutBuilderLdr.shader",
+    "Assets/Shader/Hidden_Universal Render Pipeline_GaussianDepthOfField.shader",
+    "Assets/Shader/Hidden_Universal Render Pipeline_ObjectMotionVectors.shader",
+    "Assets/Shader/Hidden_Universal_HDRDebugView.shader",
+    "Assets/Shader/Hidden_Universal Render Pipeline_Edge Adaptive Spatial Upsampling.shader",
+    "Assets/Shader/Universal Render Pipeline_Lit.shader",
+    "Assets/Shader/Hidden_Universal Render Pipeline_Bloom.shader",
+    "Assets/Shader/Hidden_Universal Render Pipeline_Scaling Setup.shader",
+    "Assets/Shader/Hidden_Universal Render Pipeline_LensFlareDataDriven.shader",
+    "Assets/Shader/Hidden_Universal Render Pipeline_ScreenSpaceAmbientOcclusion.shader",
+    "Assets/Shader/Universal Render Pipeline_Simple Lit.shader",
+    "Assets/Shader/Hidden_Universal Render Pipeline_Stop NaN.shader",
+    "Assets/Shader/Hidden_Universal Render Pipeline_CameraMotionBlur.shader",
+    "Assets/Shader/Hidden_Universal Render Pipeline_XR_XROcclusionMesh.shader",
+    "Assets/Shader/Hidden_Universal Render Pipeline_FinalPost.shader",
+    "Assets/Shader/Hidden_TerrainEngine_Details_UniversalPipeline_WavingDoublePass.shader",
+    "Assets/Shader/Hidden_Universal_CoreBlitColorAndDepth.shader",
+    "Assets/Shader/Hidden_TerrainEngine_Details_UniversalPipeline_BillboardWavingDoublePass.shader",
+    "Assets/Shader/Hidden_Universal Render Pipeline_Debug_DebugReplacement.shader"
+  ],
+  "compatibilityShaders": [
+    "Raygeas/AZURE Surface",
+    "Raygeas/AZURE Vegetation",
+    "Custom/WaterShader",
+    "Custom/WindowMask"
+  ]
+}

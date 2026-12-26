@@ -1,0 +1,107 @@
+[
+  [
+    "startfix",
+    "RecoveredGarden/ExportedProject/Assets/MonoBehaviour/xiufu_ABCDesc.asset",
+    "@@ -14,3 +14,3 @@\n   m_EditorClassIdentifier:\r\n-  pathToAbc: 4DE62A7FE5F58380C506D749D734277565110694.abc\r\n+  pathToAbc: Assets/StreamingAssets/4DE62A7FE5F58380C506D749D734277565110694.abc\n   settings:\r\n"
+  ],
+  [
+    "startfix",
+    "RecoveredGarden/ExportedProject/Assets/Scripts/Assembly-CSharp/AlembicPhotoEventListener.cs",
+    "@@ -18,3 +18,18 @@\n \r\n-\tprivate bool hasTriggered;\r\n+\tprivate bool hasTriggered;\n+\n+\tprivate void Start()\n+\t{\n+\t\t// Keep the event listener active, but show the repair animation only after\n+\t\t// its matching photograph. Alembic controls enabled/visibility itself,\n+\t\t// so forceRenderingOff avoids changing the imported stream state.\n+\t\tSetAnimationVisible(hasTriggered);\n+\t}\n+\n+\tprivate void SetAnimationVisible(bool visible)\n+\t{\n+\t\tif (abcPlayer == null) return;\n+\t\tforeach (var renderer in abcPlayer.GetComponentsInChildren<Renderer>(true))\n+\t\t\trenderer.forceRenderingOff = !visible;\n+\t}\n \r\n@@ -34,3 +49,4 @@\n \t\t{\r\n-\t\t\thasTriggered = true;\r\n+\t\t\thasTriggered = true;\n+\t\t\tSetAnimationVisible(true);\n \t\t\tDebug.Log(\"<color=cyan>接收到跨维度信号！拍摄了 \" + targetID + \"，Alembic 修复动画开始！</color>\");\r\n"
+  ],
+  [
+    "access",
+    "RecoveredGarden/ExportedProject/Assets/Scripts/Assembly-CSharp/AlembicPhotoEventListener.cs",
+    "@@ -22,6 +22,5 @@\n \t{\n-\t\t// Keep the event listener active, but show the repair animation only after\n-\t\t// its matching photograph. Alembic controls enabled/visibility itself,\n-\t\t// so forceRenderingOff avoids changing the imported stream state.\n-\t\tSetAnimationVisible(hasTriggered);\n+\t\t// The first Alembic frame IS the broken screen wall, not a disposable\n+\t\t// overlay. Keep it visible until the photograph starts its repair.\n+\t\tSetAnimationVisible(true);\n \t}\n"
+  ],
+  [
+    "guide",
+    "RecoveredGarden/ExportedProject/Assets/Scripts/Assembly-CSharp/AlbumManager.cs",
+    "@@ -46,4 +46,5 @@\n \r\n-\tprivate void Update()\r\n-\t{\r\n+\tprivate void Update()\n+\t{\n+\t\tif (GardenUiInput.BlockWorldInput) return;\n \t\tif (Input.GetKeyDown(KeyCode.Tab))\r\n@@ -105,3 +106,4 @@\n \t\t{\r\n-\t\t\tGameObject obj = Object.Instantiate(photoPrefab, photoGridParent);\r\n+\t\t\tGameObject obj = Object.Instantiate(photoPrefab, photoGridParent);\n+\t\t\tGardenUiMotion.RegisterTree(obj);\n \t\t\tRawImage componentInChildren = obj.GetComponentInChildren<RawImage>();\r\n"
+  ],
+  [
+    "guide",
+    "RecoveredGarden/ExportedProject/Assets/Scripts/Assembly-CSharp/BasePanel.cs",
+    "@@ -26,4 +26,5 @@\n \r\n-\tpublic virtual void ShowMe()\r\n-\t{\r\n+\tpublic virtual void ShowMe()\n+\t{\n+\t\tGardenUiMotion.RegisterPanel(gameObject);\n \t\tgroup.alpha = 0f;\r\n@@ -43,3 +44,3 @@\n \t\t{\r\n-\t\t\tgroup.alpha -= speed * Time.deltaTime;\r\n+\t\t\tgroup.alpha -= speed * Time.unscaledDeltaTime;\n \t\t\tif (group.alpha <= 0f)\r\n@@ -53,3 +54,3 @@\n \t\t{\r\n-\t\t\tgroup.alpha += speed * Time.deltaTime;\r\n+\t\t\tgroup.alpha += speed * Time.unscaledDeltaTime;\n \t\t\tif (group.alpha >= 1f)\r\n"
+  ],
+  [
+    "guide",
+    "RecoveredGarden/ExportedProject/Assets/Scripts/Assembly-CSharp/InventoryUI.cs",
+    "@@ -18,4 +18,5 @@\n \r\n-\tprivate void Update()\r\n-\t{\r\n+\tprivate void Update()\n+\t{\n+\t\tif (GardenUiInput.BlockWorldInput) return;\n \t\tif (Input.GetKeyDown(KeyCode.B))\r\n"
+  ],
+  [
+    "guide",
+    "RecoveredGarden/ExportedProject/Assets/Scripts/Assembly-CSharp/Maomao.cs",
+    "@@ -101,3 +101,3 @@\n \t{\n-        if (GardenApiSettingsPanel.BlockGameplayInput) return;\n+        if (GardenUiInput.BlockWorldInput) return;\n \t\tif (isActiveConversation && Input.GetKeyDown(KeyCode.Return) && playerInput != null && !playerInput.isFocused)\n"
+  ],
+  [
+    "guide",
+    "RecoveredGarden/ExportedProject/Assets/Scripts/Assembly-CSharp/Move3D.cs",
+    "@@ -87,3 +87,3 @@\n \t\t}\r\n-\t\tif (isInputLocked)\r\n+\t\tif (isInputLocked || GardenUiInput.BlockWorldInput)\n \t\t{\r\n@@ -149,3 +149,3 @@\n \t\t\t\t}\r\n-\t\t\t\tif (Input.GetKeyDown(KeyCode.Space))\r\n+\t\t\t\tif (!isInputLocked && !GardenUiInput.BlockWorldInput && Input.GetKeyDown(KeyCode.Space))\n \t\t\t\t{\r\n@@ -189,4 +189,4 @@\n \t\t\tint layerIndex2 = animator.GetLayerIndex(\"Layer2\");\r\n-\t\t\tbool flag = Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift);\r\n-\t\t\tbool key = Input.GetKey(KeyCode.Z);\r\n+\t\t\tbool flag = !isInputLocked && !GardenUiInput.BlockWorldInput && (Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift));\n+\t\t\tbool key = !isInputLocked && !GardenUiInput.BlockWorldInput && Input.GetKey(KeyCode.Z);\n \t\t\tfloat b = (flag ? 1f : 0f);\r\n"
+  ],
+  [
+    "guide",
+    "RecoveredGarden/ExportedProject/Assets/Scripts/Assembly-CSharp/PhotoSystem.cs",
+    "@@ -60,6 +60,6 @@\n \t\t}\r\n-\t\tif (flag)\r\n+\t\tif (flag && !GardenUiInput.BlockWorldInput)\n \t\t{\r\n \t\t\tCheckSubjects();\r\n-\t\t\tif (Input.GetMouseButtonDown(0))\r\n+\t\t\tif (Input.GetMouseButtonDown(0) && !GardenUiInput.PointerOverUI)\n \t\t\t{\r\n"
+  ],
+  [
+    "guide",
+    "RecoveredGarden/ExportedProject/Assets/Scripts/Assembly-CSharp/RotateMiniGameManager.cs",
+    "@@ -74,4 +74,5 @@\n \r\n-\tprivate void Update()\r\n-\t{\r\n+\tprivate void Update()\n+\t{\n+\t\tif (GardenUiInput.BlockWorldInput) return;\n \t\tif (isGameActive)\r\n"
+  ],
+  [
+    "guide",
+    "RecoveredGarden/ExportedProject/Assets/Scripts/Assembly-CSharp/StartPanel.cs",
+    "@@ -20,2 +20,3 @@\n         GardenApiSettingsPanel.AttachLauncher(transform);\n+        GardenTutorialHud.SetGameActive(false);\n \t\tObject.FindObjectOfType<UniversalCamera>().isInputLocked = true;\n@@ -29,2 +30,3 @@\n \t\t\tCursor.visible = false;\n+\t\t\tGardenTutorialHud.SetGameActive(true);\n \t\t});\n"
+  ],
+  [
+    "guide",
+    "RecoveredGarden/ExportedProject/Assets/Scripts/Assembly-CSharp/TimeManager.cs",
+    "@@ -37,3 +37,3 @@\n \t{\n-        if (GardenApiSettingsPanel.BlockGameplayInput) return;\n+        if (GardenUiInput.BlockWorldInput) return;\n \t\tif (Input.GetKeyDown(KeyCode.T) && !isSwitching)\n"
+  ],
+  [
+    "guide",
+    "RecoveredGarden/ExportedProject/Assets/Scripts/Assembly-CSharp/UIManager.cs",
+    "@@ -49,4 +49,5 @@\n \r\n-\tprivate void Update()\r\n-\t{\r\n+\tprivate void Update()\n+\t{\n+\t\tif (GardenUiInput.BlockWorldInput) return;\n \t\tif (Input.GetKeyDown(KeyCode.F))\r\n"
+  ],
+  [
+    "guide",
+    "RecoveredGarden/ExportedProject/Assets/Scripts/Assembly-CSharp/UniversalCamera.cs",
+    "@@ -64,3 +64,3 @@\n \t{\r\n-\t\tif (!isInputLocked && currentMode != CameraMode.Transition)\r\n+\t\tif (!isInputLocked && !GardenUiInput.BlockWorldInput && currentMode != CameraMode.Transition)\n \t\t{\r\n"
+  ],
+  [
+    "guide",
+    "RecoveredGarden/ExportedProject/Assets/Scripts/Assembly-CSharp/WipeMiniGameUI.cs",
+    "@@ -73,4 +73,5 @@\n \r\n-\tprivate void Update()\r\n-\t{\r\n+\tprivate void Update()\n+\t{\n+\t\tif (GardenUiInput.BlockWorldInput) return;\n \t\tif (isGameActive)\r\n"
+  ],
+  [
+    "terrain",
+    "RecoveredGarden/ExportedProject/Assets/Scripts/Assembly-CSharp/Agent.cs",
+    "@@ -17,3 +17,5 @@\n \r\n-\tpublic GameObject but;\r\n+\tpublic GameObject but;\n+\n+    private float nextPathUpdate;\n \r\n@@ -21,3 +23,4 @@\n \t{\r\n-\t\tanimator = GetComponent<Animator>();\r\n+\t\tanimator = GetComponent<Animator>();\n+\t\tif (!agent) agent = GetComponent<NavMeshAgent>();\n \t}\r\n@@ -26,7 +29,12 @@\n \t{\r\n-\t\tMonoBehaviour.print(agent.isStopped);\r\n-\t\tagent.SetDestination(targeter.position);\r\n+\t\tif (!agent || !agent.enabled || !agent.isOnNavMesh || !targeter) return;\n+        if (Time.time >= nextPathUpdate)\n+        {\n+            nextPathUpdate = Time.time + .2f;\n+            var filter = new NavMeshQueryFilter { agentTypeID = agent.agentTypeID, areaMask = agent.areaMask };\n+            if (NavMesh.SamplePosition(targeter.position, out var destination, 1.5f, filter)) agent.SetDestination(destination.position);\n+        }\n \t\tif (agent.velocity != Vector3.zero)\r\n \t\t{\r\n-\t\t\tanimator.SetInteger(\"Int\", 1);\r\n+\t\t\tif (animator) animator.SetInteger(\"Int\", 1);\n \t\t}\r\n@@ -34,3 +42,3 @@\n \t\t{\r\n-\t\t\tanimator.SetInteger(\"Int\", 0);\r\n+\t\t\tif (animator) animator.SetInteger(\"Int\", 0);\n \t\t}\r\n@@ -40,7 +48,5 @@\n \t\t}\r\n-\t\tif (frist == 1 && agent.remainingDistance < 11f)\r\n-\t\t{\r\n-\t\t\tMonoBehaviour.print(\"0\");\r\n-\t\t\tfrist = 2;\r\n-\t\t\tMonoBehaviour.print(\"2\");\r\n+\t\tif (frist == 1 && !agent.pathPending && agent.hasPath && agent.remainingDistance < 11f)\n+\t\t{\n+\t\t\tfrist = 2;\n \t\t}\r\n"
+  ],
+  [
+    "terrain",
+    "RecoveredGarden/ExportedProject/Assets/Scripts/Assembly-CSharp/UniversalCamera.cs",
+    "@@ -90,3 +90,3 @@\n \t\tQuaternion b2 = Quaternion.Euler(currentY, currentX, 0f);\r\n-\t\tcameraObj.position = Vector3.Lerp(cameraObj.position, b, Time.deltaTime * followSpeed);\r\n+\t\tcameraObj.position = ResolveObstruction(Vector3.Lerp(cameraObj.position, b, Time.deltaTime * followSpeed));\n \t\tcameraObj.rotation = Quaternion.Slerp(cameraObj.rotation, b2, Time.deltaTime * followSpeed);\r\n@@ -99,8 +99,20 @@\n \t\tVector3 vector2 = quaternion * vector + target.position;\r\n-\t\tif (Physics.Linecast(target.position, vector2, out var hitInfo, wallLayer))\r\n-\t\t{\r\n-\t\t\tvector2 = hitInfo.point + hitInfo.normal * 0.2f;\r\n-\t\t}\r\n-\t\treturn vector2;\r\n-\t}\r\n+\t\treturn ResolveObstruction(vector2);\n+\t}\n+\n+    public Vector3 ResolveObstruction(Vector3 desired)\n+    {\n+        if (!target) return desired;\n+        Vector3 offset = desired - target.position;\n+        float distance = offset.magnitude;\n+        if (distance < .001f) return desired;\n+        Vector3 direction = offset / distance;\n+        float safeDistance = distance;\n+        foreach (var hit in Physics.SphereCastAll(target.position, .12f, direction, distance, wallLayer, QueryTriggerInteraction.Ignore))\n+        {\n+            if (hit.collider is CharacterController || hit.collider.GetComponentInParent<Move3D>() || hit.collider.GetComponentInParent<UnityEngine.AI.NavMeshAgent>()) continue;\n+            safeDistance = Mathf.Min(safeDistance, Mathf.Max(.05f, hit.distance - .04f));\n+        }\n+        return target.position + direction * safeDistance;\n+    }\n \r\n"
+  ],
+  [
+    "traverse",
+    "RecoveredGarden/ExportedProject/Assets/Scripts/Assembly-CSharp/Maomao.cs",
+    "@@ -68,2 +68,13 @@\n \tprivate bool isTyping;\n+\tprivate bool playerNearby;\n+\tpublic bool IsPlayerNearby => playerNearby;\n+\tpublic static bool IsPlayerNearAnyRobot\n+\t{\n+\t\tget\n+\t\t{\n+\t\t\tforeach (var robot in UnityEngine.Object.FindObjectsOfType<Maomao>())\n+\t\t\t\tif (robot.playerNearby) return true;\n+\t\t\treturn false;\n+\t\t}\n+\t}\n \n@@ -78,2 +89,3 @@\n         if (npcText) npcText.richText = false;\n+\t\tGardenDialoguePresentation.Apply(this);\n \t\tif (dialoguePanel != null)\n@@ -102,2 +114,6 @@\n         if (GardenUiInput.BlockWorldInput) return;\n+\t\tif (playerNearby && !isActiveConversation && Input.GetKeyDown(KeyCode.B))\n+\t\t{\n+\t\t\tBeginConversation();\n+\t\t}\n \t\tif (isActiveConversation && Input.GetKeyDown(KeyCode.Return) && playerInput != null && !playerInput.isFocused)\n@@ -114,22 +130,6 @@\n \t{\n-\t\tif (other.CompareTag(\"Player\") && !isActiveConversation)\n+\t\tif (other.CompareTag(\"Player\") && !playerNearby)\n \t\t{\n-\t\t\tMove3D move3D = UnityEngine.Object.FindObjectOfType<Move3D>();\n-\t\t\tif (move3D != null)\n-\t\t\t{\n-\t\t\t\tmove3D.isInputLocked = true;\n-\t\t\t}\n-\t\t\tUniversalCamera universalCamera = UnityEngine.Object.FindObjectOfType<UniversalCamera>();\n-\t\t\tif (universalCamera != null)\n-\t\t\t{\n-\t\t\t\tuniversalCamera.isInputLocked = true;\n-\t\t\t}\n-\t\t\tCursor.lockState = CursorLockMode.None;\n-\t\t\tCursor.visible = true;\n-\t\t\tisActiveConversation = true;\n-\t\t\tif (dialoguePanel != null)\n-\t\t\t{\n-\t\t\t\tdialoguePanel.SetActive(value: true);\n-\t\t\t}\n-\t\t\tStartConversation();\n+\t\t\tplayerNearby = true;\n+\t\t\tif (!isActiveConversation && UIManager.Instance) UIManager.Instance.ShowInteractPrompt(\"靠近后按 B 与机器人交谈\");\n \t\t}\n@@ -139,5 +139,7 @@\n \t{\n-\t\tif (other.CompareTag(\"Player\") && isActiveConversation)\n+\t\tif (other.CompareTag(\"Player\"))\n \t\t{\n-\t\t\tEndConversation();\n+\t\t\tplayerNearby = false;\n+\t\t\tif (UIManager.Instance) UIManager.Instance.HideInteractPrompt();\n+\t\t\tif (isActiveConversation) EndConversation();\n \t\t}\n@@ -145,2 +147,17 @@\n \n+\tprivate void BeginConversation()\n+\t{\n+\t\tif (!playerNearby || isActiveConversation) return;\n+\t\tif (UIManager.Instance) UIManager.Instance.HideInteractPrompt();\n+\t\tMove3D move3D = UnityEngine.Object.FindObjectOfType<Move3D>();\n+\t\tif (move3D != null) move3D.isInputLocked = true;\n+\t\tUniversalCamera universalCamera = UnityEngine.Object.FindObjectOfType<UniversalCamera>();\n+\t\tif (universalCamera != null) universalCamera.isInputLocked = true;\n+\t\tCursor.lockState = CursorLockMode.None;\n+\t\tCursor.visible = true;\n+\t\tisActiveConversation = true;\n+\t\tif (dialoguePanel != null) dialoguePanel.SetActive(true);\n+\t\tStartConversation();\n+\t}\n+\n \tprivate void StartConversation()\n"
+  ],
+  [
+    "traverse",
+    "RecoveredGarden/ExportedProject/Assets/Scripts/Assembly-CSharp/InventoryUI.cs",
+    "@@ -21,3 +21,3 @@\n \t\tif (GardenUiInput.BlockWorldInput) return;\n-\t\tif (Input.GetKeyDown(KeyCode.B))\r\n+\t\tif (Input.GetKeyDown(KeyCode.B) && !Maomao.IsPlayerNearAnyRobot)\n \t\t{\r\n"
+  ],
+  [
+    "traverse",
+    "RecoveredGarden/ExportedProject/Assets/Scripts/Assembly-CSharp/UIManager.cs",
+    "@@ -52,7 +52,3 @@\n \t\tif (GardenUiInput.BlockWorldInput) return;\n-\t\tif (Input.GetKeyDown(KeyCode.F))\r\n-\t\t{\r\n-\t\t\tHideInteractPrompt();\r\n-\t\t}\r\n-\t}\r\n-}\r\n+\t}\n+}\n"
+  ],
+  [
+    "traverse",
+    "RecoveredGarden/ExportedProject/Assets/Scripts/Assembly-CSharp/UIManager.cs",
+    "@@ -49,6 +49,2 @@\n \r\n-\tprivate void Update()\n-\t{\n-\t\tif (GardenUiInput.BlockWorldInput) return;\n-\t}\n }\n"
+  ]
+]

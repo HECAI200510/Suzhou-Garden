@@ -1,0 +1,4316 @@
+{
+    "scripts": [
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/AnimationReferenceAsset.cs",
+            "guid": "20e1a1ac2a67c919a506628102148f71",
+            "type": "Spine.Unity.AnimationReferenceAsset",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/TextureRegion.cs",
+            "guid": "200fe07c3177caa93cfeb19c808a5167",
+            "type": "Spine.TextureRegion",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SpriteAttachmentExtensions.cs",
+            "guid": "3083efb12d581ff429cde36f4dc4a7a3",
+            "type": "Spine.Unity.Examples.SpriteAttachmentExtensions",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/MeshAttachment.cs",
+            "guid": "30844ad7b2208321508f67611a4178dc",
+            "type": "Spine.MeshAttachment",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/PanelMgr.cs",
+            "guid": "30c7e3dc09def8f88f9fd89a7284d04c",
+            "type": "PanelMgr",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/DrawOrderTimeline.cs",
+            "guid": "302a246540147f843a3a8ecd29243e2e",
+            "type": "Spine.DrawOrderTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SpineBone.cs",
+            "guid": "305b5679e9416554bafc1b4e525989f0",
+            "type": "Spine.Unity.SpineBone",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/BoundingBoxFollowerGraphic.cs",
+            "guid": "30fe6883ce918e8bdc95ec956bba86e0",
+            "type": "Spine.Unity.BoundingBoxFollowerGraphic",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/PhysicsConstraintInertiaTimeline.cs",
+            "guid": "50f0aacdfe6bc4a428cd156a5eb2a172",
+            "type": "Spine.PhysicsConstraintInertiaTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/but.cs",
+            "guid": "50f622b9a3401034d5db8430a729bcc1",
+            "type": "but",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/RubbleInteraction.cs",
+            "guid": "806674f6e418f8f3790fba016288dfbf",
+            "type": "RubbleInteraction",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SkeletonRagdoll.cs",
+            "guid": "80c6d4420dc9f4d90bcc8d1e78e14713",
+            "type": "Spine.Unity.Examples.SkeletonRagdoll",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/BoundingBoxAttachment.cs",
+            "guid": "80eb986c379808da4a76a7a9af2ae5d3",
+            "type": "Spine.BoundingBoxAttachment",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/IBoneTimeline.cs",
+            "guid": "800d4556ea22a53458e8dc25e2265a1a",
+            "type": "Spine.IBoneTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/RegionAttachment.cs",
+            "guid": "a0455d68ff0cea344eee5a00157a558c",
+            "type": "Spine.RegionAttachment",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/HeroEffectsHandlerExample.cs",
+            "guid": "b052ccceb1aaca4a317e5d15610dda82",
+            "type": "Spine.Unity.Examples.HeroEffectsHandlerExample",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/PhotoData.cs",
+            "guid": "b0161bb375bf9a102f8f41091d504f6d",
+            "type": "PhotoData",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Editor/GardenRepairTools.cs",
+            "guid": "c01a28fa7b054244fa187df7c554cd71",
+            "type": "GardenRepairTools",
+            "assembly": "Assembly-CSharp-Editor",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/AtlasRegionAttacher.cs",
+            "guid": "c0ac408d9d39e65af1e6704231d17a6b",
+            "type": "Spine.Unity.Examples.AtlasRegionAttacher",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SpineboyBeginnerView.cs",
+            "guid": "c01ee095c5ce64d35d71a053a8472953",
+            "type": "Spine.Unity.Examples.SpineboyBeginnerView",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/PhysicsConstraintDampingTimeline.cs",
+            "guid": "e00474843fa06b44d9725a759fa7445c",
+            "type": "Spine.PhysicsConstraintDampingTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/TrackEntry.cs",
+            "guid": "e0e97d02376574043b80389fe07130c7",
+            "type": "Spine.TrackEntry",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/RotateTimeline.cs",
+            "guid": "f033f257c9c3540429b16080c0517f46",
+            "type": "Spine.RotateTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/AttachmentTimeline.cs",
+            "guid": "01eaeee4a8439c5428c85580c4cc57ec",
+            "type": "Spine.AttachmentTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TMPro/Examples/TMP_TextInfoDebugTool.cs",
+            "guid": "11cae6bd7323ff28f59fa7725fd3dbfe",
+            "type": "TMPro.Examples.TMP_TextInfoDebugTool",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Prototyping/SpineEventUnityHandler.cs",
+            "guid": "21f3612a3d87c83a710c49fcdae05308",
+            "type": "Spine.Unity.Prototyping.SpineEventUnityHandler",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/MixAndMatchSkinsExample.cs",
+            "guid": "319a966b8195190acea5135ed7808bf8",
+            "type": "Spine.Unity.Examples.MixAndMatchSkinsExample",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/InventoryUI.cs",
+            "guid": "410612c9ab52094ec8fa5746f4124d7a",
+            "type": "InventoryUI",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/RenderTextureFadeoutExample.cs",
+            "guid": "51f2989eb230d481b2b8e68581750589",
+            "type": "Spine.Unity.Examples.RenderTextureFadeoutExample",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/MouseLook.cs",
+            "guid": "6158f98ce2641875c7ed285913faa064",
+            "type": "MouseLook",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/ReloadSceneOnKeyDown.cs",
+            "guid": "7173021a867418fe8161855915570fa3",
+            "type": "ReloadSceneOnKeyDown",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SpineAnimationTesterTool.cs",
+            "guid": "7159ec08d853461aeb3fdf64190b9e80",
+            "type": "Spine.Unity.Examples.SpineAnimationTesterTool",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/PathConstraint.cs",
+            "guid": "8100c9a51119364d131b818bb0846162",
+            "type": "Spine.PathConstraint",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SpineIkConstraint.cs",
+            "guid": "81121eb7436b2d74aa1e64ae7a409b37",
+            "type": "Spine.Unity.SpineIkConstraint",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/StartPanel.cs",
+            "guid": "81d52adf4ce3f86041041a4a1be1d1a5",
+            "type": "StartPanel",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/SkeletonData.cs",
+            "guid": "81fc15e9db3beccc5946ab6af6b2809b",
+            "type": "Spine.SkeletonData",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/PathConstraintData.cs",
+            "guid": "b11f602d3b3f857e61c366d07b4cf99d",
+            "type": "Spine.PathConstraintData",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/BoneFollowerGraphic.cs",
+            "guid": "c14eb35dfe9af50e7d2c85008b57b1c6",
+            "type": "Spine.Unity.BoneFollowerGraphic",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/TranslateYTimeline.cs",
+            "guid": "d1b4bf6a250946941806a817f9109f7f",
+            "type": "Spine.TranslateYTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/IInterpolation.cs",
+            "guid": "f1285d589cab48c49867542cca860421",
+            "type": "Spine.IInterpolation",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TMPro/Examples/VertexColorCycler.cs",
+            "guid": "f15a49c655e724fde939390b55b5dd92",
+            "type": "TMPro.Examples.VertexColorCycler",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/ISkeletonAnimation.cs",
+            "guid": "0295e7e715a549d16a302df1a1b14037",
+            "type": "Spine.Unity.ISkeletonAnimation",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/BlendModeMaterials.cs",
+            "guid": "025d8472fdb6368f68fd52dde7193a82",
+            "type": "Spine.Unity.BlendModeMaterials",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/HurtFlashEffect.cs",
+            "guid": "12f767bb2412e6131b58b75a6975f24b",
+            "type": "HurtFlashEffect",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SpineboyBeginnerModel.cs",
+            "guid": "2214a12c6a4538cc9820ee27e8e314d5",
+            "type": "Spine.Unity.Examples.SpineboyBeginnerModel",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/TwoByTwoTransformEffectExample.cs",
+            "guid": "22442e4074f318bc1bb12d00de5b4d11",
+            "type": "Spine.Unity.Examples.TwoByTwoTransformEffectExample",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/NoOpTextureLoader.cs",
+            "guid": "2217f09eaba699345a6d9afda9d75f63",
+            "type": "Spine.Unity.NoOpTextureLoader",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SkeletonMecanimRootMotion.cs",
+            "guid": "226af3c54bdee9d683be09273f2c3776",
+            "type": "Spine.Unity.SkeletonMecanimRootMotion",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/ItemData.cs",
+            "guid": "227c7c2b03271b51da74f0290a78442e",
+            "type": "ItemData",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TMPro/Examples/TextMeshProFloatingText.cs",
+            "guid": "427e65ebb2d527aa189759da011906d8",
+            "type": "TMPro.Examples.TextMeshProFloatingText",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/IkConstraintTimeline.cs",
+            "guid": "5272137b8725ceb41a6f4366545cf118",
+            "type": "Spine.IkConstraintTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/AttachmentTools/AttachmentRegionExtensions.cs",
+            "guid": "62874c04e54fb96ccbeac5e8ede1748a",
+            "type": "Spine.Unity.AttachmentTools.AttachmentRegionExtensions",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SkeletonGraphicRenderTexture.cs",
+            "guid": "62dcfa1deb4a11915dcb462b97e5dcbf",
+            "type": "Spine.Unity.Examples.SkeletonGraphicRenderTexture",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/Spineboy.cs",
+            "guid": "82858c25de68ff2b69cb7cd11f22695a",
+            "type": "Spine.Unity.Examples.Spineboy",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/PathConstraintPositionTimeline.cs",
+            "guid": "827a96e734df95443b151cfdd184b60a",
+            "type": "Spine.PathConstraintPositionTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/ShearXTimeline.cs",
+            "guid": "820d004ac66cb25429a44d36d2301217",
+            "type": "Spine.ShearXTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SpineBlinkPlayer.cs",
+            "guid": "a2b39d42d9a2b9b14cff31411e1fe645",
+            "type": "Spine.Unity.Examples.SpineBlinkPlayer",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Polygon.cs",
+            "guid": "a20e2b918cc602746a885f4a0c3394c4",
+            "type": "Spine.Polygon",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SkeletonDataModifierAsset.cs",
+            "guid": "b253c8c3c5e94e8e3d311a9b25a5d99e",
+            "type": "Spine.Unity.SkeletonDataModifierAsset",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SpineBeginnerTwo.cs",
+            "guid": "c2910bcce897cf00b9ccb8cb5896443f",
+            "type": "Spine.Unity.Examples.SpineBeginnerTwo",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/EquipSystemExample.cs",
+            "guid": "c2bc0174b96e6390be4f3cf0ea76a507",
+            "type": "Spine.Unity.Examples.EquipSystemExample",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SkeletonExtensions.cs",
+            "guid": "d2d20d17a981fe22ab24262f36b36117",
+            "type": "Spine.Unity.SkeletonExtensions",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/AlphaTimeline.cs",
+            "guid": "e2f0d8c7adac54349a3292d2b2ca8384",
+            "type": "Spine.AlphaTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SkeletonAnimationFixedTimestep.cs",
+            "guid": "03f44a87d4dca8e62cc9c041a429341a",
+            "type": "Spine.Unity.SkeletonAnimationFixedTimestep",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/GardenApiSettings.cs",
+            "guid": "232b7b411058d894cb64240f69fde594",
+            "type": "GardenApiSettings",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SpinePathConstraint.cs",
+            "guid": "3335f7e0c700289498d2e2232f2205aa",
+            "type": "Spine.Unity.SpinePathConstraint",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/JitterEffectExample.cs",
+            "guid": "334c09dee8beb60ec7afcf8638d63ad5",
+            "type": "Spine.Unity.Examples.JitterEffectExample",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SkeletonDataCompatibility.cs",
+            "guid": "43bc3793f1e6365be6c9ed826205d783",
+            "type": "Spine.Unity.SkeletonDataCompatibility",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/ShearYTimeline.cs",
+            "guid": "53f761a7d833f214f8b20c47ee47adf7",
+            "type": "Spine.ShearYTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TMPro/Examples/TextMeshSpawner.cs",
+            "guid": "53fcee8fb819807aa678e32685ac3630",
+            "type": "TMPro.Examples.TextMeshSpawner",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/ActivateBasedOnFlipDirection.cs",
+            "guid": "539d98daf329889037f8feaca0cdc2ff",
+            "type": "Spine.Unity.ActivateBasedOnFlipDirection",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/MixAndMatchGraphic.cs",
+            "guid": "63661d3816132debdcd1710de5c8c7e6",
+            "type": "Spine.Unity.Examples.MixAndMatchGraphic",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SkeletonGraphicMirror.cs",
+            "guid": "63374cd0c2c12560deca204bbefda7d3",
+            "type": "Spine.Unity.Examples.SkeletonGraphicMirror",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/AttachmentLoader.cs",
+            "guid": "7325357e8d8f956f60e1a98d8ba1136e",
+            "type": "Spine.AttachmentLoader",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/ShearTimeline.cs",
+            "guid": "73764d8dfdb1edc41a7bfa31c0cf2d76",
+            "type": "Spine.ShearTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/ConstraintData.cs",
+            "guid": "73b8926593f4bf3ca4e696888bbceef8",
+            "type": "Spine.ConstraintData",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SpineAtlasAsset.cs",
+            "guid": "730a1f14618fb0497ed917c9e24f4752",
+            "type": "Spine.Unity.SpineAtlasAsset",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/LakeWaterController.cs",
+            "guid": "733e6ef74fca940b5c9d37cb266764a0",
+            "type": "LakeWaterController",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/EquipButtonExample.cs",
+            "guid": "8300c95dd8a30015fe1aff9510d93c18",
+            "type": "Spine.Unity.Examples.EquipButtonExample",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/PhysicsConstraintStrengthTimeline.cs",
+            "guid": "83449ef511f7c704684c2457ecc1b2dc",
+            "type": "Spine.PhysicsConstraintStrengthTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/SettingPanel.cs",
+            "guid": "839d99de705e9258b4061a478e7abd05",
+            "type": "SettingPanel",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/DropdownSample.cs",
+            "guid": "a3643d9c5c884669961d45fbdd017158",
+            "type": "DropdownSample",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SkeletonDataAsset.cs",
+            "guid": "b322f0685be38ac169b3ea23e9eda25f",
+            "type": "Spine.Unity.SkeletonDataAsset",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SkeletonRootMotionBase.cs",
+            "guid": "b33752622e14dc9522c58a83271c5eb5",
+            "type": "Spine.Unity.SkeletonRootMotionBase",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/WaitForSpineAnimationComplete.cs",
+            "guid": "c3ea1d09e3954f03fe17ff5b987f45d6",
+            "type": "Spine.Unity.WaitForSpineAnimationComplete",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TMPro/Examples/Benchmark01_UGUI.cs",
+            "guid": "d3e6497e5acfd415838b7f55dfda96f0",
+            "type": "TMPro.Examples.Benchmark01_UGUI",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UI.AspectRatioFitter",
+            "assembly": "UnityEngine.UI",
+            "fileID": -1254083943
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.EventSystems.BaseInput",
+            "assembly": "UnityEngine.UI",
+            "fileID": 1327945023
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.EventSystems.BaseInputModule",
+            "assembly": "UnityEngine.UI",
+            "fileID": -1837839079
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UI.BaseMeshEffect",
+            "assembly": "UnityEngine.UI",
+            "fileID": 1649306735
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.EventSystems.BaseRaycaster",
+            "assembly": "UnityEngine.UI",
+            "fileID": -1394661563
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UI.Button",
+            "assembly": "UnityEngine.UI",
+            "fileID": 1392445389
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UI.CanvasScaler",
+            "assembly": "UnityEngine.UI",
+            "fileID": 1980459831
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UI.ContentSizeFitter",
+            "assembly": "UnityEngine.UI",
+            "fileID": 1741964061
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UI.Dropdown",
+            "assembly": "UnityEngine.UI",
+            "fileID": 853051423
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.EventSystems.EventSystem",
+            "assembly": "UnityEngine.UI",
+            "fileID": -619905303
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.EventSystems.EventTrigger",
+            "assembly": "UnityEngine.UI",
+            "fileID": -1862395651
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UI.Graphic",
+            "assembly": "UnityEngine.UI",
+            "fileID": 383007879
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UI.GraphicRaycaster",
+            "assembly": "UnityEngine.UI",
+            "fileID": 1301386320
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UI.GridLayoutGroup",
+            "assembly": "UnityEngine.UI",
+            "fileID": -2095666955
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UI.HorizontalLayoutGroup",
+            "assembly": "UnityEngine.UI",
+            "fileID": -405508275
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UI.HorizontalOrVerticalLayoutGroup",
+            "assembly": "UnityEngine.UI",
+            "fileID": 812294440
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UI.Image",
+            "assembly": "UnityEngine.UI",
+            "fileID": -765806418
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UI.InputField",
+            "assembly": "UnityEngine.UI",
+            "fileID": 575553740
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UI.LayoutElement",
+            "assembly": "UnityEngine.UI",
+            "fileID": 1679637790
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UI.LayoutGroup",
+            "assembly": "UnityEngine.UI",
+            "fileID": -555945567
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UI.Mask",
+            "assembly": "UnityEngine.UI",
+            "fileID": -1200242548
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UI.MaskableGraphic",
+            "assembly": "UnityEngine.UI",
+            "fileID": -1493381411
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UI.Outline",
+            "assembly": "UnityEngine.UI",
+            "fileID": -900027084
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UIElements.PanelEventHandler",
+            "assembly": "UnityEngine.UI",
+            "fileID": -1610670888
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UIElements.PanelRaycaster",
+            "assembly": "UnityEngine.UI",
+            "fileID": -19100109
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.EventSystems.Physics2DRaycaster",
+            "assembly": "UnityEngine.UI",
+            "fileID": -1690312454
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.EventSystems.PhysicsRaycaster",
+            "assembly": "UnityEngine.UI",
+            "fileID": -768656878
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.EventSystems.PointerInputModule",
+            "assembly": "UnityEngine.UI",
+            "fileID": -1235632416
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UI.PositionAsUV1",
+            "assembly": "UnityEngine.UI",
+            "fileID": 1849938685
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UI.RawImage",
+            "assembly": "UnityEngine.UI",
+            "fileID": -98529514
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UI.RectMask2D",
+            "assembly": "UnityEngine.UI",
+            "fileID": -146154839
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UI.Scrollbar",
+            "assembly": "UnityEngine.UI",
+            "fileID": -2061169968
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UI.ScrollRect",
+            "assembly": "UnityEngine.UI",
+            "fileID": 1367256648
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UI.Selectable",
+            "assembly": "UnityEngine.UI",
+            "fileID": -234403039
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UI.Shadow",
+            "assembly": "UnityEngine.UI",
+            "fileID": 1573420865
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UI.Slider",
+            "assembly": "UnityEngine.UI",
+            "fileID": -113659843
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.EventSystems.StandaloneInputModule",
+            "assembly": "UnityEngine.UI",
+            "fileID": 1077351063
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UI.Text",
+            "assembly": "UnityEngine.UI",
+            "fileID": 708705254
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UI.Toggle",
+            "assembly": "UnityEngine.UI",
+            "fileID": 2109663825
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UI.ToggleGroup",
+            "assembly": "UnityEngine.UI",
+            "fileID": -1184210157
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.EventSystems.TouchInputModule",
+            "assembly": "UnityEngine.UI",
+            "fileID": 1997211142
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.EventSystems.UIBehaviour",
+            "assembly": "UnityEngine.UI",
+            "fileID": 479328781
+        },
+        {
+            "path": "Assets/Plugins/UnityEngine.UI.dll",
+            "guid": "d3e719b59ab71ba3f6b398058c866280",
+            "type": "UnityEngine.UI.VerticalLayoutGroup",
+            "assembly": "UnityEngine.UI",
+            "fileID": 1297475563
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/BoneMatrix.cs",
+            "guid": "d31beb95de0b09245ae3d4ac031febab",
+            "type": "Spine.BoneMatrix",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/AnimationTools/TimelineExtensions.cs",
+            "guid": "d3bdb769eb74dbf94d24c75c3fedb6cf",
+            "type": "Spine.Unity.AnimationTools.TimelineExtensions",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SpawnSkeletonGraphicExample.cs",
+            "guid": "e3220693308cde10d4b4a14377bb19a5",
+            "type": "Spine.Unity.Examples.SpawnSkeletonGraphicExample",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/WipeMiniGameUI.cs",
+            "guid": "e325e1c93c84e4a1575acc740578dde7",
+            "type": "WipeMiniGameUI",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Pow.cs",
+            "guid": "e31a8da9660b38c46af659e51e5a52da",
+            "type": "Spine.Pow",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SkeletonRenderer.cs",
+            "guid": "e31eda3c70ec1c70bf0c0928b202f165",
+            "type": "Spine.Unity.SkeletonRenderer",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/DraggableTransform.cs",
+            "guid": "f3c0caf3bf53956496e9cbf45b68a52d",
+            "type": "Spine.Unity.Examples.DraggableTransform",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/PhotoActivateEventListener.cs",
+            "guid": "f3de9cc788adcfd282d790dd3fdebb6d",
+            "type": "PhotoActivateEventListener",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/ChatController.cs",
+            "guid": "040093e64515ea51b16860f9ccf9cd0c",
+            "type": "ChatController",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/InventorySlot.cs",
+            "guid": "04602ef0d7157ec921c9bf3cf463fc13",
+            "type": "InventorySlot",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/PathConstraintMixTimeline.cs",
+            "guid": "041f7af17a5836c49bb1850ebd717a87",
+            "type": "Spine.PathConstraintMixTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/MeshRendererBuffers.cs",
+            "guid": "14d886b98fecd4d9eb7e3eb4ccee449b",
+            "type": "Spine.Unity.MeshRendererBuffers",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/Rotator.cs",
+            "guid": "145b9e5e2a1ad53609cf687ddc507dd1",
+            "type": "Spine.Unity.Examples.Rotator",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/AttachmentTools/AttachmentCloneExtensions.cs",
+            "guid": "247bf2c3e60e2346f79ebc276521952a",
+            "type": "Spine.Unity.AttachmentTools.AttachmentCloneExtensions",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SkeletonAnimationHandleExample.cs",
+            "guid": "344286804e45fd1aa7c28cad138b4a25",
+            "type": "Spine.Unity.Examples.SkeletonAnimationHandleExample",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/TransformConstraintData.cs",
+            "guid": "340f3c6a8f281fcdf6bf786479d05490",
+            "type": "Spine.TransformConstraintData",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/MaterialPropertyBlockExample.cs",
+            "guid": "447f10b7503936eeb1faf8f158d270fb",
+            "type": "Spine.Unity.Examples.MaterialPropertyBlockExample",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Sequence.cs",
+            "guid": "543033c2cb1a46bb36153341d8a60a15",
+            "type": "Spine.Sequence",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Triangulator.cs",
+            "guid": "54e683ff2339987057254435f45814f0",
+            "type": "Spine.Triangulator",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SpineboyTargetController.cs",
+            "guid": "544afe949a8e73fe568dc3410eb70048",
+            "type": "Spine.Unity.Examples.SpineboyTargetController",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TMPro/Examples/TMP_TextEventCheck.cs",
+            "guid": "54efb719a127edb2a5212e04e8987006",
+            "type": "TMPro.Examples.TMP_TextEventCheck",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/DeformTimeline.cs",
+            "guid": "6415e54e2962f6b4f8dae0d99f80af72",
+            "type": "Spine.DeformTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/PhysicsConstraintGravityTimeline.cs",
+            "guid": "64b75a821cf918d458f87999388f55b6",
+            "type": "Spine.PhysicsConstraintGravityTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SpineboyFreeze.cs",
+            "guid": "6428dc5f63511bb4b3780f67389c813c",
+            "type": "Spine.Unity.Examples.SpineboyFreeze",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/MaterialReplacementExample.cs",
+            "guid": "64a9fc9628862131d4eb6db0384eb0b4",
+            "type": "Spine.Unity.Examples.MaterialReplacementExample",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.AnimatorMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": -1594084490
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.CoroutineRunner",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 364846818
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.DictionaryAsset",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": -2072378274
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.EventMachine`2",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 523207365
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.GlobalMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": -567797249
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.LudiqBehaviour",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 1024944284
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.LudiqScriptableObject",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": -1433832411
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.Machine`2",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 399897624
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.Macro`1",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": -826178110
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.MacroScriptableObject",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 561223900
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.MessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": -413691643
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.SceneVariables",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 1452527538
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.SerializedPropertyProvider`1",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": -820849885
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": -666750806
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnBecameInvisibleMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 1916448375
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnBecameVisibleMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": -881103995
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnBeginDragMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 413837835
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnButtonClickMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 476131469
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnCancelMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 2082046620
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnCollisionEnter2DMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": -2129521584
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnCollisionEnterMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 101772026
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnCollisionExit2DMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 1907062050
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnCollisionExitMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": -1743230420
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnCollisionStay2DMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": -855126542
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnCollisionStayMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 1069553571
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnControllerColliderHitMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": -1951988869
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnDeselectMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": -125721389
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnDragMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 255989983
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnDropdownValueChangedMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 1472484709
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnDropMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 2051065357
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnEndDragMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 534149123
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnInputFieldEndEditMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": -699569617
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnInputFieldValueChangedMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": -579917885
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnJointBreak2DMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 3679764
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnJointBreakMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 1252548995
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnMouseDownMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": -717787308
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnMouseDragMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": -501422519
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnMouseEnterMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": -308072709
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnMouseExitMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 1218424321
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnMouseOverMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": -1867777229
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnMouseUpAsButtonMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 1743101187
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnMouseUpMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": -877099106
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnMoveMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": -1336652133
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnParticleCollisionMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 263586978
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnPointerClickMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 909375281
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnPointerDownMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": -1920013647
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnPointerEnterMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 213665782
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnPointerExitMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 439939127
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnPointerUpMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 778993292
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnScrollbarValueChangedMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 665308022
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnScrollMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": -1845887054
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnScrollRectValueChangedMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": -468192961
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnSelectMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": -1286355587
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnSliderValueChangedMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": -1215946725
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnSubmitMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 444608816
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnToggleValueChangedMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 1238558401
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnTransformChildrenChangedMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 866011556
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnTransformParentChangedMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 1438522133
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnTriggerEnter2DMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 1581856037
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnTriggerEnterMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": -760188187
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnTriggerExit2DMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 543911774
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnTriggerExitMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": -1417077845
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnTriggerStay2DMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 504596644
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.UnityOnTriggerStayMessageListener",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": -1818367105
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.Variables",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": -1492964917
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.VariablesAsset",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 277344996
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Core.dll",
+            "guid": "647b9a97cc0dcdc04e735344a7d7d8b3",
+            "type": "Unity.VisualScripting.VariablesSaver",
+            "assembly": "Unity.VisualScripting.Core",
+            "fileID": 893267274
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/RigidMove.cs",
+            "guid": "84526b0b8c85a00ec0c22d1c1e95f5fc",
+            "type": "RigidMove",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/GardenUiInput.cs",
+            "guid": "84431e97a35042e4dbbbf69b1c0887ec",
+            "type": "GardenUiInput",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/PlaqueWipeInteraction.cs",
+            "guid": "94d6a7294fea63998472754e3f25612f",
+            "type": "PlaqueWipeInteraction",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/SkeletonBinary.cs",
+            "guid": "b4af6d9160bb6e148d5de558aca47ab8",
+            "type": "Spine.SkeletonBinary",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SpineAnimation.cs",
+            "guid": "c4158a3b7593fbc48a61166d7373f89c",
+            "type": "Spine.Unity.SpineAnimation",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Animation.cs",
+            "guid": "d495b1a34a1c3cfcc6cdbfcf10e1bb36",
+            "type": "Spine.Animation",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Plugins/Unity.Formats.Fbx.Runtime.dll",
+            "guid": "d40b71c3910d4316de1d5548d2b5109b",
+            "type": "UnityEngine.Formats.Fbx.Exporter.FbxPrefab",
+            "assembly": "Unity.Formats.Fbx.Runtime",
+            "fileID": -2052136836
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SkeletonAnimationMulti.cs",
+            "guid": "e48a2a3f024d6085f6c7483a423a1d4e",
+            "type": "Spine.Unity.SkeletonAnimationMulti",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TMPro/TMP_DigitValidator.cs",
+            "guid": "e4ffb2f7ab803735689198c4bee849c6",
+            "type": "TMPro.TMP_DigitValidator",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/BoneFollower.cs",
+            "guid": "15d9083151fb36e6cb62bdaa8d29423e",
+            "type": "Spine.Unity.BoneFollower",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/AtlasAssetBase.cs",
+            "guid": "157b15a7a365ac8d54e3ad5c968806f9",
+            "type": "Spine.Unity.AtlasAssetBase",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/TextureLoader.cs",
+            "guid": "25e397903939e534cbc1db4ba98a6399",
+            "type": "Spine.TextureLoader",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TMPro/Examples/Benchmark03.cs",
+            "guid": "25b8c11b3f2b345300d242fc9b0545f1",
+            "type": "TMPro.Examples.Benchmark03",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/ISkeletonComponent.cs",
+            "guid": "25fffd96867964b4d968144a5d099bab",
+            "type": "Spine.Unity.ISkeletonComponent",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Player.cs",
+            "guid": "35f8c4d42304d9a7cd31d22caa78f503",
+            "type": "Player",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Readme.cs",
+            "guid": "755d4c1abdcacb92d3b9d44bd6aa0667",
+            "type": "Readme",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/IHasSkeletonDataAsset.cs",
+            "guid": "850be8d9940aa2446896636dee958c4d",
+            "type": "Spine.Unity.IHasSkeletonDataAsset",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/IkConstraintData.cs",
+            "guid": "85bc61ac5c772e1664c5ec5da39334db",
+            "type": "Spine.IkConstraintData",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/FollowLocationRigidbody.cs",
+            "guid": "95f9d351947ea6ade5c5f232290f2e86",
+            "type": "Spine.Unity.FollowLocationRigidbody",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/GardenTutorialHud.cs",
+            "guid": "95aaba314b9f92d47ae4eef2fac496a4",
+            "type": "GardenTutorialHud",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/GardenApiSettingsPanel.cs",
+            "guid": "a5a648272550fcd4aa506430f612ee85",
+            "type": "GardenApiSettingsPanel",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SpineAttributeBase.cs",
+            "guid": "b5f92b6623f0e2081de590cc552e991b",
+            "type": "Spine.Unity.SpineAttributeBase",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/RenderExistingMeshGraphic.cs",
+            "guid": "c5f4016f4fba6100623a34b245678671",
+            "type": "Spine.Unity.Examples.RenderExistingMeshGraphic",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/HandleEventWithAudioExample.cs",
+            "guid": "d5f8a9ea7af0e34a89f6427fabc31700",
+            "type": "Spine.Unity.Examples.HandleEventWithAudioExample",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/ISlotTimeline.cs",
+            "guid": "e51102d2261f4e249a43494779ff9a10",
+            "type": "Spine.ISlotTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/IHasSkeletonRenderer.cs",
+            "guid": "06443e673ec96174b89525cc1c5fc316",
+            "type": "Spine.Unity.IHasSkeletonRenderer",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/PhysicsConstraintData.cs",
+            "guid": "063aad177431fe30888a012dbfc5d2b1",
+            "type": "Spine.PhysicsConstraintData",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/BoatTimelineInteract.cs",
+            "guid": "060d4c1f47faf3033cec5c218435213d",
+            "type": "BoatTimelineInteract",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TMPro/Examples/TMPro_InstructionOverlay.cs",
+            "guid": "168af457cec814b549454fdc5db6358c",
+            "type": "TMPro.Examples.TMPro_InstructionOverlay",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/PlayAnimationInteract.cs",
+            "guid": "165d2822aae101a9f3e78513f6d702da",
+            "type": "PlayAnimationInteract",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SkeletonRenderTexture.cs",
+            "guid": "2681ec1d63fa012c2552bb90b42f6bd3",
+            "type": "Spine.Unity.Examples.SkeletonRenderTexture",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/GardenJellyMotion.cs",
+            "guid": "465c63f91ed2ce24a9d6a3c8bd2b979f",
+            "type": "GardenJellyMotion",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TMPro/Examples/TeleType.cs",
+            "guid": "460dc54e55fd2bb3558ca6f3a91d534f",
+            "type": "TMPro.Examples.TeleType",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/SkeletonBounds.cs",
+            "guid": "566d9cc212857276b8f2d1325e50fb59",
+            "type": "Spine.SkeletonBounds",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SpriteAttacher.cs",
+            "guid": "761073f00a668de8b894f32fc40eefee",
+            "type": "Spine.Unity.Examples.SpriteAttacher",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/but1.cs",
+            "guid": "76831d424a3aac7416949bdc9290bbf9",
+            "type": "but1",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Plugins/Unity.ScriptableBuildPipeline.dll",
+            "guid": "76fd6b04a9e3019a3d1a0d296adfd0b7",
+            "type": "UnityEngine.Build.Pipeline.CompatibilityAssetBundleManifest",
+            "assembly": "Unity.ScriptableBuildPipeline",
+            "fileID": -534189205
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/PhotoTarget.cs",
+            "guid": "863b0a2fcc824502b61aa3509e5d6ca8",
+            "type": "PhotoTarget",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SkeletonSubmeshGraphic.cs",
+            "guid": "96f39d2359e30b00b4db8ba16ce1d584",
+            "type": "Spine.Unity.SkeletonSubmeshGraphic",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/IUpdatable.cs",
+            "guid": "c6624acede0e17eca4c46774b33e2417",
+            "type": "Spine.IUpdatable",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/PathConstraintSpacingTimeline.cs",
+            "guid": "c65d9e0916586b149ac3f1b824f25799",
+            "type": "Spine.PathConstraintSpacingTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Attachment.cs",
+            "guid": "d60232351d16c90cbe89c8326cd58249",
+            "type": "Spine.Attachment",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SpineboyPoleGraphic.cs",
+            "guid": "d66308c1b4f9250c827671dbf2cad8ed",
+            "type": "Spine.Unity.Examples.SpineboyPoleGraphic",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/Raptor.cs",
+            "guid": "d6f425f63cf3fe8a1f734f72131c37c1",
+            "type": "Spine.Unity.Examples.Raptor",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/AnimationMatchModifierAsset.cs",
+            "guid": "d676292eb01192d39f9859417edce121",
+            "type": "Spine.Unity.Examples.AnimationMatchModifierAsset",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TMPro/Examples/ObjectSpin.cs",
+            "guid": "d61f3dbe903e9fadcfb368280226c814",
+            "type": "TMPro.Examples.ObjectSpin",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/DualStateObject.cs",
+            "guid": "e6af9236087803e346b96da7604502ee",
+            "type": "DualStateObject",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SpineEvent.cs",
+            "guid": "077f14b1116b2854e9591ba5cbdcd2c9",
+            "type": "Spine.Unity.SpineEvent",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TMPro/TMP_TextEventHandler.cs",
+            "guid": "2744e1a639fc99f1ff213a39e8340251",
+            "type": "TMPro.TMP_TextEventHandler",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/VertexAttachment.cs",
+            "guid": "2775229d6b0f22e46e8449e334606550",
+            "type": "Spine.VertexAttachment",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/CurveTimeline1.cs",
+            "guid": "27acfd6c90d27ac4c891dbf409dd4bf5",
+            "type": "Spine.CurveTimeline1",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/AtlasAttachmentLoader.cs",
+            "guid": "276eea77253a29ae5965305d689fe5a1",
+            "type": "Spine.AtlasAttachmentLoader",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Prototyping/SkeletonColorInitialize.cs",
+            "guid": "3728e085f9c83ff369b6af0ecfb7b805",
+            "type": "Spine.Unity.Prototyping.SkeletonColorInitialize",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TMPro/Examples/TMP_TextSelector_B.cs",
+            "guid": "47f3637b1b0879c2e0568c83b87d1d8f",
+            "type": "TMPro.Examples.TMP_TextSelector_B",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.CameraSwitcher",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": -1050186434
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerBitField",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": 1461880871
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerButton",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": 1971800143
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerCanvas",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": -455843761
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerColor",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": 841238517
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerContainer",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": -1244478167
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerEnumField",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": -1967957788
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerEnumHistory",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": 1252061853
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerField`1",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": 1071703638
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerFloatField",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": -947882065
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerFoldout",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": 908903843
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerGroup",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": 1991480869
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerHBox",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": -2094448278
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerIndirectFloatField",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": -874900598
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerIndirectToggle",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": -1298775899
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerIntField",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": -1500305735
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerMessageBox",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": -604948099
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerObject",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": 710982576
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerObjectList",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": -783771462
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerObjectPopupField",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": 837809467
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerPanel",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": 1896559392
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerPersistentCanvas",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": -1551053277
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerProgressBar",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": -299163931
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerRow",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": -1009444461
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerToggle",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": 1740881597
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerToggleHistory",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": -1593630288
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerUIntField",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": 1559174154
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerValue",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": 786239023
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerValueTuple",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": 859163855
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerVBox",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": -1326230830
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerVector2",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": 473584849
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerVector3",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": -1774521519
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerVector4",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": -1704656213
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.DebugUIHandlerWidget",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": -1211874341
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.DebugUpdater",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": -512903154
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.FreeCamera",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": -1617399385
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.LensFlareComponentSRP",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": -384056926
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.LensFlareDataSRP",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": -597221735
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.LightAnchor",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": 720871262
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.ProbeReferenceVolumeProfile",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": 653341637
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.ProbeTouchupVolume",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": 781949735
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.ProbeVolume",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": 1592508801
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.ProbeVolumeAsset",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": 1743807979
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.ProbeVolumePerSceneData",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": 374722389
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.RenderPipelineResources",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": -2000653763
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.SceneRenderPipeline",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": 1550720555
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.UI.UIFoldout",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": 1584280941
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.Volume",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": 1520420858
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.VolumeComponent",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": 1547277137
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Core.Runtime.dll",
+            "guid": "57c9a3e5193e26c4b968cc86e528416d",
+            "type": "UnityEngine.Rendering.VolumeProfile",
+            "assembly": "Unity.RenderPipelines.Core.Runtime",
+            "fileID": 250344640
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/AlembicPhotoEventListener.cs",
+            "guid": "67544c74d06fb82cd021cfe762039a8c",
+            "type": "AlembicPhotoEventListener",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/PointAttachment.cs",
+            "guid": "6749af98fc4861d261aaa3444483feb6",
+            "type": "Spine.PointAttachment",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/InheritEnum.cs",
+            "guid": "676ca7f862febcc49b1ac6d60bd268c2",
+            "type": "Spine.InheritEnum",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Plugins/Unity.TextMeshPro.dll",
+            "guid": "67dfb1fdfb2b407222eda8e23ac8b724",
+            "type": "TMPro.TextContainer",
+            "assembly": "Unity.TextMeshPro",
+            "fileID": 311004786
+        },
+        {
+            "path": "Assets/Plugins/Unity.TextMeshPro.dll",
+            "guid": "67dfb1fdfb2b407222eda8e23ac8b724",
+            "type": "TMPro.TextMeshPro",
+            "assembly": "Unity.TextMeshPro",
+            "fileID": -806885394
+        },
+        {
+            "path": "Assets/Plugins/Unity.TextMeshPro.dll",
+            "guid": "67dfb1fdfb2b407222eda8e23ac8b724",
+            "type": "TMPro.TextMeshProUGUI",
+            "assembly": "Unity.TextMeshPro",
+            "fileID": 1453722849
+        },
+        {
+            "path": "Assets/Plugins/Unity.TextMeshPro.dll",
+            "guid": "67dfb1fdfb2b407222eda8e23ac8b724",
+            "type": "TMPro.TMP_Asset",
+            "assembly": "Unity.TextMeshPro",
+            "fileID": -659140726
+        },
+        {
+            "path": "Assets/Plugins/Unity.TextMeshPro.dll",
+            "guid": "67dfb1fdfb2b407222eda8e23ac8b724",
+            "type": "TMPro.TMP_ColorGradient",
+            "assembly": "Unity.TextMeshPro",
+            "fileID": 2108210716
+        },
+        {
+            "path": "Assets/Plugins/Unity.TextMeshPro.dll",
+            "guid": "67dfb1fdfb2b407222eda8e23ac8b724",
+            "type": "TMPro.TMP_Dropdown",
+            "assembly": "Unity.TextMeshPro",
+            "fileID": 1148083418
+        },
+        {
+            "path": "Assets/Plugins/Unity.TextMeshPro.dll",
+            "guid": "67dfb1fdfb2b407222eda8e23ac8b724",
+            "type": "TMPro.TMP_FontAsset",
+            "assembly": "Unity.TextMeshPro",
+            "fileID": -667331979
+        },
+        {
+            "path": "Assets/Plugins/Unity.TextMeshPro.dll",
+            "guid": "67dfb1fdfb2b407222eda8e23ac8b724",
+            "type": "TMPro.TMP_InputField",
+            "assembly": "Unity.TextMeshPro",
+            "fileID": -1620774994
+        },
+        {
+            "path": "Assets/Plugins/Unity.TextMeshPro.dll",
+            "guid": "67dfb1fdfb2b407222eda8e23ac8b724",
+            "type": "TMPro.TMP_InputValidator",
+            "assembly": "Unity.TextMeshPro",
+            "fileID": 1939942070
+        },
+        {
+            "path": "Assets/Plugins/Unity.TextMeshPro.dll",
+            "guid": "67dfb1fdfb2b407222eda8e23ac8b724",
+            "type": "TMPro.TMP_ScrollbarEventHandler",
+            "assembly": "Unity.TextMeshPro",
+            "fileID": -1406678079
+        },
+        {
+            "path": "Assets/Plugins/Unity.TextMeshPro.dll",
+            "guid": "67dfb1fdfb2b407222eda8e23ac8b724",
+            "type": "TMPro.TMP_SelectionCaret",
+            "assembly": "Unity.TextMeshPro",
+            "fileID": 1399189036
+        },
+        {
+            "path": "Assets/Plugins/Unity.TextMeshPro.dll",
+            "guid": "67dfb1fdfb2b407222eda8e23ac8b724",
+            "type": "TMPro.TMP_Settings",
+            "assembly": "Unity.TextMeshPro",
+            "fileID": -395462249
+        },
+        {
+            "path": "Assets/Plugins/Unity.TextMeshPro.dll",
+            "guid": "67dfb1fdfb2b407222eda8e23ac8b724",
+            "type": "TMPro.TMP_SpriteAnimator",
+            "assembly": "Unity.TextMeshPro",
+            "fileID": -907550668
+        },
+        {
+            "path": "Assets/Plugins/Unity.TextMeshPro.dll",
+            "guid": "67dfb1fdfb2b407222eda8e23ac8b724",
+            "type": "TMPro.TMP_SpriteAsset",
+            "assembly": "Unity.TextMeshPro",
+            "fileID": 2019389346
+        },
+        {
+            "path": "Assets/Plugins/Unity.TextMeshPro.dll",
+            "guid": "67dfb1fdfb2b407222eda8e23ac8b724",
+            "type": "TMPro.TMP_StyleSheet",
+            "assembly": "Unity.TextMeshPro",
+            "fileID": -1936749209
+        },
+        {
+            "path": "Assets/Plugins/Unity.TextMeshPro.dll",
+            "guid": "67dfb1fdfb2b407222eda8e23ac8b724",
+            "type": "TMPro.TMP_SubMesh",
+            "assembly": "Unity.TextMeshPro",
+            "fileID": 1330537494
+        },
+        {
+            "path": "Assets/Plugins/Unity.TextMeshPro.dll",
+            "guid": "67dfb1fdfb2b407222eda8e23ac8b724",
+            "type": "TMPro.TMP_SubMeshUI",
+            "assembly": "Unity.TextMeshPro",
+            "fileID": 1908110080
+        },
+        {
+            "path": "Assets/Plugins/Unity.TextMeshPro.dll",
+            "guid": "67dfb1fdfb2b407222eda8e23ac8b724",
+            "type": "TMPro.TMP_Text",
+            "assembly": "Unity.TextMeshPro",
+            "fileID": -1385168320
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/OnDemandTextureLoader.cs",
+            "guid": "776531a969eb238440bec51d4c48843a",
+            "type": "Spine.Unity.OnDemandTextureLoader",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/ISpineComponentExtensions.cs",
+            "guid": "979a67b2f48d0cd4fa48e5e3f24f2b2c",
+            "type": "Spine.Unity.ISpineComponentExtensions",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SpineboyFacialExpression.cs",
+            "guid": "a7e4d9ff9e0459db507f57fad33a4460",
+            "type": "Spine.Unity.Examples.SpineboyFacialExpression",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TMPro/Examples/TMP_ExampleScript_01.cs",
+            "guid": "a74a8724ad40affc6cb4e6ab790c9cea",
+            "type": "TMPro.Examples.TMP_ExampleScript_01",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/TransitionDictionaryExample.cs",
+            "guid": "b703fd7cdfe5e2c1892ff5c9d19e353a",
+            "type": "Spine.Unity.Examples.TransitionDictionaryExample",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/GardenUiMotion.cs",
+            "guid": "c7b30511b786b034ba17d6e4e218c65d",
+            "type": "GardenUiMotion",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/RootMotionDeltaCompensation.cs",
+            "guid": "d724606ba00a3656274e8efac22d7a36",
+            "type": "Spine.Unity.Examples.RootMotionDeltaCompensation",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/AnimationState.cs",
+            "guid": "e7c56d829374fbd16dbf9e481d0eb756",
+            "type": "Spine.AnimationState",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TMPro/Examples/VertexShakeB.cs",
+            "guid": "e7b927fab84054fe0ef0f4c6efbe00b1",
+            "type": "TMPro.Examples.VertexShakeB",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/SkeletonClipping.cs",
+            "guid": "e7fba49ffecc9fee6f76894387b5e7eb",
+            "type": "Spine.SkeletonClipping",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/ScaleYTimeline.cs",
+            "guid": "e70d85846e734ae418995c443d7686e8",
+            "type": "Spine.ScaleYTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/MeshGenerator.cs",
+            "guid": "08d053613a45340848031f82b0e114ab",
+            "type": "Spine.Unity.MeshGenerator",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SkeletonUtilityConstraint.cs",
+            "guid": "18f3b89a1a81bcb91ab5bb86fb722916",
+            "type": "Spine.Unity.SkeletonUtilityConstraint",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SkeletonRenderTextureFadeout.cs",
+            "guid": "18e629370dab2f57cf3be6eeb288cd66",
+            "type": "Spine.Unity.Examples.SkeletonRenderTextureFadeout",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/BoneLocalOverride.cs",
+            "guid": "28912128cd5c98c82d6d21a8f8c2d075",
+            "type": "Spine.Unity.Examples.BoneLocalOverride",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SkeletonGhost.cs",
+            "guid": "3892746a0632ffba9f9dd927a1f7969b",
+            "type": "Spine.Unity.Examples.SkeletonGhost",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TMPro/Examples/TextConsoleSimulator.cs",
+            "guid": "38f8f54f1c44bd37a1174b9112fc8015",
+            "type": "TMPro.Examples.TextConsoleSimulator",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SkeletonRootMotion.cs",
+            "guid": "38cf0535def19f57c3da9190f08d9e83",
+            "type": "Spine.Unity.SkeletonRootMotion",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Plugins/Unity.Formats.Alembic.Runtime.dll",
+            "guid": "480b578ed21d57e442c3c2f3e65bbf33",
+            "type": "UnityEngine.Formats.Alembic.Importer.AlembicCurves",
+            "assembly": "Unity.Formats.Alembic.Runtime",
+            "fileID": 311323812
+        },
+        {
+            "path": "Assets/Plugins/Unity.Formats.Alembic.Runtime.dll",
+            "guid": "480b578ed21d57e442c3c2f3e65bbf33",
+            "type": "UnityEngine.Formats.Alembic.Importer.AlembicCurvesRenderer",
+            "assembly": "Unity.Formats.Alembic.Runtime",
+            "fileID": 1071258247
+        },
+        {
+            "path": "Assets/Plugins/Unity.Formats.Alembic.Runtime.dll",
+            "guid": "480b578ed21d57e442c3c2f3e65bbf33",
+            "type": "UnityEngine.Formats.Alembic.Importer.AlembicCustomData",
+            "assembly": "Unity.Formats.Alembic.Runtime",
+            "fileID": -627801035
+        },
+        {
+            "path": "Assets/Plugins/Unity.Formats.Alembic.Runtime.dll",
+            "guid": "480b578ed21d57e442c3c2f3e65bbf33",
+            "type": "UnityEngine.Formats.Alembic.Exporter.AlembicExporter",
+            "assembly": "Unity.Formats.Alembic.Runtime",
+            "fileID": -1587255180
+        },
+        {
+            "path": "Assets/Plugins/Unity.Formats.Alembic.Runtime.dll",
+            "guid": "480b578ed21d57e442c3c2f3e65bbf33",
+            "type": "UnityEngine.Formats.Alembic.Importer.AlembicPointsCloud",
+            "assembly": "Unity.Formats.Alembic.Runtime",
+            "fileID": 1040243719
+        },
+        {
+            "path": "Assets/Plugins/Unity.Formats.Alembic.Runtime.dll",
+            "guid": "480b578ed21d57e442c3c2f3e65bbf33",
+            "type": "UnityEngine.Formats.Alembic.Importer.AlembicPointsRenderer",
+            "assembly": "Unity.Formats.Alembic.Runtime",
+            "fileID": 312206355
+        },
+        {
+            "path": "Assets/Plugins/Unity.Formats.Alembic.Runtime.dll",
+            "guid": "480b578ed21d57e442c3c2f3e65bbf33",
+            "type": "UnityEngine.Formats.Alembic.Timeline.AlembicShotAsset",
+            "assembly": "Unity.Formats.Alembic.Runtime",
+            "fileID": 1954215056
+        },
+        {
+            "path": "Assets/Plugins/Unity.Formats.Alembic.Runtime.dll",
+            "guid": "480b578ed21d57e442c3c2f3e65bbf33",
+            "type": "UnityEngine.Formats.Alembic.Importer.AlembicStreamDescriptor",
+            "assembly": "Unity.Formats.Alembic.Runtime",
+            "fileID": 1785165659
+        },
+        {
+            "path": "Assets/Plugins/Unity.Formats.Alembic.Runtime.dll",
+            "guid": "480b578ed21d57e442c3c2f3e65bbf33",
+            "type": "UnityEngine.Formats.Alembic.Importer.AlembicStreamPlayer",
+            "assembly": "Unity.Formats.Alembic.Runtime",
+            "fileID": 1220955189
+        },
+        {
+            "path": "Assets/Plugins/Unity.Formats.Alembic.Runtime.dll",
+            "guid": "480b578ed21d57e442c3c2f3e65bbf33",
+            "type": "UnityEngine.Formats.Alembic.Timeline.AlembicTrack",
+            "assembly": "Unity.Formats.Alembic.Runtime",
+            "fileID": -2062148127
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Timeline.cs",
+            "guid": "589c745eba226a2479f1148d7a9e88bc",
+            "type": "Spine.Timeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/MaterialsTextureLoader.cs",
+            "guid": "6812f030151a23e4ab69d59849a844b0",
+            "type": "Spine.Unity.MaterialsTextureLoader",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SlotTintBlackFollower.cs",
+            "guid": "68539023d2f5addfeed9270d0ab21581",
+            "type": "Spine.Unity.Examples.SlotTintBlackFollower",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/WaitForSpineEvent.cs",
+            "guid": "68efd3425a646a694b867ce280ba8253",
+            "type": "Spine.Unity.WaitForSpineEvent",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/ISpineComponent.cs",
+            "guid": "7801ac0dd1173ed4981f03ced3c881e7",
+            "type": "Spine.Unity.ISpineComponent",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TimeManager.cs",
+            "guid": "7872780575391bb1325ef149eacae193",
+            "type": "TimeManager",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/SlotData.cs",
+            "guid": "88c8cadf00317467bfc25277922643be",
+            "type": "Spine.SlotData",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/SkeletonLoader.cs",
+            "guid": "983d1b465f27772a81b4a31972ea0483",
+            "type": "Spine.SkeletonLoader",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/VideoReadInteract.cs",
+            "guid": "a85b893f079cce904187267da33938bf",
+            "type": "VideoReadInteract",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SpineMesh.cs",
+            "guid": "b8e196eaa1619acd4345ccd2b37ca4d7",
+            "type": "Spine.Unity.SpineMesh",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/RGBATimeline.cs",
+            "guid": "b84aca472b331674a9896f499fe83158",
+            "type": "Spine.RGBATimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SkeletonPartsRenderer.cs",
+            "guid": "b83de78c0b24f314cef804b34a0411bd",
+            "type": "Spine.Unity.SkeletonPartsRenderer",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Maomao.cs",
+            "guid": "b81ef343754130b5b39b2074296366fa",
+            "type": "Maomao",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SubmeshInstruction.cs",
+            "guid": "c8b30d338374d9745a18160c279c80c1",
+            "type": "Spine.Unity.SubmeshInstruction",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SkeletonUtility.cs",
+            "guid": "c857d70e6738e3ebc51fae84deeeec53",
+            "type": "Spine.Unity.SkeletonUtility",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": -549186028
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.Bloom",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": 464656391
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.ChannelMixer",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": -1142122322
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.ChromaticAberration",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": 456897975
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.CinemachineUniversalPixelPerfect",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": 203823972
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.ColorAdjustments",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": -1728269046
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.ColorCurves",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": 1948069495
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.ColorLookup",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": 257616187
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.CompositeShadowCaster2D",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": 322347406
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.DecalProjector",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": 1667301410
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.DecalRendererFeature",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": 1619829637
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.DepthOfField",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": -2085558323
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.FilmGrain",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": -534242816
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.ForwardRendererData",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": -1982320787
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "FullScreenPassRendererFeature",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": 999485770
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.LensDistortion",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": -1562019045
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.LiftGammaGain",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": 282247082
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.Light2D",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": 796348501
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.MotionBlur",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": 224828655
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.PaniniProjection",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": -1302714509
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Experimental.Rendering.Universal.PixelPerfectCamera",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": 2042377659
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.PostProcessData",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": 304953222
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.Renderer2DData",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": 1561790554
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Experimental.Rendering.Universal.RenderObjects",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": -36843972
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.ScreenSpaceAmbientOcclusion",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": 2046858975
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.ScreenSpaceShadows",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": 394374998
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.ScriptableRendererData",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": 359977525
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.ScriptableRendererFeature",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": 1412837110
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.ShadowCaster2D",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": 595394949
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.ShadowCasterGroup2D",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": -141394137
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.ShadowsMidtonesHighlights",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": 815276277
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.SplitToning",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": -1771661620
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.Tonemapping",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": 640956576
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.UniversalAdditionalCameraData",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": 938447500
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.UniversalAdditionalLightData",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": -1431003440
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.UniversalRendererData",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": -1575395517
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.UniversalRenderPipelineEditorResources",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": -1847985617
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": 474283971
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.Vignette",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": 565963466
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.WhiteBalance",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": -1094021734
+        },
+        {
+            "path": "Assets/Plugins/Unity.RenderPipelines.Universal.Runtime.dll",
+            "guid": "c88ab7b37c4f350242674d2efd621c19",
+            "type": "UnityEngine.Rendering.Universal.XRSystemData",
+            "assembly": "Unity.RenderPipelines.Universal.Runtime",
+            "fileID": 1073360554
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SkeletonRendererInstruction.cs",
+            "guid": "c8fabd20839ea6d753a4473d896dfd91",
+            "type": "Spine.Unity.SkeletonRendererInstruction",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SpawnFromSkeletonDataExample.cs",
+            "guid": "c8cde5f48f7a1f007e22a5c18bf3c00a",
+            "type": "Spine.Unity.Examples.SpawnFromSkeletonDataExample",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TestAnim.cs",
+            "guid": "d811461afb77e78c4dbbfa84dfb1607a",
+            "type": "TestAnim",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/AtlasRegion.cs",
+            "guid": "e8e8b575bb9a68940bea25d996aa7d8d",
+            "type": "Spine.AtlasRegion",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/HashSetExtensions.cs",
+            "guid": "e899823e4241a1f44aaf55acb90868e6",
+            "type": "Spine.HashSetExtensions",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SkeletonUtilityBone.cs",
+            "guid": "f88075f5d3694a0c3fb7c41c57785eaf",
+            "type": "Spine.Unity.SkeletonUtilityBone",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SpineboyPole.cs",
+            "guid": "f8d1e7b63672111f3777a0970b8febbf",
+            "type": "Spine.Unity.Examples.SpineboyPole",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SpineSkin.cs",
+            "guid": "f8849f7fd13f438448fb1dbffb607ce7",
+            "type": "Spine.Unity.SpineSkin",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/FollowSkeletonUtilityRootRotation.cs",
+            "guid": "f8f54bb674649932630545a45e587ff9",
+            "type": "Spine.Unity.FollowSkeletonUtilityRootRotation",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/EventDataReferenceAsset.cs",
+            "guid": "f839a91f52e192dd92f66d5e5aa3ada6",
+            "type": "Spine.Unity.EventDataReferenceAsset",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/IHasTextureRegion.cs",
+            "guid": "09e8cc502cc6e84fa98923cecd02838a",
+            "type": "Spine.IHasTextureRegion",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/ClippingAttachment.cs",
+            "guid": "19e7594093ab433a3525987fef020707",
+            "type": "Spine.ClippingAttachment",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/EnvMapAnimator.cs",
+            "guid": "195fda47a9c061efffeb5015bfe4ed10",
+            "type": "EnvMapAnimator",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/RenderCombinedMesh.cs",
+            "guid": "39d12551778f44db4216346952d9b38a",
+            "type": "Spine.Unity.Examples.RenderCombinedMesh",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/RuntimeLoadFromExportsExample.cs",
+            "guid": "3928e755a4e6de4323034f2774bdbae4",
+            "type": "Spine.Unity.Examples.RuntimeLoadFromExportsExample",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/GamePanel.cs",
+            "guid": "39de9654bed0b007d6ae848a9dba3954",
+            "type": "GamePanel",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/AttachmentTools/AtlasUtilities.cs",
+            "guid": "4944e723758d55f136a96fba0bcacbbe",
+            "type": "Spine.Unity.AttachmentTools.AtlasUtilities",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/EquipAssetExample.cs",
+            "guid": "491a4322e2846df37b03b024619daaf9",
+            "type": "Spine.Unity.Examples.EquipAssetExample",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SetRigidbodySolverIterations.cs",
+            "guid": "69c4f6a807da24339b8b330e7aaccf3f",
+            "type": "Spine.Unity.Examples.SetRigidbodySolverIterations",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/TranslateTimeline.cs",
+            "guid": "69888af554d9a914c93a5060b818d636",
+            "type": "Spine.TranslateTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SpineAtlasRegion.cs",
+            "guid": "691baff9b12768d47acad3a4a366e665",
+            "type": "Spine.Unity.SpineAtlasRegion",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SpineAttachment.cs",
+            "guid": "69afa1e31ec402440afc419be301c750",
+            "type": "Spine.Unity.SpineAttachment",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/SharpJson/Lexer.cs",
+            "guid": "79b43566836530149aefec9e4153d9ca",
+            "type": "SharpJson.Lexer",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/AlbumManager.cs",
+            "guid": "89a1a2add72dc991975de2c8c8b45965",
+            "type": "AlbumManager",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SpineboyFootplanter.cs",
+            "guid": "8987c591bace5c2063d851bd8ef096ed",
+            "type": "Spine.Unity.Examples.SpineboyFootplanter",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/SpineSkeletonExtensions.cs",
+            "guid": "8989bfdc2be8b6541a0a35eddbb8454c",
+            "type": "Spine.SpineSkeletonExtensions",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/ExtraPanel.cs",
+            "guid": "894f9b7364dd5425fa46e8a285e5b076",
+            "type": "ExtraPanel",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/RegionlessAttachmentLoader.cs",
+            "guid": "a9046909827b87cda1d985cb1d795283",
+            "type": "Spine.Unity.RegionlessAttachmentLoader",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/IAnimationStateComponent.cs",
+            "guid": "b9233153c1c5ba34c8d4bb03b58ccd41",
+            "type": "Spine.Unity.IAnimationStateComponent",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Flow.dll",
+            "guid": "c902693b3886520723f8a307bc2d1c7c",
+            "type": "Unity.VisualScripting.ScriptGraphAsset",
+            "assembly": "Unity.VisualScripting.Flow",
+            "fileID": 1594600529
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.Flow.dll",
+            "guid": "c902693b3886520723f8a307bc2d1c7c",
+            "type": "Unity.VisualScripting.ScriptMachine",
+            "assembly": "Unity.VisualScripting.Flow",
+            "fileID": 979582907
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/book.cs",
+            "guid": "d95f5cca0bf601e12f09ab880b862c88",
+            "type": "book",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Skeleton.cs",
+            "guid": "0a1488aa6b1c6cdba54bc4502eca3c04",
+            "type": "Spine.Skeleton",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TMPro/Examples/TMP_FrameRateCounter.cs",
+            "guid": "1a54c53eb4e48d8f878461e014fe7742",
+            "type": "TMPro.Examples.TMP_FrameRateCounter",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/CombinedSkin.cs",
+            "guid": "1a3a5b7acdea2dc08cc1f599d43609d7",
+            "type": "Spine.Unity.Examples.CombinedSkin",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SkeletonUtilityGroundConstraint.cs",
+            "guid": "2a0a988f98b0d27cd6f0ad2a49b89585",
+            "type": "Spine.Unity.Examples.SkeletonUtilityGroundConstraint",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/MeshGeneratorBuffers.cs",
+            "guid": "3ae2a423f73ed844bb26c6f86c2fa869",
+            "type": "Spine.Unity.MeshGeneratorBuffers",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/AddressablesUtility.cs",
+            "guid": "4af1a4c772ba381aa99c637946f32f62",
+            "type": "AddressablesUtility",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Plugins/FbxBuildTestAssets.dll",
+            "guid": "4aef544d0b44661fa1507e78674dc455",
+            "type": "Autodesk.Fbx.BuildTests.ExportEmptyFbx",
+            "assembly": "FbxBuildTestAssets",
+            "fileID": 1188517492
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/MixAndMatch.cs",
+            "guid": "5aa13e9c6d710e36ab0a3519242d0422",
+            "type": "Spine.Unity.Examples.MixAndMatch",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/CurveTimeline2.cs",
+            "guid": "5a898de96dd1c394e8f8ccef15c65cc6",
+            "type": "Spine.CurveTimeline2",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/InheritTimeline.cs",
+            "guid": "6a99a8043fcf3cf4dae97e4ce1b9a34e",
+            "type": "Spine.InheritTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/WaitForSpineAnimationEnd.cs",
+            "guid": "6a8ac52c6d56f8d8796182a6efb2977a",
+            "type": "Spine.Unity.WaitForSpineAnimationEnd",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/EventData.cs",
+            "guid": "7a13a90721081efad1f9281951a9bd00",
+            "type": "Spine.EventData",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/FootSoldierExample.cs",
+            "guid": "8a2b7a67f5b3784b62abeb8d6be94381",
+            "type": "Spine.Unity.Examples.FootSoldierExample",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/ItemPickup.cs",
+            "guid": "ba5208c81fa1e2858d8aa9741575ef82",
+            "type": "ItemPickup",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/WaitForSpineTrackEntryEnd.cs",
+            "guid": "ba566df7f3b19bf051dd55d31e59ab79",
+            "type": "Spine.Unity.WaitForSpineTrackEntryEnd",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/WaitForSpineAnimation.cs",
+            "guid": "ba079eb33b590e216626927edc8d2dc8",
+            "type": "Spine.Unity.WaitForSpineAnimation",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/InventoryManager.cs",
+            "guid": "ca1526c4853b6de09ef326110058f79b",
+            "type": "InventoryManager",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SkeletonGhostRenderer.cs",
+            "guid": "ca9844edfae2f35f1ed9e5675d565c16",
+            "type": "Spine.Unity.Examples.SkeletonGhostRenderer",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/RotateMiniGameManager.cs",
+            "guid": "da74f51eec75ce98e146e36c12c8a3ac",
+            "type": "RotateMiniGameManager",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TMPro/Examples/ShaderPropAnimator.cs",
+            "guid": "0b7b7b79e67a79cfd7d8014563f62eee",
+            "type": "TMPro.Examples.ShaderPropAnimator",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Atlas.cs",
+            "guid": "2b8215bcb234984b49b9c69e1ba8f035",
+            "type": "Spine.Atlas",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/EventQueue.cs",
+            "guid": "2bf7a3e51c075b04ca51187da9ff3aaf",
+            "type": "Spine.EventQueue",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TMPro/Examples/VertexJitter.cs",
+            "guid": "2bae53bce5ebb1df3e08cbf70e12e1da",
+            "type": "TMPro.Examples.VertexJitter",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/PhysicsConstraintMassTimeline.cs",
+            "guid": "6b80f5bec01ef5147aa7a477b22d49bc",
+            "type": "Spine.PhysicsConstraintMassTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/IHasSkeletonComponent.cs",
+            "guid": "6b67ea1456727784582f4e9ea7713f55",
+            "type": "Spine.Unity.IHasSkeletonComponent",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SpineboyBeginnerViewGraphic.cs",
+            "guid": "9bd1a58ed14e8eff2e20e471507022d0",
+            "type": "Spine.Unity.Examples.SpineboyBeginnerViewGraphic",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/SkeletonGraphicPlayAnimationAtEvent.cs",
+            "guid": "9b83baf4d75eb2c5e8865bdcd4f3795b",
+            "type": "SkeletonGraphicPlayAnimationAtEvent",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Slot.cs",
+            "guid": "ab340b35840b101af20044671bdbd689",
+            "type": "Spine.Slot",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TMPro/Examples/CameraController.cs",
+            "guid": "bbe7700f9732df029498b31ad05eb0f1",
+            "type": "TMPro.Examples.CameraController",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/PhysicsConstraint.cs",
+            "guid": "cbb66401f3d7ee88c70f9a3736389066",
+            "type": "Spine.PhysicsConstraint",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/RaggedySpineboy.cs",
+            "guid": "db01e9888bcc3d14f8dda5bf38d67f73",
+            "type": "Spine.Unity.Examples.RaggedySpineboy",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/SharpJson/JsonDecoder.cs",
+            "guid": "dbf595223434d4548b03b5db8267da4c",
+            "type": "SharpJson.JsonDecoder",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/AnimationStateData.cs",
+            "guid": "ebc8f9d0343a588eeb0fbf2eb8cdd8d2",
+            "type": "Spine.AnimationStateData",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SkeletonAnimation.cs",
+            "guid": "fb435fa8fda8934bce430ed7f6d34587",
+            "type": "Spine.Unity.SkeletonAnimation",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TMPro/Examples/SimpleScript.cs",
+            "guid": "fb7abe824271dea330088875fb7e3850",
+            "type": "TMPro.Examples.SimpleScript",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TMPro/Examples/VertexZoom.cs",
+            "guid": "fbfbeba88a7f8386c1e84804ac5497e2",
+            "type": "TMPro.Examples.VertexZoom",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/RGBTimeline.cs",
+            "guid": "0c7bb991dc199bc44a873be0bf2493ea",
+            "type": "Spine.RGBTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/SkyboxManager.cs",
+            "guid": "2c930ec2bb9798cb4f5d5753c8e5960f",
+            "type": "SkyboxManager",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Skin.cs",
+            "guid": "3cea6f559758dc9a7e71552edbf49d14",
+            "type": "Spine.Skin",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/BasicPlatformerController.cs",
+            "guid": "5c030301eefe7a5b499c2ea02b0a657f",
+            "type": "Spine.Unity.Examples.BasicPlatformerController",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TMPro/Examples/WarpTextExample.cs",
+            "guid": "7cd06716c7951d3df214b96b05d6b44c",
+            "type": "TMPro.Examples.WarpTextExample",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/BasePanel.cs",
+            "guid": "7cd009b622e4e4988fb3c181950530ad",
+            "type": "BasePanel",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TMPro/Examples/SkewTextExample.cs",
+            "guid": "7cc2fd07ebef5ee2dc3238fe38524d59",
+            "type": "TMPro.Examples.SkewTextExample",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/TranslateXTimeline.cs",
+            "guid": "7cc8d551bf8669f42980f84bbb3f6a49",
+            "type": "Spine.TranslateXTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TMPro/Examples/TMP_UiFrameRateCounter.cs",
+            "guid": "7cba422eb7c134d053003a658c5b837c",
+            "type": "TMPro.Examples.TMP_UiFrameRateCounter",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/MecanimToAnimationHandleExample.cs",
+            "guid": "8ca246c01c718483021ae139c650985a",
+            "type": "Spine.Unity.Examples.MecanimToAnimationHandleExample",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/GardenDialoguePresentation.cs",
+            "guid": "8c44b71653874ce596b8bdb127a145bc",
+            "type": "GardenDialoguePresentation",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SpineSpriteAtlasAsset.cs",
+            "guid": "8ca8e10627bdbc7b52613ada27bdae0f",
+            "type": "Spine.Unity.SpineSpriteAtlasAsset",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SkeletonGraphicCustomMaterials.cs",
+            "guid": "8cdb3689631a38843714111a1ba5a8c4",
+            "type": "Spine.Unity.SkeletonGraphicCustomMaterials",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Plugins/Unity.ResourceManager.dll",
+            "guid": "8c4cbb421ce28a8fffaeb3d5ca7d6e29",
+            "type": "UnityEngine.ResourceManagement.Util.ComponentSingleton`1",
+            "assembly": "Unity.ResourceManager",
+            "fileID": 990806683
+        },
+        {
+            "path": "Assets/Plugins/Unity.ResourceManager.dll",
+            "guid": "8c4cbb421ce28a8fffaeb3d5ca7d6e29",
+            "type": "UnityEngine.ResourceManagement.Util.DelayedActionManager",
+            "assembly": "Unity.ResourceManager",
+            "fileID": 1965067011
+        },
+        {
+            "path": "Assets/Plugins/Unity.ResourceManager.dll",
+            "guid": "8c4cbb421ce28a8fffaeb3d5ca7d6e29",
+            "type": "UnityEngine.ResourceManagement.Diagnostics.DiagnosticEventCollector",
+            "assembly": "Unity.ResourceManager",
+            "fileID": 1681847298
+        },
+        {
+            "path": "Assets/Plugins/Unity.ResourceManager.dll",
+            "guid": "8c4cbb421ce28a8fffaeb3d5ca7d6e29",
+            "type": "UnityEngine.ResourceManagement.Diagnostics.DiagnosticEventCollectorSingleton",
+            "assembly": "Unity.ResourceManager",
+            "fileID": 482652254
+        },
+        {
+            "path": "Assets/Plugins/Unity.ResourceManager.dll",
+            "guid": "8c4cbb421ce28a8fffaeb3d5ca7d6e29",
+            "type": "MonoBehaviourCallbackHooks",
+            "assembly": "Unity.ResourceManager",
+            "fileID": -859516750
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/MoveController.cs",
+            "guid": "acc3770752fea542261f295216898ec6",
+            "type": "MoveController",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Bone.cs",
+            "guid": "bcb169172ef9b7bc997952514e2fab16",
+            "type": "Spine.Bone",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Anim.cs",
+            "guid": "cc126c0f8575d6c32f9ea6fa28d59e20",
+            "type": "Anim",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/PhysicsConstraintMixTimeline.cs",
+            "guid": "dc974d8cf49b50a47be5709b112fb75c",
+            "type": "Spine.PhysicsConstraintMixTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/FragmentCombineInteract.cs",
+            "guid": "dc3bf0c00e5aacdcf49c0bb253ec34c9",
+            "type": "FragmentCombineInteract",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Event.cs",
+            "guid": "ec8b2b6e21419f7bf004064a501f9c99",
+            "type": "Spine.Event",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/IInteractable.cs",
+            "guid": "ecdf6657b70bedb21287e98d6964b435",
+            "type": "IInteractable",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/CharContor.cs",
+            "guid": "0d861f5a4f0ba6eb06549cd6866f8e7d",
+            "type": "CharContor",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/BoundingBoxFollower.cs",
+            "guid": "0d87aab5d8a512d9b9794c0dbe0bf83a",
+            "type": "Spine.Unity.BoundingBoxFollower",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/GardenChatProtocol.cs",
+            "guid": "1d76361535c4ed746b72c4a2c0d76de1",
+            "type": "GardenChatProtocol",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SkeletonRagdoll2D.cs",
+            "guid": "1dbfb4450c763ecce38e613700665e1a",
+            "type": "Spine.Unity.Examples.SkeletonRagdoll2D",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TMPro/Examples/Benchmark01.cs",
+            "guid": "2dce2f3a66b559d26c4169ce420c9935",
+            "type": "TMPro.Examples.Benchmark01",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/RGB2Timeline.cs",
+            "guid": "5d649dfd878a3de4e86088ad781b235b",
+            "type": "Spine.RGB2Timeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/ConstrainedCamera.cs",
+            "guid": "5d78b8361bfb1cc9b4f930ff577f9691",
+            "type": "Spine.Unity.Examples.ConstrainedCamera",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TMPro/Examples/Benchmark04.cs",
+            "guid": "6d7b6d2813f1e8bd2fab94941f6982c1",
+            "type": "TMPro.Examples.Benchmark04",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/MathUtils.cs",
+            "guid": "6d5fe598df53619841cf4449c4279a41",
+            "type": "Spine.MathUtils",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SpineGauge.cs",
+            "guid": "7d0e4501c6a80736cdf185bcea9bf57f",
+            "type": "Spine.Unity.Examples.SpineGauge",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/FollowLocationRigidbody2D.cs",
+            "guid": "ad83e415154eae8f6ec7c758e103c606",
+            "type": "Spine.Unity.FollowLocationRigidbody2D",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Bullet.cs",
+            "guid": "ad7f0f2213b612598d6477d0e820cf2e",
+            "type": "Bullet",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SpineboyBodyTilt.cs",
+            "guid": "bdac84e246a6dd3cc46aac791dee48f7",
+            "type": "Spine.Unity.Examples.SpineboyBodyTilt",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/AtlasPage.cs",
+            "guid": "bdae6bb321452b8438ade3399f6cb154",
+            "type": "Spine.AtlasPage",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/IkConstraint.cs",
+            "guid": "bd1fee720b10e53985b3f38392aec3a6",
+            "type": "Spine.IkConstraint",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Json.cs",
+            "guid": "cd5269b1e67fa0ade811f57e34ce9317",
+            "type": "Spine.Json",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SpineboyTargetControllerGraphic.cs",
+            "guid": "cdb74dd252ac58859dce5113132e16f6",
+            "type": "Spine.Unity.Examples.SpineboyTargetControllerGraphic",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SkeletonRenderSeparator.cs",
+            "guid": "cdaf766153b52e8e947b9b571677c3ee",
+            "type": "Spine.Unity.SkeletonRenderSeparator",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/AttackSpineboy.cs",
+            "guid": "dd19f77cc1f849241ced5980086415b7",
+            "type": "Spine.Unity.Examples.AttackSpineboy",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/PathAttachment.cs",
+            "guid": "dd6be268e08be2b8cd493a8d7a63a557",
+            "type": "Spine.PathAttachment",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Main.cs",
+            "guid": "ed113cac4f597fbafb441771910b0e67",
+            "type": "Main",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/RenderExistingMesh.cs",
+            "guid": "ed6aad5ebdccbb832467c1e7ff4c3699",
+            "type": "Spine.Unity.Examples.RenderExistingMesh",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/TransformConstraint.cs",
+            "guid": "fdaacd2a446a2a5755226848d9bb2082",
+            "type": "Spine.TransformConstraint",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/SkeletonJson.cs",
+            "guid": "0e9e2a77ee309b10947f0ffbe030be14",
+            "type": "Spine.SkeletonJson",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/TransformConstraintTimeline.cs",
+            "guid": "1e2095bb295adea48b714d91d184b474",
+            "type": "Spine.TransformConstraintTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SkeletonUtilityEyeConstraint.cs",
+            "guid": "3ec423656bdd15646659b8e30ef5679d",
+            "type": "Spine.Unity.Examples.SkeletonUtilityEyeConstraint",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/ScaleTimeline.cs",
+            "guid": "3e2e2b03e72d1c34fa4042cdd2858625",
+            "type": "Spine.ScaleTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/CurveTimeline.cs",
+            "guid": "4e66b36d0d147a947bff23e6bdf34f5e",
+            "type": "Spine.CurveTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Move3D.cs",
+            "guid": "4e8d84ef53c0abbd3ccd9bc93bb9d7e9",
+            "type": "Move3D",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.State.dll",
+            "guid": "6eb707c38b47581331543c5818683537",
+            "type": "Unity.VisualScripting.StateGraphAsset",
+            "assembly": "Unity.VisualScripting.State",
+            "fileID": -1457404357
+        },
+        {
+            "path": "Assets/Plugins/Unity.VisualScripting.State.dll",
+            "guid": "6eb707c38b47581331543c5818683537",
+            "type": "Unity.VisualScripting.StateMachine",
+            "assembly": "Unity.VisualScripting.State",
+            "fileID": 2069524103
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/RotatePuzzleInteraction.cs",
+            "guid": "6e381452b0feab2f695ddc66508167b0",
+            "type": "RotatePuzzleInteraction",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/RGBA2Timeline.cs",
+            "guid": "7e0e226d90403a54e93cca83c2c24ba0",
+            "type": "Spine.RGBA2Timeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/PhotoSystem.cs",
+            "guid": "8ed0ed49ed89b8fd03a759cf44adce67",
+            "type": "PhotoSystem",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/EquipsVisualsComponentExample.cs",
+            "guid": "8eb32575737c87205c23bd8ead44a7d5",
+            "type": "Spine.Unity.Examples.EquipsVisualsComponentExample",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/SequenceTimeline.cs",
+            "guid": "8e99f69f72da1864fb329e04985bbae6",
+            "type": "Spine.SequenceTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SpineTransformConstraint.cs",
+            "guid": "8e4a45a8e87f8bd42961933eb9bbb1f9",
+            "type": "Spine.Unity.SpineTransformConstraint",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SkeletonMecanim.cs",
+            "guid": "8e5ce0da7ed5acb20b2a2fd9f5eca573",
+            "type": "Spine.Unity.SkeletonMecanim",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/GardenNavigationState.cs",
+            "guid": "8e4ebc357c8e39f47b527acbb59ab5fa",
+            "type": "GardenNavigationState",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TMPro/Examples/TMP_TextSelector_A.cs",
+            "guid": "9e740b8b0ef376f7ef63ead313fc8c51",
+            "type": "TMPro.Examples.TMP_TextSelector_A",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/MathUtilities.cs",
+            "guid": "aef6b73a833e59cd3aad5fd78b8806f0",
+            "type": "Spine.Unity.MathUtilities",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/PointFollower.cs",
+            "guid": "ae2acd43a163ac954e09467d2ecceabf",
+            "type": "Spine.Unity.PointFollower",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Agent.cs",
+            "guid": "aedb5cc420b21768fa78282d0a8bfcb9",
+            "type": "Agent",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/PhotoDestroyEventListener.cs",
+            "guid": "be073b1a46d2b8f4d95aaef166b3f434",
+            "type": "PhotoDestroyEventListener",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/PhysicsConstraintTimeline.cs",
+            "guid": "be9f41a66fb5a474b922764c050c202f",
+            "type": "Spine.PhysicsConstraintTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SkeletonUtilityKinematicShadow.cs",
+            "guid": "ee888f3c6e6b77d44575cae0c0d3e5dc",
+            "type": "Spine.Unity.Examples.SkeletonUtilityKinematicShadow",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TeleportInteract.cs",
+            "guid": "ee5d9105c23f4620522eea570eb482e6",
+            "type": "TeleportInteract",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/ScaleXTimeline.cs",
+            "guid": "fe649b9a6c371be4a9faad079c5f6308",
+            "type": "Spine.ScaleXTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SpineSlot.cs",
+            "guid": "fe9b10c4fd207354398e52ec252cebb0",
+            "type": "Spine.Unity.SpineSlot",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SkeletonGraphic.cs",
+            "guid": "fe2f04b5e09bd99e8a0db5c8f3eded21",
+            "type": "Spine.Unity.SkeletonGraphic",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/PhysicsConstraintResetTimeline.cs",
+            "guid": "0f63696dec1158e41be03a1ee6cdc925",
+            "type": "Spine.PhysicsConstraintResetTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/UniversalCamera.cs",
+            "guid": "0f4526c74c090c1c668dcaeb5b8830c1",
+            "type": "UniversalCamera",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/BoneData.cs",
+            "guid": "0f6e26d6c82529cd22e6b6e70c81184b",
+            "type": "Spine.BoneData",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/EventTimeline.cs",
+            "guid": "1f940a7465fd3504fbe7fe0a3f15dee4",
+            "type": "Spine.EventTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Plugins/Unity.Timeline.dll",
+            "guid": "1f79187d04fa6fdd168e19d4bafe7dfa",
+            "type": "UnityEngine.Timeline.ActivationPlayableAsset",
+            "assembly": "Unity.Timeline",
+            "fileID": 442072544
+        },
+        {
+            "path": "Assets/Plugins/Unity.Timeline.dll",
+            "guid": "1f79187d04fa6fdd168e19d4bafe7dfa",
+            "type": "UnityEngine.Timeline.ActivationTrack",
+            "assembly": "Unity.Timeline",
+            "fileID": 46519060
+        },
+        {
+            "path": "Assets/Plugins/Unity.Timeline.dll",
+            "guid": "1f79187d04fa6fdd168e19d4bafe7dfa",
+            "type": "UnityEngine.Timeline.AnimationPlayableAsset",
+            "assembly": "Unity.Timeline",
+            "fileID": 2024714994
+        },
+        {
+            "path": "Assets/Plugins/Unity.Timeline.dll",
+            "guid": "1f79187d04fa6fdd168e19d4bafe7dfa",
+            "type": "UnityEngine.Timeline.AnimationTrack",
+            "assembly": "Unity.Timeline",
+            "fileID": 1467732076
+        },
+        {
+            "path": "Assets/Plugins/Unity.Timeline.dll",
+            "guid": "1f79187d04fa6fdd168e19d4bafe7dfa",
+            "type": "UnityEngine.Timeline.AudioPlayableAsset",
+            "assembly": "Unity.Timeline",
+            "fileID": -1977359656
+        },
+        {
+            "path": "Assets/Plugins/Unity.Timeline.dll",
+            "guid": "1f79187d04fa6fdd168e19d4bafe7dfa",
+            "type": "UnityEngine.Timeline.AudioTrack",
+            "assembly": "Unity.Timeline",
+            "fileID": -2113462093
+        },
+        {
+            "path": "Assets/Plugins/Unity.Timeline.dll",
+            "guid": "1f79187d04fa6fdd168e19d4bafe7dfa",
+            "type": "UnityEngine.Timeline.BasicPlayableBehaviour",
+            "assembly": "Unity.Timeline",
+            "fileID": -631812722
+        },
+        {
+            "path": "Assets/Plugins/Unity.Timeline.dll",
+            "guid": "1f79187d04fa6fdd168e19d4bafe7dfa",
+            "type": "UnityEngine.Timeline.ControlPlayableAsset",
+            "assembly": "Unity.Timeline",
+            "fileID": -1670381969
+        },
+        {
+            "path": "Assets/Plugins/Unity.Timeline.dll",
+            "guid": "1f79187d04fa6fdd168e19d4bafe7dfa",
+            "type": "UnityEngine.Timeline.ControlTrack",
+            "assembly": "Unity.Timeline",
+            "fileID": -1095772578
+        },
+        {
+            "path": "Assets/Plugins/Unity.Timeline.dll",
+            "guid": "1f79187d04fa6fdd168e19d4bafe7dfa",
+            "type": "UnityEngine.Timeline.GroupTrack",
+            "assembly": "Unity.Timeline",
+            "fileID": -1544527758
+        },
+        {
+            "path": "Assets/Plugins/Unity.Timeline.dll",
+            "guid": "1f79187d04fa6fdd168e19d4bafe7dfa",
+            "type": "UnityEngine.Timeline.Marker",
+            "assembly": "Unity.Timeline",
+            "fileID": 1935730151
+        },
+        {
+            "path": "Assets/Plugins/Unity.Timeline.dll",
+            "guid": "1f79187d04fa6fdd168e19d4bafe7dfa",
+            "type": "UnityEngine.Timeline.MarkerTrack",
+            "assembly": "Unity.Timeline",
+            "fileID": -119666388
+        },
+        {
+            "path": "Assets/Plugins/Unity.Timeline.dll",
+            "guid": "1f79187d04fa6fdd168e19d4bafe7dfa",
+            "type": "UnityEngine.Timeline.PlayableTrack",
+            "assembly": "Unity.Timeline",
+            "fileID": 1778877366
+        },
+        {
+            "path": "Assets/Plugins/Unity.Timeline.dll",
+            "guid": "1f79187d04fa6fdd168e19d4bafe7dfa",
+            "type": "UnityEngine.Timeline.SignalAsset",
+            "assembly": "Unity.Timeline",
+            "fileID": -561356381
+        },
+        {
+            "path": "Assets/Plugins/Unity.Timeline.dll",
+            "guid": "1f79187d04fa6fdd168e19d4bafe7dfa",
+            "type": "UnityEngine.Timeline.SignalEmitter",
+            "assembly": "Unity.Timeline",
+            "fileID": 619702795
+        },
+        {
+            "path": "Assets/Plugins/Unity.Timeline.dll",
+            "guid": "1f79187d04fa6fdd168e19d4bafe7dfa",
+            "type": "UnityEngine.Timeline.SignalReceiver",
+            "assembly": "Unity.Timeline",
+            "fileID": -1490623707
+        },
+        {
+            "path": "Assets/Plugins/Unity.Timeline.dll",
+            "guid": "1f79187d04fa6fdd168e19d4bafe7dfa",
+            "type": "UnityEngine.Timeline.SignalTrack",
+            "assembly": "Unity.Timeline",
+            "fileID": 661751997
+        },
+        {
+            "path": "Assets/Plugins/Unity.Timeline.dll",
+            "guid": "1f79187d04fa6fdd168e19d4bafe7dfa",
+            "type": "UnityEngine.Timeline.TimelineAsset",
+            "assembly": "Unity.Timeline",
+            "fileID": 337831424
+        },
+        {
+            "path": "Assets/Plugins/Unity.Timeline.dll",
+            "guid": "1f79187d04fa6fdd168e19d4bafe7dfa",
+            "type": "UnityEngine.Timeline.TrackAsset",
+            "assembly": "Unity.Timeline",
+            "fileID": -1261509315
+        },
+        {
+            "path": "Assets/Plugins/Unity.AI.Navigation.dll",
+            "guid": "2fa277733cf6e1533c5b7283121f7261",
+            "type": "Unity.AI.Navigation.NavMeshLink",
+            "assembly": "Unity.AI.Navigation",
+            "fileID": -1895765868
+        },
+        {
+            "path": "Assets/Plugins/Unity.AI.Navigation.dll",
+            "guid": "2fa277733cf6e1533c5b7283121f7261",
+            "type": "Unity.AI.Navigation.NavMeshModifier",
+            "assembly": "Unity.AI.Navigation",
+            "fileID": 931580374
+        },
+        {
+            "path": "Assets/Plugins/Unity.AI.Navigation.dll",
+            "guid": "2fa277733cf6e1533c5b7283121f7261",
+            "type": "Unity.AI.Navigation.NavMeshModifierVolume",
+            "assembly": "Unity.AI.Navigation",
+            "fileID": 1722866121
+        },
+        {
+            "path": "Assets/Plugins/Unity.AI.Navigation.dll",
+            "guid": "2fa277733cf6e1533c5b7283121f7261",
+            "type": "Unity.AI.Navigation.NavMeshSurface",
+            "assembly": "Unity.AI.Navigation",
+            "fileID": -91948227
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/PowOut.cs",
+            "guid": "3fb0c7b5e1cb5234e950cc5e50cc9641",
+            "type": "Spine.PowOut",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/AsMove.cs",
+            "guid": "4f5b65d02dfe2316f14729a3d7ab8b53",
+            "type": "AsMove",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TMPro/Examples/VertexShakeA.cs",
+            "guid": "6fc005c7e23ff6c2592fcc6544ac9c8a",
+            "type": "TMPro.Examples.VertexShakeA",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/BlendModeMaterialsAsset.cs",
+            "guid": "6f5c6eed526451afe7b3a9e838efc4ad",
+            "type": "Spine.Unity.BlendModeMaterialsAsset",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/LoadSpire.cs",
+            "guid": "7fc01790c5043e98639f78289537167c",
+            "type": "LoadSpire",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/PhysicsConstraintWindTimeline.cs",
+            "guid": "7f243b3438bd6f044a743043325db0fb",
+            "type": "Spine.PhysicsConstraintWindTimeline",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/Goblins.cs",
+            "guid": "8f1cd39890e2b19da7ce01d96f67d95c",
+            "type": "Spine.Unity.Examples.Goblins",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/UIManager.cs",
+            "guid": "8fee9c72e836bc0b2aee6c80f9b602fb",
+            "type": "UIManager",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SkeletonRenderTextureBase.cs",
+            "guid": "af090dd120dfdade1d0f2e3418c2a9c4",
+            "type": "Spine.Unity.Examples.SkeletonRenderTextureBase",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/SkeletonRendererCustomMaterials.cs",
+            "guid": "af7e956d6e8746df249b19cf5944bd32",
+            "type": "Spine.Unity.SkeletonRendererCustomMaterials",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/OutlineSkeletonGraphic.cs",
+            "guid": "cf405c913e043aef9ff3975cedcb4606",
+            "type": "Spine.Unity.Examples.OutlineSkeletonGraphic",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/DummyMecanimControllerExample.cs",
+            "guid": "dfac89ec5123953f4dd7f873e93eded7",
+            "type": "Spine.Unity.Examples.DummyMecanimControllerExample",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TMPro/TMP_PhoneNumberValidator.cs",
+            "guid": "ef463a078c3091e4533b2fbdcc487a4f",
+            "type": "TMPro.TMP_PhoneNumberValidator",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/SpineboyBeginnerInput.cs",
+            "guid": "ef9e2d0b0eae3f5aa303676120562f1e",
+            "type": "Spine.Unity.Examples.SpineboyBeginnerInput",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/Spine/Unity/Examples/MixAndMatchSkinsButtonExample.cs",
+            "guid": "ff36a323d0d1a089843e59376de37b74",
+            "type": "Spine.Unity.Examples.MixAndMatchSkinsButtonExample",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        },
+        {
+            "path": "Assets/Scripts/Assembly-CSharp/TMPro/Examples/Benchmark02.cs",
+            "guid": "ff0fb97368bda127693108d5e4753dc4",
+            "type": "TMPro.Examples.Benchmark02",
+            "assembly": "Assembly-CSharp",
+            "fileID": 11500000
+        }
+    ]
+}

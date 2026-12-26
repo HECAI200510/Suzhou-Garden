@@ -1,0 +1,676 @@
+{
+  "mappedTypes": 184,
+  "replacedReferences": 658,
+  "changes": [
+    {
+      "path": "Assets\\AnimationClip\\book.anim",
+      "count": 2,
+      "types": [
+        "UnityEngine.UI.Image"
+      ]
+    },
+    {
+      "path": "Assets\\AnimationClip\\book2.anim",
+      "count": 2,
+      "types": [
+        "UnityEngine.UI.Image"
+      ]
+    },
+    {
+      "path": "Assets\\AnimationClip\\book3.anim",
+      "count": 2,
+      "types": [
+        "UnityEngine.UI.Image"
+      ]
+    },
+    {
+      "path": "Assets\\AnimationClip\\book4.anim",
+      "count": 2,
+      "types": [
+        "UnityEngine.UI.Image"
+      ]
+    },
+    {
+      "path": "Assets\\AnimationClip\\book5.anim",
+      "count": 2,
+      "types": [
+        "UnityEngine.UI.Image"
+      ]
+    },
+    {
+      "path": "Assets\\GameObject\\DebugUIBitField.prefab",
+      "count": 171,
+      "types": [
+        "UnityEngine.Rendering.UI.DebugUIHandlerBitField",
+        "UnityEngine.Rendering.UI.DebugUIHandlerContainer",
+        "UnityEngine.Rendering.UI.DebugUIHandlerIndirectToggle",
+        "UnityEngine.Rendering.UI.UIFoldout",
+        "UnityEngine.UI.ContentSizeFitter",
+        "UnityEngine.UI.Image",
+        "UnityEngine.UI.Text",
+        "UnityEngine.UI.Toggle",
+        "UnityEngine.UI.VerticalLayoutGroup"
+      ]
+    },
+    {
+      "path": "Assets\\GameObject\\DebugUIButton.prefab",
+      "count": 4,
+      "types": [
+        "UnityEngine.Rendering.UI.DebugUIHandlerButton",
+        "UnityEngine.UI.Button",
+        "UnityEngine.UI.Image",
+        "UnityEngine.UI.Text"
+      ]
+    },
+    {
+      "path": "Assets\\GameObject\\DebugUIColor.prefab",
+      "count": 24,
+      "types": [
+        "UnityEngine.Rendering.UI.DebugUIHandlerColor",
+        "UnityEngine.Rendering.UI.DebugUIHandlerContainer",
+        "UnityEngine.Rendering.UI.DebugUIHandlerIndirectFloatField",
+        "UnityEngine.Rendering.UI.UIFoldout",
+        "UnityEngine.UI.ContentSizeFitter",
+        "UnityEngine.UI.Image",
+        "UnityEngine.UI.Text",
+        "UnityEngine.UI.VerticalLayoutGroup"
+      ]
+    },
+    {
+      "path": "Assets\\GameObject\\DebugUIEnumField.prefab",
+      "count": 7,
+      "types": [
+        "UnityEngine.Rendering.UI.DebugUIHandlerEnumField",
+        "UnityEngine.UI.Button",
+        "UnityEngine.UI.Text"
+      ]
+    },
+    {
+      "path": "Assets\\GameObject\\DebugUIEnumHistory.prefab",
+      "count": 3,
+      "types": [
+        "UnityEngine.Rendering.UI.DebugUIHandlerEnumHistory",
+        "UnityEngine.UI.Text"
+      ]
+    },
+    {
+      "path": "Assets\\GameObject\\DebugUIFloatField.prefab",
+      "count": 11,
+      "types": [
+        "UnityEngine.Rendering.UI.DebugUIHandlerFloatField",
+        "UnityEngine.UI.Button",
+        "UnityEngine.UI.Text"
+      ]
+    },
+    {
+      "path": "Assets\\GameObject\\DebugUIFoldout.prefab",
+      "count": 11,
+      "types": [
+        "UnityEngine.Rendering.UI.DebugUIHandlerContainer",
+        "UnityEngine.Rendering.UI.DebugUIHandlerFoldout",
+        "UnityEngine.Rendering.UI.UIFoldout",
+        "UnityEngine.UI.ContentSizeFitter",
+        "UnityEngine.UI.Image",
+        "UnityEngine.UI.Text",
+        "UnityEngine.UI.VerticalLayoutGroup"
+      ]
+    },
+    {
+      "path": "Assets\\GameObject\\DebugUIGroup.prefab",
+      "count": 8,
+      "types": [
+        "UnityEngine.Rendering.UI.DebugUIHandlerContainer",
+        "UnityEngine.Rendering.UI.DebugUIHandlerGroup",
+        "UnityEngine.UI.ContentSizeFitter",
+        "UnityEngine.UI.Image",
+        "UnityEngine.UI.Text",
+        "UnityEngine.UI.VerticalLayoutGroup"
+      ]
+    },
+    {
+      "path": "Assets\\GameObject\\DebugUIHBox.prefab",
+      "count": 4,
+      "types": [
+        "UnityEngine.Rendering.UI.DebugUIHandlerContainer",
+        "UnityEngine.Rendering.UI.DebugUIHandlerHBox",
+        "UnityEngine.UI.ContentSizeFitter",
+        "UnityEngine.UI.HorizontalLayoutGroup"
+      ]
+    },
+    {
+      "path": "Assets\\GameObject\\DebugUIIntField.prefab",
+      "count": 11,
+      "types": [
+        "UnityEngine.Rendering.UI.DebugUIHandlerIntField",
+        "UnityEngine.UI.Button",
+        "UnityEngine.UI.Text"
+      ]
+    },
+    {
+      "path": "Assets\\GameObject\\DebugUIMessageBox.prefab",
+      "count": 5,
+      "types": [
+        "UnityEngine.Rendering.UI.DebugUIHandlerMessageBox",
+        "UnityEngine.UI.ContentSizeFitter",
+        "UnityEngine.UI.Image",
+        "UnityEngine.UI.Text",
+        "UnityEngine.UI.VerticalLayoutGroup"
+      ]
+    },
+    {
+      "path": "Assets\\GameObject\\DebugUIObject.prefab",
+      "count": 3,
+      "types": [
+        "UnityEngine.Rendering.UI.DebugUIHandlerObject",
+        "UnityEngine.UI.Text"
+      ]
+    },
+    {
+      "path": "Assets\\GameObject\\DebugUIObjectList.prefab",
+      "count": 7,
+      "types": [
+        "UnityEngine.Rendering.UI.DebugUIHandlerObjectList",
+        "UnityEngine.UI.Button",
+        "UnityEngine.UI.Text"
+      ]
+    },
+    {
+      "path": "Assets\\GameObject\\DebugUIObjectPopupField.prefab",
+      "count": 7,
+      "types": [
+        "UnityEngine.Rendering.UI.DebugUIHandlerObjectPopupField",
+        "UnityEngine.UI.Button",
+        "UnityEngine.UI.Text"
+      ]
+    },
+    {
+      "path": "Assets\\GameObject\\DebugUIPanel.prefab",
+      "count": 34,
+      "types": [
+        "UnityEngine.EventSystems.EventTrigger",
+        "UnityEngine.Rendering.UI.DebugUIHandlerContainer",
+        "UnityEngine.Rendering.UI.DebugUIHandlerPanel",
+        "UnityEngine.UI.Button",
+        "UnityEngine.UI.ContentSizeFitter",
+        "UnityEngine.UI.Image",
+        "UnityEngine.UI.LayoutElement",
+        "UnityEngine.UI.Mask",
+        "UnityEngine.UI.ScrollRect",
+        "UnityEngine.UI.Scrollbar",
+        "UnityEngine.UI.Text",
+        "UnityEngine.UI.VerticalLayoutGroup"
+      ]
+    },
+    {
+      "path": "Assets\\GameObject\\DebugUIProgressBar.prefab",
+      "count": 4,
+      "types": [
+        "UnityEngine.Rendering.UI.DebugUIHandlerProgressBar",
+        "UnityEngine.UI.Image",
+        "UnityEngine.UI.Text"
+      ]
+    },
+    {
+      "path": "Assets\\GameObject\\DebugUIRow.prefab",
+      "count": 11,
+      "types": [
+        "UnityEngine.Rendering.UI.DebugUIHandlerContainer",
+        "UnityEngine.Rendering.UI.DebugUIHandlerRow",
+        "UnityEngine.Rendering.UI.UIFoldout",
+        "UnityEngine.UI.ContentSizeFitter",
+        "UnityEngine.UI.Image",
+        "UnityEngine.UI.Text",
+        "UnityEngine.UI.VerticalLayoutGroup"
+      ]
+    },
+    {
+      "path": "Assets\\GameObject\\DebugUIToggle.prefab",
+      "count": 5,
+      "types": [
+        "UnityEngine.Rendering.UI.DebugUIHandlerToggle",
+        "UnityEngine.UI.Image",
+        "UnityEngine.UI.Text",
+        "UnityEngine.UI.Toggle"
+      ]
+    },
+    {
+      "path": "Assets\\GameObject\\DebugUIToggleHistory.prefab",
+      "count": 5,
+      "types": [
+        "UnityEngine.Rendering.UI.DebugUIHandlerToggleHistory",
+        "UnityEngine.UI.Image",
+        "UnityEngine.UI.Text",
+        "UnityEngine.UI.Toggle"
+      ]
+    },
+    {
+      "path": "Assets\\GameObject\\DebugUIUIntField.prefab",
+      "count": 11,
+      "types": [
+        "UnityEngine.Rendering.UI.DebugUIHandlerUIntField",
+        "UnityEngine.UI.Button",
+        "UnityEngine.UI.Text"
+      ]
+    },
+    {
+      "path": "Assets\\GameObject\\DebugUIValue.prefab",
+      "count": 3,
+      "types": [
+        "UnityEngine.Rendering.UI.DebugUIHandlerValue",
+        "UnityEngine.UI.Text"
+      ]
+    },
+    {
+      "path": "Assets\\GameObject\\DebugUIValuePersistent.prefab",
+      "count": 3,
+      "types": [
+        "UnityEngine.Rendering.UI.DebugUIHandlerValue",
+        "UnityEngine.UI.Text"
+      ]
+    },
+    {
+      "path": "Assets\\GameObject\\DebugUIValueTuple.prefab",
+      "count": 3,
+      "types": [
+        "UnityEngine.Rendering.UI.DebugUIHandlerValueTuple",
+        "UnityEngine.UI.Text"
+      ]
+    },
+    {
+      "path": "Assets\\GameObject\\DebugUIVBox.prefab",
+      "count": 4,
+      "types": [
+        "UnityEngine.Rendering.UI.DebugUIHandlerContainer",
+        "UnityEngine.Rendering.UI.DebugUIHandlerVBox",
+        "UnityEngine.UI.ContentSizeFitter",
+        "UnityEngine.UI.VerticalLayoutGroup"
+      ]
+    },
+    {
+      "path": "Assets\\GameObject\\DebugUIVector2.prefab",
+      "count": 17,
+      "types": [
+        "UnityEngine.Rendering.UI.DebugUIHandlerContainer",
+        "UnityEngine.Rendering.UI.DebugUIHandlerIndirectFloatField",
+        "UnityEngine.Rendering.UI.DebugUIHandlerVector2",
+        "UnityEngine.Rendering.UI.UIFoldout",
+        "UnityEngine.UI.ContentSizeFitter",
+        "UnityEngine.UI.Image",
+        "UnityEngine.UI.Text",
+        "UnityEngine.UI.VerticalLayoutGroup"
+      ]
+    },
+    {
+      "path": "Assets\\GameObject\\DebugUIVector3.prefab",
+      "count": 20,
+      "types": [
+        "UnityEngine.Rendering.UI.DebugUIHandlerContainer",
+        "UnityEngine.Rendering.UI.DebugUIHandlerIndirectFloatField",
+        "UnityEngine.Rendering.UI.DebugUIHandlerVector3",
+        "UnityEngine.Rendering.UI.UIFoldout",
+        "UnityEngine.UI.ContentSizeFitter",
+        "UnityEngine.UI.Image",
+        "UnityEngine.UI.Text",
+        "UnityEngine.UI.VerticalLayoutGroup"
+      ]
+    },
+    {
+      "path": "Assets\\GameObject\\DebugUIVector4.prefab",
+      "count": 23,
+      "types": [
+        "UnityEngine.Rendering.UI.DebugUIHandlerContainer",
+        "UnityEngine.Rendering.UI.DebugUIHandlerIndirectFloatField",
+        "UnityEngine.Rendering.UI.DebugUIHandlerVector4",
+        "UnityEngine.Rendering.UI.UIFoldout",
+        "UnityEngine.UI.ContentSizeFitter",
+        "UnityEngine.UI.Image",
+        "UnityEngine.UI.Text",
+        "UnityEngine.UI.VerticalLayoutGroup"
+      ]
+    },
+    {
+      "path": "Assets\\GameObject\\Image.prefab",
+      "count": 3,
+      "types": [
+        "UnityEngine.UI.Button",
+        "UnityEngine.UI.Image",
+        "UnityEngine.UI.RawImage"
+      ]
+    },
+    {
+      "path": "Assets\\MonoBehaviour\\boat.playable",
+      "count": 2,
+      "types": [
+        "UnityEngine.Timeline.AnimationTrack",
+        "UnityEngine.Timeline.TimelineAsset"
+      ]
+    },
+    {
+      "path": "Assets\\MonoBehaviour\\ColorLookup.asset",
+      "count": 1,
+      "types": [
+        "UnityEngine.Rendering.Universal.ColorLookup"
+      ]
+    },
+    {
+      "path": "Assets\\MonoBehaviour\\DENG SDF.asset",
+      "count": 1,
+      "types": [
+        "TMPro.TMP_FontAsset"
+      ]
+    },
+    {
+      "path": "Assets\\MonoBehaviour\\Global Volume Profile.asset",
+      "count": 1,
+      "types": [
+        "UnityEngine.Rendering.VolumeProfile"
+      ]
+    },
+    {
+      "path": "Assets\\MonoBehaviour\\NotoSansSC-Regular SDF.asset",
+      "count": 1,
+      "types": [
+        "TMPro.TMP_FontAsset"
+      ]
+    },
+    {
+      "path": "Assets\\MonoBehaviour\\PostProcessData.asset",
+      "count": 1,
+      "types": [
+        "UnityEngine.Rendering.Universal.PostProcessData"
+      ]
+    },
+    {
+      "path": "Assets\\MonoBehaviour\\Render Hidden World.asset",
+      "count": 1,
+      "types": [
+        "UnityEngine.Experimental.Rendering.Universal.RenderObjects"
+      ]
+    },
+    {
+      "path": "Assets\\MonoBehaviour\\SSAO.asset",
+      "count": 1,
+      "types": [
+        "UnityEngine.Rendering.Universal.ScreenSpaceAmbientOcclusion"
+      ]
+    },
+    {
+      "path": "Assets\\MonoBehaviour\\SSAO_0.asset",
+      "count": 1,
+      "types": [
+        "UnityEngine.Rendering.Universal.ScreenSpaceAmbientOcclusion"
+      ]
+    },
+    {
+      "path": "Assets\\MonoBehaviour\\UniversalRenderPipelineGlobalSettings.asset",
+      "count": 1,
+      "types": [
+        "UnityEngine.Rendering.Universal.UniversalRenderPipelineGlobalSettings"
+      ]
+    },
+    {
+      "path": "Assets\\MonoBehaviour\\URP-Balanced-Renderer.asset",
+      "count": 1,
+      "types": [
+        "UnityEngine.Rendering.Universal.UniversalRendererData"
+      ]
+    },
+    {
+      "path": "Assets\\MonoBehaviour\\URP-Balanced.asset",
+      "count": 1,
+      "types": [
+        "UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset"
+      ]
+    },
+    {
+      "path": "Assets\\MonoBehaviour\\URP-HighFidelity-Renderer.asset",
+      "count": 1,
+      "types": [
+        "UnityEngine.Rendering.Universal.UniversalRendererData"
+      ]
+    },
+    {
+      "path": "Assets\\MonoBehaviour\\URP-HighFidelity.asset",
+      "count": 1,
+      "types": [
+        "UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset"
+      ]
+    },
+    {
+      "path": "Assets\\MonoBehaviour\\URP-Performant-Renderer.asset",
+      "count": 1,
+      "types": [
+        "UnityEngine.Rendering.Universal.UniversalRendererData"
+      ]
+    },
+    {
+      "path": "Assets\\MonoBehaviour\\URP-Performant.asset",
+      "count": 1,
+      "types": [
+        "UnityEngine.Rendering.Universal.UniversalRenderPipelineAsset"
+      ]
+    },
+    {
+      "path": "Assets\\MonoBehaviour\\xiufu_ABCDesc.asset",
+      "count": 1,
+      "types": [
+        "UnityEngine.Formats.Alembic.Importer.AlembicStreamDescriptor"
+      ]
+    },
+    {
+      "path": "Assets\\MonoBehaviour\\XRSystemData.asset",
+      "count": 1,
+      "types": [
+        "UnityEngine.Rendering.Universal.XRSystemData"
+      ]
+    },
+    {
+      "path": "Assets\\Resources\\DebugUICanvas.prefab",
+      "count": 3,
+      "types": [
+        "UnityEngine.Rendering.UI.DebugUIHandlerCanvas",
+        "UnityEngine.UI.CanvasScaler",
+        "UnityEngine.UI.GraphicRaycaster"
+      ]
+    },
+    {
+      "path": "Assets\\Resources\\DebugUIPersistentCanvas.prefab",
+      "count": 6,
+      "types": [
+        "UnityEngine.Rendering.UI.DebugUIHandlerPersistentCanvas",
+        "UnityEngine.UI.CanvasScaler",
+        "UnityEngine.UI.ContentSizeFitter",
+        "UnityEngine.UI.GraphicRaycaster",
+        "UnityEngine.UI.Image",
+        "UnityEngine.UI.VerticalLayoutGroup"
+      ]
+    },
+    {
+      "path": "Assets\\Resources\\TMP Settings.asset",
+      "count": 1,
+      "types": [
+        "TMPro.TMP_Settings"
+      ]
+    },
+    {
+      "path": "Assets\\Scenes\\level0.unity",
+      "count": 113,
+      "types": [
+        "TMPro.TMP_InputField",
+        "TMPro.TextMeshProUGUI",
+        "Unity.AI.Navigation.NavMeshSurface",
+        "UnityEngine.EventSystems.EventSystem",
+        "UnityEngine.EventSystems.StandaloneInputModule",
+        "UnityEngine.Formats.Alembic.Importer.AlembicCustomData",
+        "UnityEngine.Formats.Alembic.Importer.AlembicStreamPlayer",
+        "UnityEngine.Rendering.Universal.UniversalAdditionalCameraData",
+        "UnityEngine.Rendering.Universal.UniversalAdditionalLightData",
+        "UnityEngine.Rendering.Volume",
+        "UnityEngine.UI.Button",
+        "UnityEngine.UI.CanvasScaler",
+        "UnityEngine.UI.GraphicRaycaster",
+        "UnityEngine.UI.GridLayoutGroup",
+        "UnityEngine.UI.Image",
+        "UnityEngine.UI.LayoutElement",
+        "UnityEngine.UI.Mask",
+        "UnityEngine.UI.RawImage",
+        "UnityEngine.UI.RectMask2D",
+        "UnityEngine.UI.ScrollRect",
+        "UnityEngine.UI.Text"
+      ]
+    },
+    {
+      "path": "Assets\\Resources\\color gradient presets\\Blue to Purple - Vertical.asset",
+      "count": 1,
+      "types": [
+        "TMPro.TMP_ColorGradient"
+      ]
+    },
+    {
+      "path": "Assets\\Resources\\color gradient presets\\Dark to Light Green - Vertical.asset",
+      "count": 1,
+      "types": [
+        "TMPro.TMP_ColorGradient"
+      ]
+    },
+    {
+      "path": "Assets\\Resources\\color gradient presets\\Light to Dark Green - Vertical.asset",
+      "count": 1,
+      "types": [
+        "TMPro.TMP_ColorGradient"
+      ]
+    },
+    {
+      "path": "Assets\\Resources\\color gradient presets\\Yellow to Orange - Vertical.asset",
+      "count": 1,
+      "types": [
+        "TMPro.TMP_ColorGradient"
+      ]
+    },
+    {
+      "path": "Assets\\Resources\\fonts & materials\\Anton SDF.asset",
+      "count": 1,
+      "types": [
+        "TMPro.TMP_FontAsset"
+      ]
+    },
+    {
+      "path": "Assets\\Resources\\fonts & materials\\Bangers SDF.asset",
+      "count": 1,
+      "types": [
+        "TMPro.TMP_FontAsset"
+      ]
+    },
+    {
+      "path": "Assets\\Resources\\fonts & materials\\Electronic Highway Sign SDF.asset",
+      "count": 1,
+      "types": [
+        "TMPro.TMP_FontAsset"
+      ]
+    },
+    {
+      "path": "Assets\\Resources\\fonts & materials\\LiberationSans SDF - Fallback.asset",
+      "count": 1,
+      "types": [
+        "TMPro.TMP_FontAsset"
+      ]
+    },
+    {
+      "path": "Assets\\Resources\\fonts & materials\\LiberationSans SDF.asset",
+      "count": 1,
+      "types": [
+        "TMPro.TMP_FontAsset"
+      ]
+    },
+    {
+      "path": "Assets\\Resources\\fonts & materials\\Oswald Bold SDF.asset",
+      "count": 1,
+      "types": [
+        "TMPro.TMP_FontAsset"
+      ]
+    },
+    {
+      "path": "Assets\\Resources\\fonts & materials\\Roboto-Bold SDF.asset",
+      "count": 1,
+      "types": [
+        "TMPro.TMP_FontAsset"
+      ]
+    },
+    {
+      "path": "Assets\\Resources\\sprite assets\\Default Sprite Asset.asset",
+      "count": 1,
+      "types": [
+        "TMPro.TMP_SpriteAsset"
+      ]
+    },
+    {
+      "path": "Assets\\Resources\\sprite assets\\DropCap Numbers.asset",
+      "count": 1,
+      "types": [
+        "TMPro.TMP_SpriteAsset"
+      ]
+    },
+    {
+      "path": "Assets\\Resources\\sprite assets\\EmojiOne.asset",
+      "count": 1,
+      "types": [
+        "TMPro.TMP_SpriteAsset"
+      ]
+    },
+    {
+      "path": "Assets\\Resources\\style sheets\\Default Style Sheet.asset",
+      "count": 1,
+      "types": [
+        "TMPro.TMP_StyleSheet"
+      ]
+    },
+    {
+      "path": "Assets\\Resources\\ui\\ExtraPanel.prefab",
+      "count": 5,
+      "types": [
+        "UnityEngine.UI.Button",
+        "UnityEngine.UI.Image",
+        "UnityEngine.UI.Text"
+      ]
+    },
+    {
+      "path": "Assets\\Resources\\ui\\ScenePanel.prefab",
+      "count": 18,
+      "types": [
+        "UnityEngine.UI.Button",
+        "UnityEngine.UI.Image",
+        "UnityEngine.UI.Outline",
+        "UnityEngine.UI.Text"
+      ]
+    },
+    {
+      "path": "Assets\\Resources\\ui\\SelectPanel.prefab",
+      "count": 21,
+      "types": [
+        "UnityEngine.UI.Button",
+        "UnityEngine.UI.Image",
+        "UnityEngine.UI.Outline",
+        "UnityEngine.UI.Text"
+      ]
+    },
+    {
+      "path": "Assets\\Resources\\ui\\SettingPanel.prefab",
+      "count": 14,
+      "types": [
+        "UnityEngine.UI.Button",
+        "UnityEngine.UI.Image",
+        "UnityEngine.UI.Slider",
+        "UnityEngine.UI.Text"
+      ]
+    },
+    {
+      "path": "Assets\\Resources\\ui\\StartPanel.prefab",
+      "count": 11,
+      "types": [
+        "UnityEngine.UI.Button",
+        "UnityEngine.UI.Image",
+        "UnityEngine.UI.Text"
+      ]
+    }
+  ]
+}

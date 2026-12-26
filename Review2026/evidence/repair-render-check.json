@@ -1,0 +1,8 @@
+{
+    "shaderErrors": [],
+    "badColliders": [
+        "新场景/地形/地形+石头+假山/石头/石头堆 (31)/Mesh6878; convex=False; bounds=Center: (-589.25, 0.22, -1251.18), Extents: (9.42, 5.73, 11.57); trigger=False; rigidbody=none"
+    ],
+    "missingMaterials": [],
+    "mainCamera": "Main Camera"
+}

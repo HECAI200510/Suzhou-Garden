@@ -1,0 +1,1797 @@
+{
+  "ItemPickup": [
+    {
+      "id": 42782,
+      "root": 1830,
+      "path": "E区：湖心亭（框景）/盆栽衰败/兰花盆栽2",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42489,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "itemToAdd": "{fileID: 11400000, guid: 8a449e4429843a9458e543fec8c9d10d, type: 2}"
+      }
+    },
+    {
+      "id": 42805,
+      "root": 83,
+      "path": "C区：藕香水榭（对景·东岸）/丁布（衰落）（沉石）/dingbu lost",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42495,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "itemToAdd": "{fileID: 11400000, guid: 9a26ea45a983bef45be70becfeaa1955, type: 2}"
+      }
+    },
+    {
+      "id": 42806,
+      "root": 1711,
+      "path": "C区：藕香水榭（对景·东岸）/碎片1",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42496,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "itemToAdd": "{fileID: 11400000, guid: f5290fbfa63147847b267ef44579f079, type: 2}"
+      }
+    },
+    {
+      "id": 42809,
+      "root": 1884,
+      "path": "E区：湖心亭（框景）/盆栽衰败/竹子盆栽",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42498,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "itemToAdd": "{fileID: 11400000, guid: 4a29cd4e974d1e4469f50f19f13ea169, type: 2}"
+      }
+    },
+    {
+      "id": 42826,
+      "root": 1767,
+      "path": "C区：藕香水榭（对景·东岸）/碎片2",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42502,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "itemToAdd": "{fileID: 11400000, guid: a4e8e5188096bc3488bbd411df27ca5d, type: 2}"
+      }
+    },
+    {
+      "id": 42833,
+      "root": 1791,
+      "path": "C区：藕香水榭（对景·东岸）/枯枝",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42505,
+          65,
+          "0",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "1",
+        "visualOnly": "0",
+        "itemToAdd": "{fileID: 11400000, guid: de20faf3caeca804bb59db725178dc9c, type: 2}"
+      }
+    },
+    {
+      "id": 42843,
+      "root": 1783,
+      "path": "园艺剪 (1)",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42506,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "1",
+        "visualOnly": "0",
+        "itemToAdd": "{fileID: 11400000, guid: 400377a1902446441bc384ad0cb1e65c, type: 2}"
+      }
+    },
+    {
+      "id": 42887,
+      "root": 197,
+      "path": "新场景/' A区：迎翠门庭（障景） '/工具",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42521,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "1",
+        "visualOnly": "0",
+        "itemToAdd": "{fileID: 11400000, guid: 0cf2b1910efb22843a060a57609a125e, type: 2}"
+      }
+    },
+    {
+      "id": 42908,
+      "root": 1748,
+      "path": "E区：湖心亭（框景）/盆栽衰败/黑松盆栽",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42523,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "itemToAdd": "{fileID: 11400000, guid: 7acd58454fb97274e94e22265773c54b, type: 2}"
+      }
+    },
+    {
+      "id": 42918,
+      "root": 317,
+      "path": "C区：藕香水榭（对景·东岸）/丁布（衰落）（沉石）/dingbu lost1",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42530,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "itemToAdd": "{fileID: 11400000, guid: 6a970852f30abcd49a97c352ff332375, type: 2}"
+      }
+    },
+    {
+      "id": 42943,
+      "root": 1665,
+      "path": "E区：湖心亭（框景）/盆栽衰败/凤尾竹盆栽",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42538,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "itemToAdd": "{fileID: 11400000, guid: d96b13a5579dabd4b95e01f99477892d, type: 2}"
+      }
+    },
+    {
+      "id": 42974,
+      "root": 7674,
+      "path": "新场景/B区：东廊画影（隔景）/仅衰败/touchaungsuipian/05",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42549,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "itemToAdd": "{fileID: 11400000, guid: bd43400eca26d424dbe59ab0281c05bd, type: 2}"
+      }
+    },
+    {
+      "id": 42977,
+      "root": 3559,
+      "path": "新场景/B区：东廊画影（隔景）/仅衰败/touchaungsuipian/04",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42552,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "itemToAdd": "{fileID: 11400000, guid: 0a4615049d6f80943b984b3ef79bd79a, type: 2}"
+      }
+    },
+    {
+      "id": 42978,
+      "root": 8943,
+      "path": "新场景/B区：东廊画影（隔景）/仅衰败/touchaungsuipian/01",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42553,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "itemToAdd": "{fileID: 11400000, guid: f6ea519cd9750014c8e3683da46535a4, type: 2}"
+      }
+    },
+    {
+      "id": 42979,
+      "root": 12457,
+      "path": "新场景/B区：东廊画影（隔景）/仅衰败/touchaungsuipian/07",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42554,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "itemToAdd": "{fileID: 11400000, guid: 9e8736cb206862943827cc6c17653a75, type: 2}"
+      }
+    },
+    {
+      "id": 42980,
+      "root": 2421,
+      "path": "新场景/地形/凳子腿",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42555,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "itemToAdd": "{fileID: 11400000, guid: 6b70ff4ffe88b06439b00a5bb12cb0f5, type: 2}"
+      }
+    },
+    {
+      "id": 42982,
+      "root": 4635,
+      "path": "新场景/B区：东廊画影（隔景）/仅衰败/touchaungsuipian/06",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42556,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "itemToAdd": "{fileID: 11400000, guid: 218d750ad41c7634d98387ed38cee685, type: 2}"
+      }
+    },
+    {
+      "id": 42983,
+      "root": 13631,
+      "path": "新场景/B区：东廊画影（隔景）/仅衰败/touchaungsuipian/03",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42557,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "itemToAdd": "{fileID: 11400000, guid: d428828cc1d499c4fa4a8217323cbfae, type: 2}"
+      }
+    },
+    {
+      "id": 42984,
+      "root": 5935,
+      "path": "新场景/B区：东廊画影（隔景）/仅衰败/touchaungsuipian/02",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42558,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "itemToAdd": "{fileID: 11400000, guid: ee1275774675c704dbb97e38180b636a, type: 2}"
+      }
+    }
+  ],
+  "FragmentCombineInteract": [
+    {
+      "id": 42784,
+      "root": 1836,
+      "path": "E区：湖心亭（框景）/盆栽衰败背景/凤尾竹盆栽",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42491,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "requiredFragments": "",
+        "repairedModelPrefab": "1705 E区：湖心亭（框景）/对应/~凤尾竹 (1)",
+        "spawnPoint": 0,
+        "combineEffect": 0,
+        "combineSound": 0
+      }
+    },
+    {
+      "id": 42793,
+      "root": 1841,
+      "path": "E区：湖心亭（框景）/盆栽衰败背景/兰花盆栽2",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42494,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "requiredFragments": "",
+        "repairedModelPrefab": "1801 E区：湖心亭（框景）/对应/~牡丹 (1)",
+        "spawnPoint": 0,
+        "combineEffect": 0,
+        "combineSound": 0
+      }
+    },
+    {
+      "id": 42807,
+      "root": 1880,
+      "path": "E区：湖心亭（框景）/盆栽衰败背景/竹子盆栽",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42497,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "requiredFragments": "",
+        "repairedModelPrefab": "1821 E区：湖心亭（框景）/对应/~竹子 (1)",
+        "spawnPoint": 0,
+        "combineEffect": 0,
+        "combineSound": 0
+      }
+    },
+    {
+      "id": 42821,
+      "root": 1775,
+      "path": "E区：湖心亭（框景）/盆栽衰败背景/黑松盆栽",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42501,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "requiredFragments": "",
+        "repairedModelPrefab": "1688 E区：湖心亭（框景）/对应/~黑松 (1)",
+        "spawnPoint": 0,
+        "combineEffect": 0,
+        "combineSound": 0
+      }
+    },
+    {
+      "id": 42911,
+      "root": 1734,
+      "path": "C区：藕香水榭（对景·东岸）/pousui",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42525,
+          65,
+          "0",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "requiredFragments": "",
+        "repairedModelPrefab": "1755 C区：藕香水榭（对景·东岸）/wanhao",
+        "spawnPoint": 0,
+        "combineEffect": 0,
+        "combineSound": 0
+      }
+    },
+    {
+      "id": 42947,
+      "root": 357,
+      "path": "C区：藕香水榭（对景·东岸）/丁布（衰落）（沉石）/xiufu bg",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42539,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "requiredFragments": "",
+        "repairedModelPrefab": "104 C区：藕香水榭（对景·东岸）/丁布（衰落）（沉石）/~xiufu",
+        "spawnPoint": 0,
+        "combineEffect": 0,
+        "combineSound": 0
+      }
+    },
+    {
+      "id": 42965,
+      "root": 1693,
+      "path": "C区：藕香水榭（对景·东岸）/'jiaohu '",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42547,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "requiredFragments": "",
+        "repairedModelPrefab": "1811 C区：藕香水榭（对景·东岸）/~xiufu",
+        "spawnPoint": 0,
+        "combineEffect": 0,
+        "combineSound": 0
+      }
+    },
+    {
+      "id": 42975,
+      "root": 7856,
+      "path": "新场景/B区：东廊画影（隔景）/仅衰败/touchuangbg",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42550,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "requiredFragments": "",
+        "repairedModelPrefab": "1862 新场景/B区：东廊画影（隔景）/仅衰败/~touchuang+touchuang(an)",
+        "spawnPoint": 0,
+        "combineEffect": 0,
+        "combineSound": 0
+      }
+    },
+    {
+      "id": 42976,
+      "root": 7867,
+      "path": "新场景/地形/石凳子.破碎",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42551,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "requiredFragments": "",
+        "repairedModelPrefab": "1882 新场景/地形/~石凳子.修复",
+        "spawnPoint": 0,
+        "combineEffect": 0,
+        "combineSound": 0
+      }
+    }
+  ],
+  "RubbleInteraction": [
+    {
+      "id": 42790,
+      "root": 1714,
+      "path": "tengwan(easy).3 (3)",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42493,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "requiredTool": "{fileID: 11400000, guid: 400377a1902446441bc384ad0cb1e65c, type: 2}",
+        "gateToOpen": 0
+      }
+    },
+    {
+      "id": 42827,
+      "root": 1817,
+      "path": "tengwan(easy).3 (2)",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42503,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "requiredTool": "{fileID: 11400000, guid: 400377a1902446441bc384ad0cb1e65c, type: 2}",
+        "gateToOpen": 0
+      }
+    },
+    {
+      "id": 42850,
+      "root": 139,
+      "path": "C区：藕香水榭（对景·东岸）/丁布（兴盛）",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {
+        "objectEra": "1",
+        "visualOnly": "0",
+        "requiredTool": 0,
+        "gateToOpen": 0
+      }
+    },
+    {
+      "id": 42860,
+      "root": 162,
+      "path": "C区：藕香水榭（对景·东岸）/丁布（衰落）（沉石）",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "requiredTool": 0,
+        "gateToOpen": 0
+      }
+    },
+    {
+      "id": 42864,
+      "root": 166,
+      "path": "新场景/' A区：迎翠门庭（障景） '/障碍",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42515,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "requiredTool": "{fileID: 11400000, guid: 0cf2b1910efb22843a060a57609a125e, type: 2}",
+        "gateToOpen": 0
+      }
+    },
+    {
+      "id": 42890,
+      "root": 200,
+      "path": "D→E衔接：上船 → 切兴盛记水道 → 清理残荷 → 划船至湖心亭/荷叶",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {
+        "objectEra": "1",
+        "visualOnly": "0",
+        "requiredTool": 0,
+        "gateToOpen": 0
+      }
+    }
+  ],
+  "DualStateObject": [
+    {
+      "id": 42797,
+      "root": 66,
+      "path": "新场景/B区：东廊画影（隔景）/xs",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {
+        "objectEra": "1",
+        "visualOnly": "0"
+      }
+    },
+    {
+      "id": 42799,
+      "root": 74,
+      "path": "E区：湖心亭（框景）/植物兴盛",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {
+        "objectEra": "1",
+        "visualOnly": "0"
+      }
+    },
+    {
+      "id": 42808,
+      "root": 1882,
+      "path": "新场景/地形/~石凳子.修复",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0"
+      }
+    },
+    {
+      "id": 42813,
+      "root": 14176,
+      "path": "xiufu",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [
+        [
+          42499,
+          65,
+          "0",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0"
+      }
+    },
+    {
+      "id": 42818,
+      "root": 99,
+      "path": "E→F衔接：门前密码盘/yvanpan",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {
+        "objectEra": "1",
+        "visualOnly": "0"
+      }
+    },
+    {
+      "id": 42825,
+      "root": 1698,
+      "path": "C区：藕香水榭（对景·东岸）/垂柳2_SU2017",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {
+        "objectEra": "1",
+        "visualOnly": "0"
+      }
+    },
+    {
+      "id": 42829,
+      "root": 113,
+      "path": "C区：藕香水榭（对景·东岸）/水/旧湖",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0"
+      }
+    },
+    {
+      "id": 42830,
+      "root": 116,
+      "path": "F区：叠翠假山（漏景）/Properity",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {
+        "objectEra": "1",
+        "visualOnly": "0"
+      }
+    },
+    {
+      "id": 42861,
+      "root": 164,
+      "path": "新场景/B区：东廊画影（隔景）/仅衰败",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0"
+      }
+    },
+    {
+      "id": 42865,
+      "root": 1811,
+      "path": "C区：藕香水榭（对景·东岸）/~xiufu",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0"
+      }
+    },
+    {
+      "id": 42878,
+      "root": 178,
+      "path": "C区：藕香水榭（对景·东岸）/水/湖",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {
+        "objectEra": "1",
+        "visualOnly": "0"
+      }
+    },
+    {
+      "id": 42879,
+      "root": 179,
+      "path": "F区：叠翠假山（漏景）/Decay",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0"
+      }
+    },
+    {
+      "id": 42881,
+      "root": 1725,
+      "path": "新场景/地形/石凳子.完好",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {
+        "objectEra": "1",
+        "visualOnly": "0"
+      }
+    },
+    {
+      "id": 42912,
+      "root": 1737,
+      "path": "新场景/' A区：迎翠门庭（障景） '/~'完好2 '",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [
+        [
+          42527,
+          65,
+          "0",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0"
+      }
+    },
+    {
+      "id": 42924,
+      "root": 1750,
+      "path": "新场景/' A区：迎翠门庭（障景） '/2",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [
+        [
+          42533,
+          65,
+          "0",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "1",
+        "visualOnly": "0"
+      }
+    },
+    {
+      "id": 42925,
+      "root": 1755,
+      "path": "C区：藕香水榭（对景·东岸）/wanhao",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {
+        "objectEra": "1",
+        "visualOnly": "0"
+      }
+    },
+    {
+      "id": 42952,
+      "root": 378,
+      "path": "E区：湖心亭（框景）/盆栽兴盛",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {
+        "objectEra": "1",
+        "visualOnly": "0"
+      }
+    },
+    {
+      "id": 42968,
+      "root": 403,
+      "path": "E区：湖心亭（框景）/盆栽衰败背景",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0"
+      }
+    }
+  ],
+  "InventorySlot": [
+    {
+      "id": 42802,
+      "root": 81,
+      "path": "Canvas/bagPanel/bag/Viewport/Content/Iteam (1)",
+      "enabled": "1",
+      "layer": "5",
+      "colliders": [],
+      "fields": {
+        "icon": "42803 Canvas/bagPanel/bag/Viewport/Content/Iteam (1)"
+      }
+    },
+    {
+      "id": 42839,
+      "root": 130,
+      "path": "Canvas/bagPanel/bag/Viewport/Content/Iteam (5)",
+      "enabled": "1",
+      "layer": "5",
+      "colliders": [],
+      "fields": {
+        "icon": "42840 Canvas/bagPanel/bag/Viewport/Content/Iteam (5)"
+      }
+    },
+    {
+      "id": 42841,
+      "root": 131,
+      "path": "Canvas/bagPanel/bag/Viewport/Content/Iteam (3)",
+      "enabled": "1",
+      "layer": "5",
+      "colliders": [],
+      "fields": {
+        "icon": "42842 Canvas/bagPanel/bag/Viewport/Content/Iteam (3)"
+      }
+    },
+    {
+      "id": 42858,
+      "root": 160,
+      "path": "Canvas/bagPanel/bag/Viewport/Content/Iteam",
+      "enabled": "1",
+      "layer": "5",
+      "colliders": [],
+      "fields": {
+        "icon": "42859 Canvas/bagPanel/bag/Viewport/Content/Iteam"
+      }
+    },
+    {
+      "id": 42866,
+      "root": 167,
+      "path": "Canvas/bagPanel/bag/Viewport/Content/Iteam (7)",
+      "enabled": "1",
+      "layer": "5",
+      "colliders": [],
+      "fields": {
+        "icon": "42867 Canvas/bagPanel/bag/Viewport/Content/Iteam (7)"
+      }
+    },
+    {
+      "id": 42870,
+      "root": 172,
+      "path": "Canvas/bagPanel/bag/Viewport/Content/Iteam (2)",
+      "enabled": "1",
+      "layer": "5",
+      "colliders": [],
+      "fields": {
+        "icon": "42871 Canvas/bagPanel/bag/Viewport/Content/Iteam (2)"
+      }
+    },
+    {
+      "id": 42926,
+      "root": 325,
+      "path": "Canvas/bagPanel/bag/Viewport/Content/Iteam (6)",
+      "enabled": "1",
+      "layer": "5",
+      "colliders": [],
+      "fields": {
+        "icon": "42927 Canvas/bagPanel/bag/Viewport/Content/Iteam (6)"
+      }
+    },
+    {
+      "id": 42938,
+      "root": 345,
+      "path": "Canvas/bagPanel/bag/Viewport/Content/Iteam (4)",
+      "enabled": "1",
+      "layer": "5",
+      "colliders": [],
+      "fields": {
+        "icon": "42939 Canvas/bagPanel/bag/Viewport/Content/Iteam (4)"
+      }
+    }
+  ],
+  "book": [
+    {
+      "id": 42811,
+      "root": 90,
+      "path": "Canvas/~nextPanel/book",
+      "enabled": "1",
+      "layer": "5",
+      "colliders": [],
+      "fields": {
+        "animator": "42564 Canvas/~nextPanel/book"
+      }
+    }
+  ],
+  "AlembicPhotoEventListener": [
+    {
+      "id": 42814,
+      "root": 14176,
+      "path": "xiufu",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [
+        [
+          42499,
+          65,
+          "0",
+          "1"
+        ]
+      ],
+      "fields": {
+        "abcPlayer": "42981 xiufu",
+        "duration": "8.3333",
+        "obj": "1737 新场景/' A区：迎翠门庭（障景） '/~'完好2 '",
+        "requiredTargetID": "zhaobi_full"
+      }
+    }
+  ],
+  "PhotoTarget": [
+    {
+      "id": 42815,
+      "root": 14176,
+      "path": "xiufu",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [
+        [
+          42499,
+          65,
+          "0",
+          "1"
+        ]
+      ],
+      "fields": {
+        "id": "zhaobi_full",
+        "displayName": "倒塌照壁",
+        "col": 0
+      }
+    },
+    {
+      "id": 42857,
+      "root": 158,
+      "path": "GameObject",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42512,
+          65,
+          "0",
+          "1"
+        ]
+      ],
+      "fields": {
+        "id": "jiejing",
+        "displayName": "苏州园林",
+        "col": 0
+      }
+    },
+    {
+      "id": 42873,
+      "root": 1712,
+      "path": "rigui",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42518,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "id": "loujing",
+        "displayName": "日晷",
+        "col": 0
+      }
+    },
+    {
+      "id": 42876,
+      "root": 1850,
+      "path": "D区：月到风来亭（对景·西岸）/d9a1112e255940e18048e9f851dcab9a",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [
+        [
+          42520,
+          65,
+          "0",
+          "1"
+        ]
+      ],
+      "fields": {
+        "id": "duijing_ting",
+        "displayName": "月到风来亭",
+        "col": 0
+      }
+    },
+    {
+      "id": 42889,
+      "root": 1852,
+      "path": "新场景/B区：东廊画影（隔景）/仅衰败/xins (5)/瓦 (5)",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [
+        [
+          42522,
+          65,
+          "0",
+          "1"
+        ]
+      ],
+      "fields": {
+        "id": "louchuang",
+        "displayName": "透窗",
+        "col": 0
+      }
+    },
+    {
+      "id": 42913,
+      "root": 1737,
+      "path": "新场景/' A区：迎翠门庭（障景） '/~'完好2 '",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [
+        [
+          42527,
+          65,
+          "0",
+          "1"
+        ]
+      ],
+      "fields": {
+        "id": "zhaobi_full",
+        "displayName": "照壁",
+        "col": 0
+      }
+    },
+    {
+      "id": 42962,
+      "root": 1705,
+      "path": "E区：湖心亭（框景）/对应/~凤尾竹 (1)",
+      "enabled": "1",
+      "layer": "6",
+      "colliders": [
+        [
+          42545,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "id": "kuangjing",
+        "displayName": "框景",
+        "col": 0
+      }
+    }
+  ],
+  "Maomao": [
+    {
+      "id": 42819,
+      "root": 1685,
+      "path": "RB5",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [
+        [
+          42614,
+          143,
+          "0",
+          "1"
+        ],
+        [
+          42500,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "dialoguePanel": "347 Canva/DialoguePanel",
+        "npcText": "42777 Canva/DialoguePanel/NPCText",
+        "playerInput": "42846 Canva/DialoguePanel/PlayerInput",
+        "sendButton": "42868 Canva/DialoguePanel/SentButton",
+        "loadingPanel": "392 Canva/LoadingPanel",
+        "loadingText": "42779 Canva/LoadingPanel/Text (TMP)",
+        "responseTimeout": "10",
+        "aiModel": "gpt-4o-mini",
+        "npcPersonality": "你是导游机器人,所在的地方苏州园林虚拟场景"
+      }
+    }
+  ],
+  "Agent": [
+    {
+      "id": 42820,
+      "root": 1685,
+      "path": "RB5",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [
+        [
+          42614,
+          143,
+          "0",
+          "1"
+        ],
+        [
+          42500,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "targeter": "15569 boy.v5",
+        "animator": 0,
+        "agent": "42617 None",
+        "frist": "0",
+        "but": 0
+      }
+    }
+  ],
+  "but": [
+    {
+      "id": 42822,
+      "root": 103,
+      "path": "Canva/~Button (Legacy)",
+      "enabled": "1",
+      "layer": "5",
+      "colliders": [],
+      "fields": {}
+    },
+    {
+      "id": 42905,
+      "root": 209,
+      "path": "Canva/~Button (Legacy) (2)",
+      "enabled": "1",
+      "layer": "5",
+      "colliders": [],
+      "fields": {}
+    }
+  ],
+  "LakeWaterController": [
+    {
+      "id": 42828,
+      "root": 113,
+      "path": "C区：藕香水榭（对景·东岸）/水/旧湖",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {
+        "startY": "-3",
+        "endY": "0",
+        "riseSpeed": "1.5",
+        "triggerItems": ""
+      }
+    },
+    {
+      "id": 42909,
+      "root": 213,
+      "path": "F区：叠翠假山（漏景）/Decay/zf (1)",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {
+        "startY": "-7",
+        "endY": "0",
+        "riseSpeed": "3",
+        "triggerItems": ""
+      }
+    }
+  ],
+  "VideoReadInteract": [
+    {
+      "id": 42853,
+      "root": 1802,
+      "path": "合上来的书",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42508,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "videoPlayer": "42773 None",
+        "videoCanvasObject": "312 Canvas/~videoPanel",
+        "nextUIPanel": "138 Canvas/~nextPanel"
+      }
+    }
+  ],
+  "RotatePuzzleInteraction": [
+    {
+      "id": 42872,
+      "root": 1712,
+      "path": "rigui",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42518,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "puzzleTargets": "",
+        "isSequential": "1",
+        "axisToRotate": "1",
+        "rewardItem": "{fileID: 11400000, guid: 6e4cb5fdb705a8349aa023f6a0a87e09, type: 2}",
+        "obj": "1654 E→F衔接：门前密码盘/tengwan(easy).3 (2)"
+      }
+    },
+    {
+      "id": 42922,
+      "root": 320,
+      "path": "E→F衔接：门前密码盘/yvanpan luan",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42532,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "puzzleTargets": "",
+        "isSequential": "0",
+        "axisToRotate": "2",
+        "rewardItem": "{fileID: 11400000, guid: 4c05926ce77130745a33870ef78a4641, type: 2}",
+        "obj": "1773 E→F衔接：门前密码盘/tengwan(easy).3 (1)"
+      }
+    }
+  ],
+  "Move3D": [
+    {
+      "id": 42874,
+      "root": 298,
+      "path": "~Ethan",
+      "enabled": "1",
+      "layer": "1",
+      "colliders": [
+        [
+          42519,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "isInputLocked": "0",
+        "layerLerpSpeed": "5",
+        "targetPos": 0,
+        "speed": "5",
+        "rotSpeed": "10",
+        "walkSpeed": "5",
+        "runSpeed": "8",
+        "crouchSpeed": "2.5",
+        "speedLerpRate": "5",
+        "animator": 0,
+        "controller": 0,
+        "nowStatu": "0",
+        "headPos": 0,
+        "bodyPos": 0,
+        "IkRotate": "14516 ~Ethan/IKRotate",
+        "interactRadius": "5",
+        "interactLayer": "",
+        "jumpHeight": "1.5",
+        "jumpForwardSpeed": "6",
+        "gravity": "-15"
+      }
+    },
+    {
+      "id": 42942,
+      "root": 1855,
+      "path": "boy.v5",
+      "enabled": "1",
+      "layer": "1",
+      "colliders": [
+        [
+          42615,
+          143,
+          "0",
+          "1"
+        ]
+      ],
+      "fields": {
+        "isInputLocked": "0",
+        "layerLerpSpeed": "5",
+        "targetPos": 0,
+        "speed": "2",
+        "rotSpeed": "102",
+        "walkSpeed": "2",
+        "runSpeed": "2.6",
+        "crouchSpeed": "0.5",
+        "speedLerpRate": "5",
+        "animator": "42569 boy.v5",
+        "controller": "42615 boy.v5",
+        "nowStatu": "0",
+        "headPos": 0,
+        "bodyPos": 0,
+        "IkRotate": "14367 boy.v5/IKRotate",
+        "interactRadius": "0.71",
+        "interactLayer": "",
+        "jumpHeight": "0.5",
+        "jumpForwardSpeed": "6",
+        "gravity": "-5"
+      }
+    }
+  ],
+  "TimeManager": [
+    {
+      "id": 42893,
+      "root": 208,
+      "path": "Mgr",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {
+        "fadePanel": "42771 None",
+        "fadeDuration": "0.5",
+        "playerScript": "42874 ~Ethan"
+      }
+    }
+  ],
+  "InventoryManager": [
+    {
+      "id": 42894,
+      "root": 208,
+      "path": "Mgr",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {
+        "inventory": "[]"
+      }
+    }
+  ],
+  "PhotoSystem": [
+    {
+      "id": 42895,
+      "root": 208,
+      "path": "Mgr",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {
+        "flashImage": "42880 Canvas/eff",
+        "shutterSound": 0,
+        "audioSource": 0,
+        "mainCamera": "28419 Main Camera",
+        "uniCam": "42896 Mgr",
+        "photoUI": "342 Canvas/~PhotoHUD",
+        "targetNameText": "42957 Canvas/~PhotoHUD/TargetInfo",
+        "focusFrame": "42817 Canvas/~PhotoHUD/FocusFrame",
+        "normalColor": "{r: 1, g: 1, b: 1, a: 1}",
+        "validColor": "{r: 0, g: 1, b: 0, a: 1}",
+        "maxCheckDistance": "30"
+      }
+    }
+  ],
+  "UniversalCamera": [
+    {
+      "id": 42896,
+      "root": 208,
+      "path": "Mgr",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {
+        "target": "14367 boy.v5/IKRotate",
+        "cameraObj": "14396 Main Camera",
+        "playerScript": "42942 boy.v5",
+        "orbitSpeed": "3",
+        "followSpeed": "10",
+        "defaultDistance": "1",
+        "minDistance": "0.15",
+        "maxDistance": "1.5",
+        "wallLayer": "",
+        "flySpeed": "5",
+        "flyRotateSpeed": "2",
+        "maxFlyRadius": "15",
+        "transitionTime": "0.8",
+        "transitionCurve": "",
+        "currentMode": "0",
+        "currentX": "0",
+        "currentY": "20",
+        "currentDistance": "0",
+        "isInputLocked": "0"
+      }
+    }
+  ],
+  "UIManager": [
+    {
+      "id": 42897,
+      "root": 208,
+      "path": "Mgr",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {
+        "interactUIPanel": "82 Canvas/~Prompt",
+        "interactText": "42795 Canvas/~Prompt/Text (Legacy)"
+      }
+    }
+  ],
+  "AlbumManager": [
+    {
+      "id": 42898,
+      "root": 208,
+      "path": "Mgr",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {
+        "savedPhotos": "[]",
+        "albumUIPanel": "77 Canvas/~AlbumPanel",
+        "photoGridParent": "42768 Canvas/~AlbumPanel/Album/Viewport/Content",
+        "photoPrefab": "{fileID: 1709254077376921, guid: de0699447b692b1429bd58b00d506356, type: 2}",
+        "fullScreenPanel": "352 Canvas/FullPanel",
+        "fullScreenImage": "42836 Canvas/FullPanel/RawImage",
+        "fullScreenText": "42921 Canvas/FullPanel/Text (Legacy)"
+      }
+    }
+  ],
+  "Main": [
+    {
+      "id": 42899,
+      "root": 208,
+      "path": "Mgr",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {}
+    }
+  ],
+  "InventoryUI": [
+    {
+      "id": 42900,
+      "root": 208,
+      "path": "Mgr",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {
+        "inventoryPanel": "165 Canvas/bagPanel/bag/Viewport",
+        "itemsParent": "42760 Canvas/bagPanel/bag/Viewport/Content"
+      }
+    }
+  ],
+  "WipeMiniGameUI": [
+    {
+      "id": 42901,
+      "root": 208,
+      "path": "Mgr",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {
+        "wipePanel": "76 Canvas/wipePanel",
+        "dirtyImage": "42886 Canvas/wipePanel/dir",
+        "dirtyTextureMap": "{fileID: 2800000, guid: 53563f85811a0db43a44b0c201685c71, type: 3}",
+        "ragUI": "42707 Canvas/wipePanel/RagUI",
+        "ragOffset": "{x: 0, y: 0}",
+        "brushRadius": "30",
+        "wipeThreshold": "0.85"
+      }
+    }
+  ],
+  "PhotoActivateEventListener": [
+    {
+      "id": 42902,
+      "root": 208,
+      "path": "Mgr",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {
+        "requiredTargetID": "duijing_ting",
+        "targetObjectToActivate": "365 C区：藕香水榭（对景·东岸）/木舟",
+        "delayTime": "0.5"
+      }
+    }
+  ],
+  "RotateMiniGameManager": [
+    {
+      "id": 42903,
+      "root": 208,
+      "path": "Mgr",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {
+        "rotateSpeed": "50",
+        "angleTolerance": "20",
+        "mainCamera": "28419 Main Camera",
+        "cameraMoveSpeed": "5"
+      }
+    }
+  ],
+  "SkyboxManager": [
+    {
+      "id": 42904,
+      "root": 208,
+      "path": "Mgr",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {
+        "prosperitySkybox": "{fileID: 2100000, guid: ca28fce3012d76e47adef0054be1195e, type: 2}",
+        "decaySkybox": "{fileID: 2100000, guid: 3c1c025c208bc9b4c8db11280eda1ab2, type: 2}"
+      }
+    }
+  ],
+  "PlaqueWipeInteraction": [
+    {
+      "id": 42919,
+      "root": 318,
+      "path": "C区：藕香水榭（对景·东岸）/牌匾",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42531,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "itemToAdd": "{fileID: 11400000, guid: b6d3af60f4a25824a8065bb6e1ca3116, type: 2}",
+        "obj": "1878 C区：藕香水榭（对景·东岸）/丁布（衰落）（沉石）/~牌子 (1)",
+        "animator": "42562 C区：藕香水榭（对景·东岸）/牌匾/'衰败牌子 '",
+        "wipeSuccessAnimationStateName": "WipeSuccess"
+      }
+    }
+  ],
+  "PhotoDestroyEventListener": [
+    {
+      "id": 42920,
+      "root": 1831,
+      "path": "tengwan(easy).3",
+      "enabled": "1",
+      "layer": "0",
+      "colliders": [],
+      "fields": {
+        "requiredTargetID": "zhaobi_full",
+        "delayTime": "0.5"
+      }
+    }
+  ],
+  "BoatTimelineInteract": [
+    {
+      "id": 42948,
+      "root": 365,
+      "path": "C区：藕香水榭（对景·东岸）/木舟",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42541,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "boatDirector": "42772 C区：藕香水榭（对景·东岸）/木舟",
+        "playerSeat": "14550 C区：藕香水榭（对景·东岸）/木舟/set",
+        "disembarkPoint": "14343 C区：藕香水榭（对景·东岸）/off",
+        "mainCamera": "28419 Main Camera",
+        "boatFPCamera": "28421 C区：藕香水榭（对景·东岸）/木舟/set/~BoatCamera"
+      }
+    }
+  ],
+  "TeleportInteract": [
+    {
+      "id": 42951,
+      "root": 1664,
+      "path": "tengwan(easy).3 (1)",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42542,
+          65,
+          "0",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "destinationPoint": "14341 w",
+        "fadeImage": "42880 Canvas/eff",
+        "fadeDuration": "0.5"
+      }
+    }
+  ],
+  "PlayAnimationInteract": [
+    {
+      "id": 42953,
+      "root": 380,
+      "path": "w (1)",
+      "enabled": "1",
+      "layer": "3",
+      "colliders": [
+        [
+          42543,
+          65,
+          "1",
+          "1"
+        ]
+      ],
+      "fields": {
+        "objectEra": "0",
+        "visualOnly": "0",
+        "targetAnimator": "42563 shuzhai(wanzheng) (1)",
+        "triggerName": "PlayAnim",
+        "playOnlyOnce": "1"
+      }
+    }
+  ]
+}

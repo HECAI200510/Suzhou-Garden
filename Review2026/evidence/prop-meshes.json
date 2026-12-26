@@ -1,0 +1,146 @@
+[
+  {
+    "source": "node_0_7",
+    "original": 1499906,
+    "near": {
+      "name": "node_0_7_Near",
+      "triangles": 111999,
+      "vertices": 101650,
+      "relativeError": 0.00029270866070874035
+    },
+    "far": {
+      "name": "node_0_7_Far",
+      "triangles": 21137,
+      "vertices": 18541,
+      "relativeError": 0.005964262876659632
+    }
+  },
+  {
+    "source": "node_0",
+    "original": 1500000,
+    "near": {
+      "name": "node_0_Near",
+      "triangles": 112000,
+      "vertices": 98087,
+      "relativeError": 0.000585376110393554
+    },
+    "far": {
+      "name": "node_0_Far",
+      "triangles": 19625,
+      "vertices": 22757,
+      "relativeError": 0.00585653493180871
+    }
+  },
+  {
+    "source": "node_0_0",
+    "original": 1499938,
+    "near": {
+      "name": "node_0_0_Near",
+      "triangles": 112000,
+      "vertices": 102508,
+      "relativeError": 0.0004879554908256978
+    },
+    "far": {
+      "name": "node_0_0_Far",
+      "triangles": 21726,
+      "vertices": 25438,
+      "relativeError": 0.005853924434632063
+    }
+  },
+  {
+    "source": "node_0_10",
+    "original": 1500002,
+    "near": {
+      "name": "node_0_10_Near",
+      "triangles": 112000,
+      "vertices": 97732,
+      "relativeError": 0.0005032971384935081
+    },
+    "far": {
+      "name": "node_0_10_Far",
+      "triangles": 18499,
+      "vertices": 20786,
+      "relativeError": 0.005071544088423252
+    }
+  },
+  {
+    "source": "node_0_9",
+    "original": 1497942,
+    "near": {
+      "name": "node_0_9_Near",
+      "triangles": 112000,
+      "vertices": 95616,
+      "relativeError": 0.00037530873669311404
+    },
+    "far": {
+      "name": "node_0_9_Far",
+      "triangles": 18500,
+      "vertices": 19554,
+      "relativeError": 0.002622920088469982
+    }
+  },
+  {
+    "source": "node_0_11",
+    "original": 988680,
+    "near": {
+      "name": "node_0_11_Near",
+      "triangles": 112000,
+      "vertices": 109970,
+      "relativeError": 0.0004315836413297802
+    },
+    "far": {
+      "name": "node_0_11_Far",
+      "triangles": 25301,
+      "vertices": 34434,
+      "relativeError": 0.005975847132503986
+    }
+  },
+  {
+    "source": "node_0_6",
+    "original": 1499884,
+    "near": {
+      "name": "node_0_6_Near",
+      "triangles": 111999,
+      "vertices": 91196,
+      "relativeError": 0.00019236671505495906
+    },
+    "far": {
+      "name": "node_0_6_Far",
+      "triangles": 18500,
+      "vertices": 16454,
+      "relativeError": 0.0008615354308858514
+    }
+  },
+  {
+    "source": "node_0_15",
+    "original": 1499824,
+    "near": {
+      "name": "node_0_15_Near",
+      "triangles": 111999,
+      "vertices": 111950,
+      "relativeError": 0.00029270435334183276
+    },
+    "far": {
+      "name": "node_0_15_Far",
+      "triangles": 24577,
+      "vertices": 19035,
+      "relativeError": 0.005734523758292198
+    }
+  },
+  {
+    "source": "node_0_3",
+    "original": 1499550,
+    "near": {
+      "name": "node_0_3_Near",
+      "triangles": 109900,
+      "vertices": 143735,
+      "relativeError": 0.004319328697179245
+    },
+    "far": {
+      "name": "node_0_3_Far",
+      "triangles": 16981,
+      "vertices": 32221,
+      "relativeError": 0.011174521339154047
+    }
+  }
+]

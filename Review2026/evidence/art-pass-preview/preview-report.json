@@ -1,0 +1,23 @@
+{
+    "essayLength": 296,
+    "displayedCharacters": 296,
+    "longestControls": 20,
+    "samples": 41,
+    "essayComplete": true,
+    "menu": true,
+    "wallVisibleAtStart": true,
+    "wallHiddenInPast": true,
+    "wallReturnsInPresent": true,
+    "wrongPhotoIgnored": true,
+    "repairCompleted": true,
+    "apiPanel": true,
+    "keyMasked": true,
+    "inputLocked": true,
+    "inputRestored": true,
+    "shotRecorded": true,
+    "albumOpened": true,
+    "dialogueOpened": true,
+    "errors": [],
+    "knownWarnings": [],
+    "shaderErrors": []
+}

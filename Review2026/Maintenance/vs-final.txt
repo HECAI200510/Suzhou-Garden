@@ -1,0 +1,8 @@
+RecoveredGarden\ExportedProject\Assets\Scripts\Assembly-CSharp\Spine\Unity\Examples\SkeletonUtilityGroundConstraint.cs(71,10): warning CS0219: 变量“flag”已被赋值，但从未使用过它的值 [RecoveredGarden\ExportedProject\Assembly-CSharp.csproj]
+RecoveredGarden\ExportedProject\Assets\Scripts\Assembly-CSharp\Spine\Unity\SkeletonGraphic.cs(497,23): warning UNT0006: The Unity message 'Update' has an incorrect signature. (https://github.com/microsoft/Microsoft.Unity.Analyzers/blob/main/doc/UNT0006.md) [RecoveredGarden\ExportedProject\Assembly-CSharp.csproj]
+RecoveredGarden\ExportedProject\Assets\Scripts\Assembly-CSharp\Spine\Unity\SkeletonMecanim.cs(777,23): warning UNT0006: The Unity message 'Update' has an incorrect signature. (https://github.com/microsoft/Microsoft.Unity.Analyzers/blob/main/doc/UNT0006.md) [RecoveredGarden\ExportedProject\Assembly-CSharp.csproj]
+RecoveredGarden\ExportedProject\Assets\Scripts\Assembly-CSharp\Spine\Unity\SkeletonAnimation.cs(230,15): warning UNT0006: The Unity message 'Update' has an incorrect signature. (https://github.com/microsoft/Microsoft.Unity.Analyzers/blob/main/doc/UNT0006.md) [RecoveredGarden\ExportedProject\Assembly-CSharp.csproj]
+已成功生成。
+    4 个警告
+    0 个错误
+已用时间 00:00:06.55

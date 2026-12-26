@@ -1,0 +1,15 @@
+# This snapshot stores the original file bytes, including Unity and mod assets.
+* -text
+*.png binary
+*.jpg binary
+*.zip binary
+*.blend binary
+*.fbx binary
+*.uasset binary
+*.umap binary
+*.wav binary
+*.mp4 binary
+*.dll binary
+*.exe binary
+*.ttf binary
+*.otf binary

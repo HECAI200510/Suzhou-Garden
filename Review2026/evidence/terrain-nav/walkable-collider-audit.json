@@ -1,0 +1,184 @@
+{
+    "surfaces": [
+        {
+            "path": "C区：藕香水榭（对景·东岸）/平台/阶梯 (1)/Mesh979 (1)",
+            "mesh": "Assets/Mesh/Combined Mesh (root_ scene).asset",
+            "active": true,
+            "hasWalkCollider": true,
+            "hasOwnCollider": true,
+            "layer": 0,
+            "center": {
+                "x": -11.513923645019532,
+                "y": 1.0223097801208497,
+                "z": -18.050811767578126
+            },
+            "size": {
+                "x": 2.1450347900390627,
+                "y": 0.5124597549438477,
+                "z": 2.3803024291992189
+            }
+        },
+        {
+            "path": "C区：藕香水榭（对景·东岸）/平台/阶梯/Mesh979 (1)",
+            "mesh": "Assets/Mesh/Combined Mesh (root_ scene).asset",
+            "active": true,
+            "hasWalkCollider": true,
+            "hasOwnCollider": true,
+            "layer": 0,
+            "center": {
+                "x": -12.499374389648438,
+                "y": 1.0805001258850098,
+                "z": -12.956626892089844
+            },
+            "size": {
+                "x": 1.139556884765625,
+                "y": 0.4073716402053833,
+                "z": 0.9508819580078125
+            }
+        },
+        {
+            "path": "C区：藕香水榭（对景·东岸）/平台/阶梯 (1)/Mesh981 (1)",
+            "mesh": "Assets/Mesh/Combined Mesh (root_ scene).asset",
+            "active": true,
+            "hasWalkCollider": true,
+            "hasOwnCollider": true,
+            "layer": 0,
+            "center": {
+                "x": -12.504257202148438,
+                "y": 0.9231410026550293,
+                "z": -19.144786834716798
+            },
+            "size": {
+                "x": 0.79132080078125,
+                "y": 0.722203254699707,
+                "z": 1.09619140625
+            }
+        },
+        {
+            "path": "C区：藕香水榭（对景·东岸）/平台/Mesh961 (2)",
+            "mesh": "Assets/Mesh/Combined Mesh (root_ scene).asset",
+            "active": true,
+            "hasWalkCollider": true,
+            "hasOwnCollider": true,
+            "layer": 0,
+            "center": {
+                "x": -13.607425689697266,
+                "y": 0.5091449022293091,
+                "z": -15.901939392089844
+            },
+            "size": {
+                "x": 6.186622619628906,
+                "y": 2.0320236682891847,
+                "z": 6.2299346923828129
+            }
+        },
+        {
+            "path": "新场景/B区：东廊画影（隔景）/阶梯 (3)/Mesh979 (1)",
+            "mesh": "Assets/Mesh/Mesh979_0.asset",
+            "active": false,
+            "hasWalkCollider": true,
+            "hasOwnCollider": true,
+            "layer": 0,
+            "center": {
+                "x": -9.6619873046875,
+                "y": 0.6118497848510742,
+                "z": -8.321449279785157
+            },
+            "size": {
+                "x": 1.1623003482818604,
+                "y": 0.39458581805229189,
+                "z": 1.0327547788619996
+            }
+        },
+        {
+            "path": "新场景/B区：东廊画影（隔景）/阶梯 (3)/Mesh981 (1)",
+            "mesh": "Assets/Mesh/Mesh981_0.asset",
+            "active": false,
+            "hasWalkCollider": true,
+            "hasOwnCollider": true,
+            "layer": 0,
+            "center": {
+                "x": -10.222099304199219,
+                "y": 0.5110721588134766,
+                "z": -8.381927490234375
+            },
+            "size": {
+                "x": 0.40163204073905947,
+                "y": 0.5376818776130676,
+                "z": 0.8711495399475098
+            }
+        },
+        {
+            "path": "新场景/B区：东廊画影（隔景）/阶梯 (3)/Mesh980 (1)",
+            "mesh": "Assets/Mesh/Mesh980_0.asset",
+            "active": false,
+            "hasWalkCollider": true,
+            "hasOwnCollider": true,
+            "layer": 0,
+            "center": {
+                "x": -9.097427368164063,
+                "y": 0.5868558883666992,
+                "z": -8.410842895507813
+            },
+            "size": {
+                "x": 0.4016295075416565,
+                "y": 0.5376823544502258,
+                "z": 0.8711656332015991
+            }
+        },
+        {
+            "path": "C区：藕香水榭（对景·东岸）/平台/阶梯/Mesh980 (1)",
+            "mesh": "Assets/Mesh/Combined Mesh (root_ scene).asset",
+            "active": true,
+            "hasWalkCollider": true,
+            "hasOwnCollider": true,
+            "layer": 0,
+            "center": {
+                "x": -12.991870880126954,
+                "y": 0.9976075887680054,
+                "z": -12.706600189208985
+            },
+            "size": {
+                "x": 0.42946624755859377,
+                "y": 0.6195533275604248,
+                "z": 0.9075393676757813
+            }
+        },
+        {
+            "path": "C区：藕香水榭（对景·东岸）/平台/阶梯 (1)/Mesh980 (1)",
+            "mesh": "Assets/Mesh/Combined Mesh (root_ scene).asset",
+            "active": true,
+            "hasWalkCollider": true,
+            "hasOwnCollider": true,
+            "layer": 0,
+            "center": {
+                "x": -10.457870483398438,
+                "y": 0.989020824432373,
+                "z": -17.084468841552736
+            },
+            "size": {
+                "x": 0.79132080078125,
+                "y": 0.722203254699707,
+                "z": 1.0961761474609376
+            }
+        },
+        {
+            "path": "C区：藕香水榭（对景·东岸）/平台/阶梯/Mesh981 (1)",
+            "mesh": "Assets/Mesh/Combined Mesh (root_ scene).asset",
+            "active": true,
+            "hasWalkCollider": true,
+            "hasOwnCollider": true,
+            "layer": 0,
+            "center": {
+                "x": -11.918025970458985,
+                "y": 0.9778231978416443,
+                "z": -13.055900573730469
+            },
+            "size": {
+                "x": 0.42946624755859377,
+                "y": 0.6195532083511353,
+                "z": 0.9075164794921875
+            }
+        }
+    ]
+}

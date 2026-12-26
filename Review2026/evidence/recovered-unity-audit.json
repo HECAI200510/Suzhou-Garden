@@ -1,0 +1,396 @@
+{
+    "unityVersion": "2022.3.62f3",
+    "generatedUtc": "2026-12-24T20:23:15.8720052Z",
+    "renderPipeline": "URP-HighFidelity",
+    "scenes": [
+        {
+            "path": "Assets/Scenes/level0.unity",
+            "rootObjects": [
+                "Cylinder (5)",
+                "F区：叠翠假山（漏景）",
+                "Cylinder (3)",
+                "EventSystem",
+                "G区：揖峰高台（借景）",
+                "G→S归途：下山至小园",
+                "A→B衔接：拾枯枝、铺地砖",
+                "F→G衔接：自动爬山CG",
+                "Cylinder (7)",
+                "w",
+                "Nature",
+                "GameObject",
+                "新场景",
+                "Cylinder (1)",
+                "Cylinder (2)",
+                "D→E衔接：上船 → 切兴盛记水道 → 清理残荷 → 划船至湖心亭",
+                "Mgr",
+                "景观建筑",
+                "Global Volume",
+                "Main Camera",
+                "Ethan",
+                "S区：书斋（终局）",
+                "GameObject",
+                "Cylinder (4)",
+                "Cylinder",
+                "PhotoCamera",
+                "C区：藕香水榭（对景·东岸）",
+                "D区：月到风来亭（对景·西岸）",
+                "E区：湖心亭（框景）",
+                "Cylinder (6)",
+                "w (1)",
+                "E→F衔接：门前密码盘",
+                "men1",
+                "RB5",
+                "tengwan(easy).3 (1)",
+                "大门",
+                "瓦",
+                "shuzhai(wanzheng) (1)",
+                "tengwan(easy).3 (3)",
+                "rigui",
+                "tengwan(easy).3 (2)",
+                "men1 (1)",
+                "合上来的书",
+                "园艺剪 (1)",
+                "书 (2)",
+                "rigui (1)",
+                "boy.v5",
+                "tengwan(easy).3",
+                "SM_shrine",
+                "tree",
+                "tree (1)",
+                "SM_watchtower",
+                "xiufu",
+                "SM_temple",
+                "地形",
+                "SM_pagoda",
+                "Canva",
+                "Canvas",
+                "WestWall_PCG",
+                "EastWall_PCG",
+                "SouthWall_PCG",
+                "Garden_SummitArrival",
+                "LakeWindow_Terrain",
+                "Garden sunlight",
+                "Garden_Lake_Stair"
+            ],
+            "gameObjects": 14265,
+            "activeGameObjects": 8701,
+            "missingScripts": 0,
+            "missingMeshes": 0,
+            "renderers": 6982,
+            "colliders": 518,
+            "cameras": 3,
+            "lights": 19,
+            "instantiatedMeshTriangles": 144167753,
+            "uniqueMeshTriangles": 4120543,
+            "scripts": [
+                {
+                    "name": "UnityEngine.UI.Image",
+                    "count": 45
+                },
+                {
+                    "name": "ItemPickup",
+                    "count": 19
+                },
+                {
+                    "name": "DualStateObject",
+                    "count": 18
+                },
+                {
+                    "name": "UnityEngine.Rendering.Universal.UniversalAdditionalLightData",
+                    "count": 18
+                },
+                {
+                    "name": "GardenPropDetail",
+                    "count": 14
+                },
+                {
+                    "name": "UnityEngine.UI.Text",
+                    "count": 10
+                },
+                {
+                    "name": "PhotoTarget",
+                    "count": 9
+                },
+                {
+                    "name": "FragmentCombineInteract",
+                    "count": 9
+                },
+                {
+                    "name": "InventorySlot",
+                    "count": 8
+                },
+                {
+                    "name": "RubbleInteraction",
+                    "count": 6
+                },
+                {
+                    "name": "UnityEngine.Formats.Alembic.Importer.AlembicCustomData",
+                    "count": 5
+                },
+                {
+                    "name": "UnityEngine.UI.Button",
+                    "count": 5
+                },
+                {
+                    "name": "TMPro.TextMeshProUGUI",
+                    "count": 5
+                },
+                {
+                    "name": "GardenLakeSurface",
+                    "count": 4
+                },
+                {
+                    "name": "UnityEngine.UI.RawImage",
+                    "count": 4
+                },
+                {
+                    "name": "UnityEngine.Rendering.Universal.UniversalAdditionalCameraData",
+                    "count": 3
+                },
+                {
+                    "name": "LakeWaterController",
+                    "count": 2
+                },
+                {
+                    "name": "Move3D",
+                    "count": 2
+                },
+                {
+                    "name": "RotatePuzzleInteraction",
+                    "count": 2
+                },
+                {
+                    "name": "UnityEngine.UI.CanvasScaler",
+                    "count": 2
+                },
+                {
+                    "name": "UnityEngine.UI.GraphicRaycaster",
+                    "count": 2
+                },
+                {
+                    "name": "but",
+                    "count": 2
+                },
+                {
+                    "name": "UnityEngine.UI.ScrollRect",
+                    "count": 2
+                },
+                {
+                    "name": "UnityEngine.UI.Mask",
+                    "count": 2
+                },
+                {
+                    "name": "UnityEngine.UI.GridLayoutGroup",
+                    "count": 2
+                },
+                {
+                    "name": "UnityEngine.EventSystems.EventSystem",
+                    "count": 1
+                },
+                {
+                    "name": "UnityEngine.EventSystems.StandaloneInputModule",
+                    "count": 1
+                },
+                {
+                    "name": "InventoryManager",
+                    "count": 1
+                },
+                {
+                    "name": "TimeManager",
+                    "count": 1
+                },
+                {
+                    "name": "PhotoSystem",
+                    "count": 1
+                },
+                {
+                    "name": "UniversalCamera",
+                    "count": 1
+                },
+                {
+                    "name": "UIManager",
+                    "count": 1
+                },
+                {
+                    "name": "AlbumManager",
+                    "count": 1
+                },
+                {
+                    "name": "Main",
+                    "count": 1
+                },
+                {
+                    "name": "InventoryUI",
+                    "count": 1
+                },
+                {
+                    "name": "WipeMiniGameUI",
+                    "count": 1
+                },
+                {
+                    "name": "PhotoActivateEventListener",
+                    "count": 1
+                },
+                {
+                    "name": "RotateMiniGameManager",
+                    "count": 1
+                },
+                {
+                    "name": "SkyboxManager",
+                    "count": 1
+                },
+                {
+                    "name": "Unity.AI.Navigation.NavMeshSurface",
+                    "count": 1
+                },
+                {
+                    "name": "GardenNavigationState",
+                    "count": 1
+                },
+                {
+                    "name": "UnityEngine.Rendering.Volume",
+                    "count": 1
+                },
+                {
+                    "name": "BoatTimelineInteract",
+                    "count": 1
+                },
+                {
+                    "name": "PlaqueWipeInteraction",
+                    "count": 1
+                },
+                {
+                    "name": "PlayAnimationInteract",
+                    "count": 1
+                },
+                {
+                    "name": "Agent",
+                    "count": 1
+                },
+                {
+                    "name": "Maomao",
+                    "count": 1
+                },
+                {
+                    "name": "TeleportInteract",
+                    "count": 1
+                },
+                {
+                    "name": "VideoReadInteract",
+                    "count": 1
+                },
+                {
+                    "name": "PhotoDestroyEventListener",
+                    "count": 1
+                },
+                {
+                    "name": "UnityEngine.Formats.Alembic.Importer.AlembicStreamPlayer",
+                    "count": 1
+                },
+                {
+                    "name": "AlembicPhotoEventListener",
+                    "count": 1
+                },
+                {
+                    "name": "TMPro.TMP_InputField",
+                    "count": 1
+                },
+                {
+                    "name": "UnityEngine.UI.RectMask2D",
+                    "count": 1
+                },
+                {
+                    "name": "UnityEngine.UI.LayoutElement",
+                    "count": 1
+                },
+                {
+                    "name": "book",
+                    "count": 1
+                }
+            ],
+            "shaders": [
+                {
+                    "name": "Universal Render Pipeline/Lit",
+                    "count": 12053
+                },
+                {
+                    "name": "Universal Render Pipeline/Nature/SpeedTree8_PBRLit",
+                    "count": 158
+                },
+                {
+                    "name": "Raygeas/AZURE Vegetation",
+                    "count": 39
+                },
+                {
+                    "name": "Raygeas/AZURE Surface",
+                    "count": 39
+                },
+                {
+                    "name": "Garden/Grass Ground",
+                    "count": 32
+                },
+                {
+                    "name": "Shader Graphs/ArnoldStandardSurface",
+                    "count": 5
+                },
+                {
+                    "name": "Garden/Weathered Screen Wall",
+                    "count": 5
+                },
+                {
+                    "name": "Custom/WaterShader",
+                    "count": 4
+                },
+                {
+                    "name": "Universal Render Pipeline/Simple Lit",
+                    "count": 2
+                },
+                {
+                    "name": "Custom/WindowMask",
+                    "count": 1
+                },
+                {
+                    "name": "Shader Graphs/PhysicalMaterial3DsMax",
+                    "count": 1
+                }
+            ],
+            "missingScriptObjects": [],
+            "emptyMeshComponents": []
+        }
+    ],
+    "assetCount": 4598,
+    "restoredDynamicAtlases": [
+        {
+            "name": "Assets/Texture2D/Anton SDF Atlas.asset",
+            "count": 1
+        },
+        {
+            "name": "Assets/Texture2D/Bangers SDF Atlas.asset",
+            "count": 1
+        },
+        {
+            "name": "Assets/Texture2D/DENG Atlas.asset",
+            "count": 1
+        },
+        {
+            "name": "Assets/Texture2D/Electronic Highway Sign SDF Atlas.asset",
+            "count": 1
+        },
+        {
+            "name": "Assets/Texture2D/LiberationSans SDF Atlas.asset",
+            "count": 1
+        },
+        {
+            "name": "Assets/Texture2D/Oswald Bold SDF Atlas.asset",
+            "count": 1
+        },
+        {
+            "name": "Assets/Texture2D/Roboto-Bold SDF Atlas.asset",
+            "count": 1
+        }
+    ],
+    "buildScenes": [
+        "Assets/Scenes/level0.unity"
+    ],
+    "limitation": "Editor load and reference audit only; not a gameplay playthrough. Triangle count includes repeated mesh instances and inactive objects, not actual frame rendering cost."
+}

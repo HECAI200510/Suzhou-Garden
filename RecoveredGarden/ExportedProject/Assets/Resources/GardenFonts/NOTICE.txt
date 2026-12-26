@@ -1,0 +1,2 @@
+GardenSong.ttf is a static 500-weight instance of Noto Serif SC 2.02, generated from NotoSerifSC-VF.ttf.
+© 2017–2023 Adobe (http://www.adobe.com/). SIL Open Font License 1.1. See OFL.txt.

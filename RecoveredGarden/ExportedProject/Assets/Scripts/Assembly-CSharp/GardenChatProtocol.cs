@@ -1,0 +1,31 @@
+using System;
+using System.Collections.Generic;
+using UnityEngine;
+
+public static class GardenChatProtocol
+{
+    [Serializable] private class Request { public string model; public List<Maomao.Message> messages; public float temperature=0.7f; public int max_tokens=200; }
+    [Serializable] private class Reply { public Choice[] choices = null; }
+    [Serializable] private class Choice { public Maomao.Message message = null; }
+    public static string MakeRequest(string model,List<Maomao.Message> messages) => JsonUtility.ToJson(new Request{model=model,messages=messages});
+    public static bool TryReadReply(string json,out string content)
+    {
+        content="";
+        try
+        {
+            var reply=JsonUtility.FromJson<Reply>(json);
+            if(reply?.choices==null || reply.choices.Length==0 || string.IsNullOrWhiteSpace(reply.choices[0]?.message?.content)) return false;
+            content=reply.choices[0].message.content; return true;
+        }
+        catch { return false; }
+    }
+    public static string ErrorMessage(long status)
+    {
+        if(status==401 || status==403) return "请检查密钥及权限";
+        if(status==404) return "请检查地址和模型";
+        if(status==429) return "请稍后重试或检查额度";
+        if(status>=500) return "服务暂不可用";
+        if(status==0) return "连接失败，请检查网络";
+        return "请检查服务配置";
+    }
+}

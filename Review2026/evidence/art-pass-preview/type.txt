@@ -1,0 +1,5 @@
+Hide instructions/Label | Garden Song | TextMeshPro/Mobile/Distance Field | 4 / 12 atlas 2048x2048 | TexCoord1, Normal, Tangent | False | RGBA(0.969, 0.947, 0.872, 0.993)
+Next tip/Label | Garden Song | TextMeshPro/Mobile/Distance Field | 1 / 4 atlas 2048x2048 | TexCoord1, Normal, Tangent | False | RGBA(0.102, 0.196, 0.163, 1.000)
+Open guide/Page | Garden Song | TextMeshPro/Mobile/Distance Field | 4 / 16 atlas 2048x2048 | TexCoord1, Normal, Tangent | False | RGBA(0.138, 0.292, 0.242, 1.000)
+Previous tip/Label | Garden Song | TextMeshPro/Mobile/Distance Field | 1 / 4 atlas 2048x2048 | TexCoord1, Normal, Tangent | False | RGBA(0.102, 0.196, 0.163, 1.000)
+Open guide/Current tip | Garden Song | TextMeshPro/Mobile/Distance Field | 7 / 24 atlas 2048x2048 | TexCoord1, Normal, Tangent | False | RGBA(0.102, 0.196, 0.163, 1.000)
