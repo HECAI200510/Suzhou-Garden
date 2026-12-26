@@ -48,6 +48,7 @@ public sealed class GardenJournal : MonoBehaviour
         get
         {
             if (!string.IsNullOrEmpty(directory)) return directory;
+            if (GardenPlayerCheck.Active) return directory = Path.Combine(GardenPlayerCheck.Output,"GardenVisit");
             #if UNITY_EDITOR
             // Batch previews reload the scene repeatedly and must never share player saves.
             if (Application.isBatchMode)

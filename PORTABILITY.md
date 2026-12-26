@@ -55,3 +55,10 @@ cd Suzhou-Garden
 SHA256SUMS.txt 对应同版本的发布附件。可以用 PowerShell 的 `Get-FileHash -Algorithm SHA256 -LiteralPath 文件名` 核对下载结果。完整清单也保存在 [releases.json](Portability/releases.json)。
 
 仓库只对已授权的账号可见。它记录的是 `snapshot-2026-12-25` 这一版。依赖缓存、个人密钥、签名私钥、游戏存档和临时测试现场保留在本机。历史文档中的旧盘符按新电脑位置调整。对外分发含第三方元素的文件前，请核对各自的授权范围。
+
+
+## 0.1.1 换机
+
+补丁应用到恢复工程的干净副本。Unity 2022.3.62f3 打开 RecoveredGarden/ExportedProject，选 Garden 菜单中的 Build Windows player。完整复制输出目录，双击 Garden.exe，站稳后用 F5 存档。保留原存档格式，现有玩家请备份 GardenVisit。仅在显式使用 -garden-check 参数时，播放器使用临时测试档并自动退出。
+
+初版构建完成并核对 Alembic 原件与场景引用。播放器实拍标题与入口，伙伴 onMesh=True。修订版代码已通过 Unity 脚本编译。 源码增量包。第三版入口连续接地断言失败，修订版完整自测结果以单独发布记录为准。未完成全部谜题或结局。

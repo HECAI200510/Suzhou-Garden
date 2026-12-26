@@ -15,3 +15,10 @@
 用 Unity Hub 添加 RecoveredGarden/ExportedProject，打开 Assets/Scenes/level0.unity。首次导入网格和贴图耗时较长。
 
 工程由现有版本恢复。Review2026 中的脚本记录恢复与维护过程，日常打开工程无需重跑恢复脚本。旧工程目录和本机玩家存档不随仓库迁移。
+
+
+## 游园修缮志 · 构建和存档自检 · 0.1.1
+
+增加独立 Windows 构建、修缮动画打包校验、伙伴导航延迟初始化与隔离存档自测，降低高刷新率下接地判定误差。
+
+补丁应用到恢复工程的干净副本。Unity 2022.3.62f3 打开 RecoveredGarden/ExportedProject，选 Garden 菜单中的 Build Windows player。完整复制输出目录，双击 Garden.exe，站稳后用 F5 存档。保留原存档格式，现有玩家请备份 GardenVisit。仅在显式使用 -garden-check 参数时，播放器使用临时测试档并自动退出。

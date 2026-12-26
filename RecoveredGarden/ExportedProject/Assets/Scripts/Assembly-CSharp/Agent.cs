@@ -17,6 +17,7 @@ public class Agent : MonoBehaviour
 
 	public GameObject but;
 
+    [HideInInspector] public bool enableOnBakedSurface;
     private float nextUpdate;
     private int state = -1;
     private Vector3 goal;
@@ -26,6 +27,13 @@ public class Agent : MonoBehaviour
     {
         if (!animator) animator = GetComponent<Animator>();
         if (!agent) agent = GetComponent<NavMeshAgent>();
+        if (enableOnBakedSurface && agent && !agent.enabled)
+        {
+            var filter = new NavMeshQueryFilter { agentTypeID = agent.agentTypeID, areaMask = agent.areaMask };
+            if (NavMesh.SamplePosition(transform.position,out var ground,2f,filter))
+                transform.position = ground.position;
+            agent.enabled = true;
+        }
         // RB5 follows the baked surface using its NavMeshAgent. Its old manual
         // controller is never moved and can push the visitor off a narrow step.
         // Keep its trigger, navigation and proximity conversation active.

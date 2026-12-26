@@ -81,6 +81,9 @@ public class Move3D : MonoBehaviour
     {
         nowStatu = E_Status.idle;
         controller = GetComponent<CharacterController>();
+        // Keep short downward moves on fast frames. A filtered Move can otherwise
+        // clear isGrounded and intermittently deny a stationary player a manual save.
+        if (controller) controller.minMoveDistance = 0f;
         animator = GetComponent<Animator>();
         if (animator)
         {

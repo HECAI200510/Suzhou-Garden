@@ -19,6 +19,7 @@ public static class GardenApiSettings
     {
         if(loaded) return;
         loaded=true;
+        if (GardenPlayerCheck.Active) return;
         try
         {
             if(!File.Exists(ConfigPath)) return;
