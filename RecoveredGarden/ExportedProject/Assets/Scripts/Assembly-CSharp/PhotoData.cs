@@ -4,6 +4,7 @@ using UnityEngine;
 [Serializable]
 public class PhotoData
 {
+    private const int FullLimit = 12 * 1024 * 1024, ThumbnailLimit = 1024 * 1024;
     public string photoID;
     public string title;
     public string annotation;
@@ -17,9 +18,10 @@ public class PhotoData
         title = name;
         annotation = description;
         Aspect = (float)capture.width / capture.height;
+        ValidateHeader();
         // Only JPEGs stay in the album. Decoded thumbnails live on the visible page.
         full = capture.EncodeToJPG(92);
-        if (full == null || full.Length == 0) throw new InvalidOperationException("Empty photo");
+        ValidateImage(full,FullLimit);
         int width = Aspect >= 1 ? 400 : Mathf.Max(1, Mathf.RoundToInt(400 * Aspect));
         int height = Mathf.Max(1, Mathf.RoundToInt(width / Aspect));
         var active = RenderTexture.active;
@@ -32,6 +34,7 @@ public class PhotoData
             small = new Texture2D(width, height, TextureFormat.RGB24, false);
             small.ReadPixels(new Rect(0,0,width,height),0,0,false);
             thumbnail = small.EncodeToJPG(87);
+            ValidateImage(thumbnail,ThumbnailLimit);
         }
         finally
         {
@@ -45,6 +48,10 @@ public class PhotoData
     // lose detail on each save and require all photos to be decoded at once.
     internal void Write(System.IO.BinaryWriter writer)
     {
+        // Reject records the v1 reader would refuse before committing the visit.
+        ValidateHeader();
+        ValidateImage(full,FullLimit);
+        ValidateImage(thumbnail,ThumbnailLimit);
         writer.Write(photoID);
         writer.Write(title ?? "");
         writer.Write(Aspect);
@@ -54,26 +61,56 @@ public class PhotoData
         writer.Write(thumbnail);
     }
 
-    private static byte[] ReadImage(System.IO.BinaryReader reader,int limit)
+    private void ValidateHeader()
+    {
+        if (!(Aspect > 0 && Aspect <= 1600) || (title != null && title.Length > 128) ||
+            PhotoTarget.Technique(photoID) == "园景") throw new System.IO.InvalidDataException();
+    }
+
+    private static void ValidateImage(byte[] b,int limit)
+    {
+        if (b == null || b.Length < 4 || b.Length > limit || b[0] != 0xff || b[1] != 0xd8 ||
+            b[b.Length-2] != 0xff || b[b.Length-1] != 0xd9) throw new System.IO.InvalidDataException();
+    }
+
+    private static byte[] ReadImage(System.IO.BinaryReader reader,int limit,bool verifyOnly)
     {
         int n = reader.ReadInt32();
         if (n < 4 || n > limit) throw new System.IO.InvalidDataException();
-        var b = reader.ReadBytes(n);
-        if (b.Length != n || b[0] != 0xff || b[1] != 0xd8 || b[n-2] != 0xff || b[n-1] != 0xd9)
-            throw new System.IO.InvalidDataException();
-        return b;
+        // GardenJournal already hashed all bytes. Check just the JPEG markers when
+        // deciding whether to rotate a backup, without loading another album.
+        byte[] b;
+        if (verifyOnly)
+        {
+            b = new byte[4];
+            b[0] = reader.ReadByte();
+            b[1] = reader.ReadByte();
+            reader.BaseStream.Seek(n-4,System.IO.SeekOrigin.Current);
+            b[2] = reader.ReadByte();
+            b[3] = reader.ReadByte();
+        }
+        else
+        {
+            b = reader.ReadBytes(n);
+            if (b.Length != n) throw new System.IO.InvalidDataException();
+        }
+        ValidateImage(b,limit);
+        return verifyOnly ? null : b;
     }
 
-    internal PhotoData(System.IO.BinaryReader reader)
+    internal static void Verify(System.IO.BinaryReader reader) => new PhotoData(reader,true);
+
+    internal PhotoData(System.IO.BinaryReader reader) : this(reader,false) { }
+
+    private PhotoData(System.IO.BinaryReader reader,bool verifyOnly)
     {
         photoID = reader.ReadString();
         title = reader.ReadString();
         Aspect = reader.ReadSingle();
-        if (!(Aspect > 0 && Aspect <= 1600) || title.Length > 128 || PhotoTarget.Technique(photoID) == "园景")
-            throw new System.IO.InvalidDataException();
-        annotation = PhotoSystem.GetAnnotationByID(photoID);
-        full = ReadImage(reader, 12 * 1024 * 1024);
-        thumbnail = ReadImage(reader, 1024 * 1024);
+        ValidateHeader();
+        if (!verifyOnly) annotation = PhotoSystem.GetAnnotationByID(photoID);
+        full = ReadImage(reader,FullLimit,verifyOnly);
+        thumbnail = ReadImage(reader,ThumbnailLimit,verifyOnly);
     }
 
     public Texture2D Decode(bool large)

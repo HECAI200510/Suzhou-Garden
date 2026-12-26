@@ -161,8 +161,13 @@ public sealed class GardenJournal : MonoBehaviour
                 file.Flush(true);
             }
 
-            // Keep the valid backup if this session was loaded after a damaged save.
-            if (File.Exists(FileName)) File.Replace(temp,FileName,usedBackup ? null : FileName+".bak");
+            // A new visit never calls TryResume. Damage can also occur after a successful load.
+            if (File.Exists(FileName))
+            {
+                string backup = FileName+".bak";
+                if (usedBackup || (File.Exists(backup) && !CanRotatePrimary())) backup = null;
+                File.Replace(temp,FileName,backup);
+            }
             else File.Move(temp,FileName);
             usedBackup = false;
             if (UIManager.Instance) UIManager.Instance.Notify("进度已保存");
@@ -171,7 +176,8 @@ public sealed class GardenJournal : MonoBehaviour
         catch (Exception e)
         {
             Debug.LogWarning("Garden save could not be completed: " + e.GetType().Name);
-            if (UIManager.Instance) UIManager.Instance.Notify("保存失败，请检查磁盘");
+            if (UIManager.Instance) UIManager.Instance.Notify(e is InvalidDataException ?
+                "进度数据异常，未保存" : "保存失败，请检查磁盘");
             return false;
         }
     }
@@ -182,7 +188,7 @@ public sealed class GardenJournal : MonoBehaviour
             !(Mathf.Abs(v.facing) < 361) || !(Mathf.Abs(v.yaw) < 1e9f) || !(Mathf.Abs(v.pitch) < 90) ||
             !(v.zoom > 0 && v.zoom < 150) || (v.era != TimeManager.TimeState.Decay &&
             v.era != TimeManager.TimeState.Prosperity) || v.carried == null || v.used == null ||
-            v.cleared == null || v.dials == null || v.dials.Length != puzzles.Length)
+            v.cleared == null || v.dials == null || v.dials.Length != puzzles.Length || v.dials.Any(d=>d==null))
             throw new InvalidDataException();
         var all = new HashSet<string>();
         foreach (var id in v.carried.Concat(v.used))
@@ -197,7 +203,24 @@ public sealed class GardenJournal : MonoBehaviour
         }
     }
 
-    private Progress Read(string path)
+    // Only an invalid visit may be replaced without rotating the previous backup.
+    // Other I/O failures propagate to Save so a temporary access problem cannot cost a slot.
+    private bool CanRotatePrimary()
+    {
+        try
+        {
+            Read(FileName,verifyOnly:true);
+            return true;
+        }
+        catch (Exception e) when (e is InvalidDataException || e is EndOfStreamException ||
+            e is ArgumentException || e is FormatException || e is InvalidOperationException)
+        {
+            Debug.LogWarning("Garden visit invalid, keeping previous backup: " + e.GetType().Name);
+            return false;
+        }
+    }
+
+    private Progress Read(string path,bool verifyOnly = false)
     {
         using (var file = File.OpenRead(path))
         using (var reader = new BinaryReader(file,Encoding.UTF8,true))
@@ -226,10 +249,15 @@ public sealed class GardenJournal : MonoBehaviour
             int nBits = reader.ReadInt32();
             if (nBits != 0 && (!WipeMiniGameUI.Instance || nBits != WipeMiniGameUI.Instance.MaskLength))
                 throw new InvalidDataException();
-            result.wiped = reader.ReadBytes(nBits);
+            if (verifyOnly) file.Position += nBits;
+            else result.wiped = reader.ReadBytes(nBits);
             int nPhotos = reader.ReadInt32();
-            if (nPhotos < 0 || nPhotos > (file.Length-file.Position)/20) throw new InvalidDataException();
-            for (int i=0;i<nPhotos;i++) result.photos.Add(new PhotoData(reader));
+            if (nPhotos < 0 || nPhotos > (file.Length-HashSize-file.Position)/20) throw new InvalidDataException();
+            for (int i=0;i<nPhotos;i++)
+            {
+                if (verifyOnly) PhotoData.Verify(reader);
+                else result.photos.Add(new PhotoData(reader));
+            }
             if (file.Position != file.Length - HashSize) throw new InvalidDataException();
             return result;
         }

@@ -15,3 +15,7 @@
 用 Unity Hub 添加 RecoveredGarden/ExportedProject，打开 Assets/Scenes/level0.unity。首次导入网格和贴图耗时较长。
 
 工程由现有版本恢复。Review2026 中的脚本记录恢复与维护过程，日常打开工程无需重跑恢复脚本。旧工程目录和本机玩家存档不随仓库迁移。
+
+## 2026.12.27.1 · 存档备份修复
+
+想接着上次的进度玩，请选「继续游园」。主档损坏时会尝试上一份备份。直接开新局再保存时，坏主档也不会顶掉已有备份。沿用 v1 存档格式。详见[改动、换机和离线自检](Review2026/JournalChecks/README.md)。
