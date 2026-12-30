@@ -1,3 +1,7 @@
+// Garden.Touch.v1
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+using Input=GardenTouchInput;
+#endif
 using System;
 using UnityEngine;
 using UnityEngine.Video;
@@ -19,6 +23,9 @@ public class VideoReadInteract : DualStateObject, IInteractable
 	public GameObject nextUIPanel;
 
     private bool reading, showingBook;
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+    internal bool TouchBook => showingBook;
+#endif
     private RectTransform bookArea;
     private float prepareDeadline;
     private RectTransform hintLayer;
@@ -55,8 +62,16 @@ public class VideoReadInteract : DualStateObject, IInteractable
                     {
                         arrows = GardenPaper.Rect(hintLayer,"Page buttons",0,45,450,52);
                         arrows.anchorMin = arrows.anchorMax = new Vector2(.5f,0);
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+                        GardenPaper.Action(arrows,"Previous","←",-222,0,110,74,pages.Previous);
+#else
                         GardenPaper.Action(arrows,"Previous","←",-191,0,49,40,pages.Previous);
+#endif
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+                        GardenPaper.Action(arrows,"Next","→",222,0,110,74,pages.PlayAnimation);
+#else
                         GardenPaper.Action(arrows,"Next","→",191,0,49,40,pages.PlayAnimation);
+#endif
                     }
                     bookArea = GardenPaper.Rect(root,"Page frame",0,0,0,0);
                     bookArea.anchorMin = new Vector2(.5f,.54f);
@@ -67,7 +82,11 @@ public class VideoReadInteract : DualStateObject, IInteractable
             }
         }
         if (arrows) arrows.gameObject.SetActive(false);
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+        BindHint(videoCanvasObject, "点书页翻开");
+#else
         BindHint(videoCanvasObject, "空格 翻开    Esc 返回");
+#endif
         if (nextUIPanel) nextUIPanel.SetActive(false);
         if (!videoPlayer || (!videoPlayer.clip && videoPlayer.source == VideoSource.VideoClip))
         {
@@ -78,6 +97,8 @@ public class VideoReadInteract : DualStateObject, IInteractable
         videoPlayer.loopPointReached += Finished;
         videoPlayer.errorReceived += PlaybackError;
         prepareDeadline = Time.unscaledTime + 8f;
+        // The page sound is mixed by GardenAudio and follows the player volume.
+        videoPlayer.audioOutputMode = VideoAudioOutputMode.None;
         videoPlayer.Play();
     }
 
@@ -110,7 +131,11 @@ public class VideoReadInteract : DualStateObject, IInteractable
         if (!pages || shownPage == pages.Page) return;
         shownPage = pages.Page;
         hint.text = (shownPage+1) + "/" + pages.Count + (shownPage==pages.Count-1 ?
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+            "   右箭头回首页" : "   点箭头翻页");
+#else
             "   空格 首页" : "   空格 翻页") + "   Esc 返回";
+#endif
     }
 
     private void FitPages()
@@ -143,7 +168,11 @@ public class VideoReadInteract : DualStateObject, IInteractable
         if (!nextUIPanel) { Close(); return; }
         nextUIPanel.SetActive(true);
         FitPages();
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+        BindHint(nextUIPanel,"点箭头翻页");
+#else
         BindHint(nextUIPanel,"空格 翻页    Esc 返回");
+#endif
         shownPage = -1;
         if (arrows) arrows.gameObject.SetActive(true);
         RefreshHint();

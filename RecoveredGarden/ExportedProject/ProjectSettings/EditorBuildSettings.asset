@@ -8,4 +8,7 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Scenes/level0.unity
     guid: 8cf9797f90d2f754b9401a0389ecf9a1
+  - enabled: 1
+    path: Assets/Scenes/GardenPortico.unity
+    guid: d6206b5908ab14c4d837d74ac0cf6223
   m_configObjects: {}

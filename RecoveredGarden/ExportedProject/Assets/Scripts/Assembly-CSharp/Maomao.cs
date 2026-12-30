@@ -1,3 +1,7 @@
+// Garden.Touch.v1
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+using Input=GardenTouchInput;
+#endif
 using System;
 using System.Collections;
 using System.Collections.Generic;
@@ -296,7 +300,7 @@ public class Maomao : MonoBehaviour
         if (sendButton) sendButton.interactable = false;
         if (playerInput) playerInput.interactable = false;
         var caption = sendButton ? sendButton.GetComponentInChildren<TMP_Text>() : null;
-        if (caption) caption.text = "等候";
+        if (caption) caption.text = "稍候";
         var body = GardenChatProtocol.MakeRequest(GardenApiSettings.Model, conversationHistory);
         using (var request = new UnityWebRequest(GardenApiSettings.Endpoint, "POST"))
         {
@@ -313,7 +317,7 @@ public class Maomao : MonoBehaviour
                 if (request.result == UnityWebRequest.Result.Success)
                 {
                     if (GardenChatProtocol.TryReadReply(request.downloadHandler.text, out var content)) AddNPCMessage(content);
-                    else RequestFailed("请检查服务接口格式");
+                    else RequestFailed("未能读懂服务返回的内容");
                 }
                 else
                 {

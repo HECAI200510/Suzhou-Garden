@@ -1,3 +1,7 @@
+// Garden.Touch.v1
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+using Input=GardenTouchInput;
+#endif
 using System;
 using UnityEngine;
 using UnityEngine.Playables;
@@ -50,7 +54,11 @@ public class BoatTimelineInteract : DualStateObject, IInteractable
         if (!tripHint)
         {
             tripHint = GardenPaper.Layer(transform,"Boat controls",115,false);
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+            GardenPaper.Hint(tripHint,"点船靠岸",174);
+#else
             GardenPaper.Hint(tripHint,"Esc 靠岸",174);
+#endif
         }
         tripHint.gameObject.SetActive(true);
         boatDirector.stopped += Arrive;

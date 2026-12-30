@@ -1,3 +1,7 @@
+// Garden.Touch.v1
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+using Input=GardenTouchInput;
+#endif
 using System.Collections;
 using UnityEngine;
 
@@ -120,20 +124,108 @@ public class UniversalCamera : MonoBehaviour
 
     private void HandleThirdPerson()
     {
-        currentX += Input.GetAxis("Mouse X") * orbitSpeed;
-        currentY = Mathf.Clamp(currentY - Input.GetAxis("Mouse Y") * orbitSpeed, -30f, 80f);
+        if(!GardenTutorialHud.LookingAtHelp){
+            currentX += Input.GetAxis("Mouse X") * orbitSpeed;
+            currentY = Mathf.Clamp(currentY - Input.GetAxis("Mouse Y") * orbitSpeed, -30f, 80f);
+        }
         currentDistance = Mathf.Clamp(currentDistance - Input.GetAxis("Mouse ScrollWheel") * 2,
             minDistance, maxDistance);
         float blend = 1f - Mathf.Exp(-followSpeed * Time.deltaTime);
         var rotation = Quaternion.Slerp(cameraObj.rotation, Quaternion.Euler(currentY, currentX, 0), blend);
         var desired = target.position - rotation * Vector3.forward * currentDistance;
-        Vector3 proposed = Vector3.Lerp(cameraObj.position, desired, blend);
-        cameraObj.SetPositionAndRotation(ResolveObstruction(proposed), rotation);
+        UpdateFollowMotion(rotation);
+        var anchor = (lastEye - cameraObj.position).sqrMagnitude < .000001f ? lastArm : cameraObj.position;
+        Vector3 proposed = Vector3.Lerp(anchor, desired, blend);
+        cameraObj.SetPositionAndRotation(ClearHead(FollowClearance(proposed)), rotation);
     }
+
+    // The follow pivot is just behind the visitor's head. Raise only the
+    // third-person eye near this pivot, keeping the player's aim unchanged.
+    // Lerp continues to follow the unraised arm, avoiding feedback on turns.
+    private Vector3 lastEye, lastArm;
+    private Vector3 ClearHead(Vector3 arm)
+    {
+        lastArm = arm;
+        float distance = Vector3.Distance(target.position,arm);
+        if (distance >= .48f) return lastEye = arm;
+        float blend = Mathf.SmoothStep(1f,0f,Mathf.InverseLerp(.11f,.48f,distance));
+        float lift = blend * Mathf.Clamp(target.position.y + .14f - arm.y,0f,.14f);
+        if (lift <= .0001f) return lastEye = arm;
+        var raised = Sweep(arm,arm + Vector3.up * lift,out _);
+        var safe = ResolveObstruction(raised);
+        return lastEye = (safe-raised).sqrMagnitude < .000001f ? raised : arm;
+    }
+
+
+    // A wider probe starts retracting the third-person arm before the
+    // real camera sphere grazes a corner. Its result can only shorten the
+    // original, collision-tested segment. The viewfinder never uses this.
+    // Only anticipate a corner while the player approaches or turns.
+    // The hard sweep stays active even with a completely stationary target.
+    private Vector3 lastPivot;
+    private Quaternion lastRotation;
+    private float movingClearance;
+    private void UpdateFollowMotion(Quaternion rotation)
+    {
+        var position = target.position;
+        float dt = Mathf.Max(Time.deltaTime, .0001f);
+        float delta = Vector3.Distance(position, lastPivot);
+        bool moving = delta > Mathf.Max(.0008f, dt*.15f) ||
+                      Quaternion.Angle(lastRotation, rotation) > Mathf.Max(.08f,dt*6f);
+        if (delta > 1.5f || lastRotation.Equals(default(Quaternion))) movingClearance = 0f;
+        else movingClearance = Mathf.MoveTowards(movingClearance, moving ? 1f : 0f, dt * (moving ? 9f : 3f));
+        lastPivot = position;
+        lastRotation = rotation;
+    }
+
+    private Vector3 FollowClearance(Vector3 proposed)
+    {
+        var pivot = target.position;
+        var arm = proposed - pivot;
+        float extent = arm.magnitude;
+        if (extent < .04f) return ResolveObstruction(proposed);
+        Vector3 axis = arm / extent;
+        float full = Mathf.Max(currentDistance, extent);
+        var end = pivot + axis * full;
+        var hard = ResolveObstruction(proposed);
+        float length = Vector3.Distance(pivot, hard);
+        const float shoulder = .28f;
+        if (length <= shoulder) return hard;
+        if (movingClearance <= .001f) return hard;
+        float buffer = .31f * movingClearance;
+        var wide = Sweep(pivot, end, out _, Clearance + buffer);
+        if ((wide-end).sqrMagnitude < .000001f) return hard;
+
+        // As clearance increases, the permitted length decreases. Find the
+        // longest arm that fits, without using camera rotation or moving
+        // either endpoint through the obstacle.
+        float lo = 0f, hi = 1f;
+        for (int sample=0;sample<5;sample++)
+        {
+            float fraction = (lo+hi)*.5f;
+            var free = Sweep(pivot, end, out _, Clearance + buffer * fraction);
+            float need = Mathf.Lerp(shoulder, full, fraction);
+            if ((free-pivot).sqrMagnitude < need * need) hi = fraction;
+            else lo = fraction;
+        }
+        float soft = Mathf.Lerp(shoulder, full, (lo+hi)*.5f);
+        if (movingClearance < 1f)
+          {
+              // A turn from rest can bring the larger sweep into contact
+              // immediately. Rate-limit only the extra shoulder margin, never
+              // the collision-safe endpoint computed by the normal sweep.
+              float previous = Vector3.Distance(cameraObj.position, pivot);
+              soft = Mathf.Max(soft, previous - 6.5f * Time.deltaTime);
+          }
+          return soft >= length ? hard : pivot + axis * soft;
+    }
+
 
     public void SnapToPlayer()
     {
         if (!target || !cameraObj || currentMode != CameraMode.ThirdPerson) return;
+        movingClearance = 0f;
+        lastRotation = default;
         if (playerScript) currentX = playerScript.transform.eulerAngles.y;
         cameraObj.SetPositionAndRotation(CalculateThirdPersonPos(), Quaternion.Euler(currentY, currentX, 0));
     }
@@ -148,7 +240,7 @@ public class UniversalCamera : MonoBehaviour
         return !target ? desired : Sweep(target.position, desired, out _);
     }
 
-    private Vector3 Sweep(Vector3 from, Vector3 to, out Vector3 normal)
+    private Vector3 Sweep(Vector3 from, Vector3 to, out Vector3 normal, float radius = Clearance)
     {
         normal = Vector3.zero;
         Vector3 offset = to - from;
@@ -158,7 +250,7 @@ public class UniversalCamera : MonoBehaviour
         int count;
         while (true)
         {
-            count = Physics.SphereCastNonAlloc(from, Clearance, direction, hits, distance,
+            count = Physics.SphereCastNonAlloc(from, radius, direction, hits, distance,
                 wallLayer, QueryTriggerInteraction.Ignore);
             if (count < hits.Length) break;
             System.Array.Resize(ref hits, hits.Length * 2);
@@ -171,7 +263,7 @@ public class UniversalCamera : MonoBehaviour
                 hit.collider.GetComponentInParent<Move3D>() ||
                 hit.collider.GetComponentInParent<UnityEngine.AI.NavMeshAgent>()) continue;
             // Initial contacts must allow the camera to back out.
-            if (hit.distance < .0001f && Vector3.Dot(to - hit.collider.bounds.center, direction) > 0) continue;
+            if (radius <= Clearance && hit.distance < .0001f && Vector3.Dot(to - hit.collider.bounds.center, direction) > 0) continue;
             normal = hit.normal;
             allowed = Mathf.Max(0f, hit.distance - .025f);
         }

@@ -5,6 +5,9 @@ using UnityEngine.Events;
 public class PanelMgr
 {
     private Transform canvasTrs;
+    // Only the menu prefab is shared by every return to the gate. Keep the
+    // resource, never an instantiated panel, its callbacks or a scene canvas.
+    private GameObject menuPrefab;
     public static PanelMgr Instance { get; } = new PanelMgr();
     public readonly Dictionary<string, BasePanel> panelsDic = new Dictionary<string, BasePanel>();
 
@@ -16,7 +19,9 @@ public class PanelMgr
         if (existing) return existing;
         if (!canvasTrs) canvasTrs = GameObject.Find("Canvas").transform;
         string key = typeof(T).Name;
-        var prefab = Resources.Load<GameObject>("UI/" + key);
+        bool menu = typeof(T) == typeof(StartPanel);
+        var prefab = menu && menuPrefab ? menuPrefab : Resources.Load<GameObject>("UI/" + key);
+        if (menu) menuPrefab = prefab;
         var panel = Object.Instantiate(prefab, canvasTrs, false).GetComponent<T>();
         panelsDic[key] = panel;
         panel.ShowMe();

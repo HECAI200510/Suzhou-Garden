@@ -1,4 +1,4 @@
-using UnityEngine;
+﻿using UnityEngine;
 using UnityEngine.Rendering;
 
 public class SkyboxManager : MonoBehaviour
@@ -30,6 +30,8 @@ public class SkyboxManager : MonoBehaviour
 
     private void Apply(bool day)
     {
+        // Keep the legacy setup when the chapter grade is absent or disabled.
+        if (GardenEraGrade.OwnsLighting) return;
         var sky = day ? prosperitySkybox : decaySkybox;
         bool change = sky && sky != RenderSettings.skybox;
         if (sky) RenderSettings.skybox = sky;

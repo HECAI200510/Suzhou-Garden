@@ -1,3 +1,7 @@
+// Garden.Touch.v1
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+using Input=GardenTouchInput;
+#endif
 using System;
 using UnityEngine;
 
@@ -19,6 +23,9 @@ public class RotateMiniGameManager : MonoBehaviour
     private RotateAxis axis;
     private int index;
     private bool playing, sequential, waitForRelease;
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+    internal bool TouchSelect => playing && !sequential && targets!=null && targets.Length>1;
+#endif
     private Vector3 originalPosition;
     private Quaternion originalRotation;
     private Action success;
@@ -30,6 +37,8 @@ public class RotateMiniGameManager : MonoBehaviour
     private Vector3[] centers;
     private Vector3 centre;
     private RectTransform marker;
+    private UnityEngine.UI.Image[] progress;
+    private static readonly Color Aligned = new Color(.47f,.96f,.71f);
 
     private void Awake() => Instance = this;
 
@@ -55,6 +64,15 @@ public class RotateMiniGameManager : MonoBehaviour
         }
         overlay.gameObject.SetActive(true);
         if (!compass) BuildCompass();
+        if (progress == null || progress.Length != parts.Length)
+        {
+            if (progress != null)
+                foreach (var old in progress) if (old) Destroy(old.gameObject);
+            progress = new UnityEngine.UI.Image[parts.Length];
+            for (int i = 0; i < parts.Length; i++)
+                progress[i] = GardenPaper.Box(compass,"Ring " + (i+1),
+                    (i - (parts.Length - 1)*.5f)*23, -74, 16, 7, GardenPaper.Gold);
+        }
         centers=new Vector3[targets.Length];
         for(int i=0;i<targets.Length;i++)
         {
@@ -175,7 +193,11 @@ public class RotateMiniGameManager : MonoBehaviour
     public void Turn(float direction,float seconds)
     {
         if (!playing || !targets[index]) return;
-        if (direction == 0) { waitForRelease = false; return; }
+        if (direction == 0)
+        {
+            if (waitForRelease) { waitForRelease = false; RefreshHint(); }
+            return;
+        }
         var current = targets[index];
         if (waitForRelease) return;
         float angle = Angle(current);
@@ -210,8 +232,20 @@ public class RotateMiniGameManager : MonoBehaviour
 
     private void RefreshHint()
     {
+        for (int i = 0; i < progress.Length; i++)
+        {
+            bool aligned = targets[i] && Mathf.Abs(Angle(targets[i])) < .001f;
+            progress[i].color = aligned ? Aligned : i == index ? GardenPaper.Paper : GardenPaper.Gold;
+            progress[i].rectTransform.localScale = new Vector3(1, i == index ? 1.65f : 1, 1);
+        }
         string part = (index+1) + "/" + targets.Length;
-        hint.text = part + (sequential ? "   A D 旋转" : "   W S 切换   A D 旋转") + "   Esc 返回";
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+        hint.text = part + (TouchSelect ? "  上下切换  按住旋转" : "  按住旋转  归位后松手");
+#else
+        hint.text = sequential && waitForRelease
+            ? part + "   归位后松手   Esc 返回"
+            : part + (sequential ? "   A D 旋转" : "   W S 切换   A D 旋转") + "   Esc 返回";
+#endif
     }
 
     private void Finish(bool solved)

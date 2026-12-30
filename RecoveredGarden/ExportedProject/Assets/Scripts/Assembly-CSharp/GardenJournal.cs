@@ -29,6 +29,7 @@ public sealed class GardenJournal : MonoBehaviour
 
     private sealed class Progress
     {
+        public string json;
         public Visit visit;
         public byte[] wiped;
         public readonly List<PhotoData> photos = new List<PhotoData>();
@@ -41,7 +42,7 @@ public sealed class GardenJournal : MonoBehaviour
     private RotatePuzzleInteraction[] puzzles;
     private PlayAnimationInteract door;
     private AlembicPhotoEventListener wall;
-    private bool usedBackup;
+    private bool usedBackup, primaryKnownGood;
     private static string directory;
     private static string Folder
     {
@@ -93,6 +94,7 @@ public sealed class GardenJournal : MonoBehaviour
 
     private void OnDestroy()
     {
+        if (write != null) FinishWrite();
         if (Instance == this) Instance = null;
     }
 
@@ -106,10 +108,24 @@ public sealed class GardenJournal : MonoBehaviour
     {
         // Destruction of a cleared vine is deferred by Unity until the end of the frame.
         yield return null;
-        Save();
+        SaveAsync();
     }
 
-    public bool Save()
+    // Snapshot Unity state on the game thread. The worker sees only immutable
+    // strings, values, copied masks and the existing encoded JPEG buffers.
+    private sealed class Checkpoint
+    {
+        public string path, json;
+        public byte[] mask;
+        public PhotoData[] photos;
+        public bool keepBackup, checkPrimary;
+    }
+
+    private System.Threading.Tasks.Task write;
+    private Action<bool> onWritten;
+    public bool IsSaving => write != null;
+
+    private Checkpoint Snapshot()
     {
         bool paused = GardenUiInput.OwnedBy(GetComponent<GardenPause>());
         var player = Move3D.Active;
@@ -118,68 +134,164 @@ public sealed class GardenJournal : MonoBehaviour
             AlembicPhotoEventListener.IsRepairing || PlaqueWipeInteraction.IsFinishing ||
             !TimeManager.Instance || TimeManager.Instance.IsSwitching)
         {
-            if (UIManager.Instance) UIManager.Instance.Notify("请在修缮结束后站稳保存");
-            return false;
+            if (UIManager.Instance) UIManager.Instance.Notify("修缮完成后，站稳再存档");
+            return null;
         }
-        string temp = FileName+".tmp";
+
+        var cam = UniversalCamera.Instance;
+        var bag = InventoryManager.Instance;
+        var visit = new Visit
+        {
+            position = player.transform.position,
+            facing = player.transform.eulerAngles.y,
+            yaw = cam.currentX, pitch = cam.currentY, zoom = cam.currentDistance,
+            era = TimeManager.Instance.CurrentState,
+            carried = bag.inventory.Select(i=>i.id).ToArray(),
+            used = bag.Used.Select(i=>i.id).ToArray(),
+            cleared = obstacles.Where(o=>!o.Value).Select(o=>o.Key).ToArray(),
+            wallRestored = !wall,
+            doorOpen = door && door.Triggered,
+            dials = puzzles.Select(p=>new Dial { id=p.rewardItem.id, angles=p.Angles() }).ToArray()
+        };
+        Validate(visit);
+        var wipe = WipeMiniGameUI.Instance;
+        return new Checkpoint {
+            path = FileName, json = JsonUtility.ToJson(visit),
+            mask = wipe ? wipe.SavedMask() : Array.Empty<byte>(),
+            photos = AlbumManager.Instance.savedPhotos.Select(photo=>photo.Snapshot()).ToArray(),
+            keepBackup = usedBackup,
+            checkPrimary = !usedBackup && !primaryKnownGood
+        };
+    }
+
+    private static void Commit(Checkpoint data)
+    {
+        string temp = data.path + ".tmp";
+        bool created = false;
         try
         {
-            var cam = UniversalCamera.Instance;
-            var bag = InventoryManager.Instance;
-            var visit = new Visit
+            Directory.CreateDirectory(Path.GetDirectoryName(data.path));
+            using (var file = new FileStream(temp,FileMode.Create,FileAccess.Write,FileShare.None,65536))
+            using (var hash = SHA256.Create())
             {
-                position = player.transform.position,
-                facing = player.transform.eulerAngles.y,
-                yaw = cam.currentX, pitch = cam.currentY, zoom = cam.currentDistance,
-                era = TimeManager.Instance.CurrentState,
-                carried = bag.inventory.Select(i=>i.id).ToArray(),
-                used = bag.Used.Select(i=>i.id).ToArray(),
-                cleared = obstacles.Where(o=>!o.Value).Select(o=>o.Key).ToArray(),
-                wallRestored = !wall,
-                doorOpen = door && door.Triggered,
-                dials = puzzles.Select(p=>new Dial { id=p.rewardItem.id, angles=p.Angles() }).ToArray()
-            };
-            Validate(visit);
-            Directory.CreateDirectory(Folder);
-            using (var file = new FileStream(temp,FileMode.Create,FileAccess.ReadWrite,FileShare.None))
-            using (var writer = new BinaryWriter(file,Encoding.UTF8,true))
-            {
-                writer.Write(Magic);
-                writer.Write(Version);
-                writer.Write(JsonUtility.ToJson(visit));
-                var wipe = WipeMiniGameUI.Instance;
-                var bits = wipe ? wipe.SavedMask() : Array.Empty<byte>();
-                writer.Write(bits.Length);
-                writer.Write(bits);
-                var album = AlbumManager.Instance.savedPhotos;
-                writer.Write(album.Count);
-                foreach (var photo in album) photo.Write(writer);
-                writer.Flush();
-                file.Position = 0;
-                using (var hash = SHA256.Create()) writer.Write(hash.ComputeHash(file));
-                writer.Flush();
+                created = true;
+                // Hash the exact v1 byte stream as it is written. No rewind or second disk pass.
+                using (var stream = new CryptoStream(file,hash,CryptoStreamMode.Write,true))
+                using (var writer = new BinaryWriter(stream,Encoding.UTF8,true))
+                {
+                    writer.Write(Magic);
+                    writer.Write(Version);
+                    writer.Write(data.json);
+                    writer.Write(data.mask.Length);
+                    writer.Write(data.mask);
+                    writer.Write(data.photos.Length);
+                    foreach (var photo in data.photos) photo.Write(writer);
+                    writer.Flush();
+                    stream.FlushFinalBlock();
+                }
+                byte[] digest = hash.Hash;
+                file.Write(digest,0,digest.Length);
                 file.Flush(true);
             }
-
-            // A new visit never calls TryResume. Damage can also occur after a successful load.
-            if (File.Exists(FileName))
+            if (File.Exists(data.path))
             {
-                string backup = FileName+".bak";
-                if (usedBackup || (File.Exists(backup) && !CanRotatePrimary())) backup = null;
-                File.Replace(temp,FileName,backup);
+                // A new visit can skip Continue entirely. Never rotate a damaged
+                // primary over an existing backup when its integrity is unknown.
+                string backup = data.path+".bak";
+                bool keep = data.keepBackup ||
+                    (data.checkPrimary && File.Exists(backup) && !IntactHeader(data.path));
+                File.Replace(temp,data.path,keep ? null : backup);
             }
-            else File.Move(temp,FileName);
-            usedBackup = false;
-            if (UIManager.Instance) UIManager.Instance.Notify("进度已保存");
-            return true;
+            else File.Move(temp,data.path);
+            created = false;
         }
-        catch (Exception e)
+        finally
         {
-            Debug.LogWarning("Garden save could not be completed: " + e.GetType().Name);
-            if (UIManager.Instance) UIManager.Instance.Notify(e is InvalidDataException ?
-                "进度数据异常，未保存" : "保存失败，请检查磁盘");
-            return false;
+            if (created) try { File.Delete(temp); } catch (IOException) { } catch (UnauthorizedAccessException) { }
         }
+    }
+
+    private static bool IntactHeader(string path)
+    {
+        try
+        {
+            using (var previous = File.OpenRead(path))
+            using (var stream = VerifiedPayload(previous,previous.Length-HashSize,true))
+            using (var reader = new BinaryReader(stream,Encoding.UTF8,true))
+                return reader.ReadInt32() == Magic && reader.ReadInt32() == Version;
+        }
+        catch (InvalidDataException) { return false; }
+        catch (EndOfStreamException) { return false; }
+    }
+
+    private bool Report(Exception failure)
+    {
+        if (failure == null) { usedBackup = false; primaryKnownGood = true; }
+        else Debug.LogWarning("Garden save could not be completed: " + failure.GetType().Name);
+        if (UIManager.Instance)
+            UIManager.Instance.Notify(failure == null ? "进度已保存" : "未能保存，请检查磁盘");
+        return failure == null;
+    }
+
+    // Existing synchronous checkpoint API for tools and explicit callers.
+    public bool Save()
+    {
+        if (IsSaving) return false;
+        try
+        {
+            var data = Snapshot();
+            if (data == null) return false;
+            Commit(data);
+        }
+        catch (Exception e) { return Report(e); }
+        return Report(null);
+    }
+
+    public void SaveAsync(Action<bool> completed = null)
+    {
+        if (IsSaving) { completed?.Invoke(false); return; }
+        Checkpoint data;
+        try
+        {
+            data = Snapshot();
+            if (data != null)
+            {
+                write = System.Threading.Tasks.Task.Run(()=>Commit(data));
+                onWritten = completed;
+                return;
+            }
+        }
+        catch (Exception e) { Report(e); }
+        completed?.Invoke(false);
+    }
+
+    // Never wait for a Unity continuation from OnApplicationPause or shutdown.
+    // Notification and any menu transition are deferred until the next active frame.
+    private Exception FinishWrite()
+    {
+        try { write.GetAwaiter().GetResult(); return null; }
+        catch (Exception e) { return e; }
+    }
+
+    private void Update()
+    {
+        if (write == null || !write.IsCompleted) return;
+        var failure = FinishWrite();
+        var done = onWritten;
+        write = null;
+        onWritten = null;
+        bool success = Report(failure);
+        done?.Invoke(success);
+    }
+
+    private void OnApplicationPause(bool paused)
+    {
+        if (paused && write != null) FinishWrite();
+    }
+
+    private void OnApplicationQuit()
+    {
+        if (write != null) FinishWrite();
     }
 
     private void Validate(Visit v)
@@ -188,7 +300,7 @@ public sealed class GardenJournal : MonoBehaviour
             !(Mathf.Abs(v.facing) < 361) || !(Mathf.Abs(v.yaw) < 1e9f) || !(Mathf.Abs(v.pitch) < 90) ||
             !(v.zoom > 0 && v.zoom < 150) || (v.era != TimeManager.TimeState.Decay &&
             v.era != TimeManager.TimeState.Prosperity) || v.carried == null || v.used == null ||
-            v.cleared == null || v.dials == null || v.dials.Length != puzzles.Length || v.dials.Any(d=>d==null))
+            v.cleared == null || v.dials == null || v.dials.Length != puzzles.Length)
             throw new InvalidDataException();
         var all = new HashSet<string>();
         foreach (var id in v.carried.Concat(v.used))
@@ -203,93 +315,184 @@ public sealed class GardenJournal : MonoBehaviour
         }
     }
 
-    // Only an invalid visit may be replaced without rotating the previous backup.
-    // Other I/O failures propagate to Save so a temporary access problem cannot cost a slot.
-    private bool CanRotatePrimary()
+    // Verify before parsing, even when the primary file is corrupt. Small
+    // journals fit in one bounded read. Large albums keep the streaming path.
+    private static Stream VerifiedPayload(FileStream file, long length, bool streamOnly=false)
     {
-        try
+        if (length < 16) throw new InvalidDataException();
+        using (var hash = SHA256.Create())
         {
-            Read(FileName,verifyOnly:true);
-            return true;
-        }
-        catch (Exception e) when (e is InvalidDataException || e is EndOfStreamException ||
-            e is ArgumentException || e is FormatException || e is InvalidOperationException)
-        {
-            Debug.LogWarning("Garden visit invalid, keeping previous backup: " + e.GetType().Name);
-            return false;
+            if (!streamOnly && length <= 4 * 1024 * 1024)
+            {
+                byte[] bytes = new byte[(int)length];
+                int offset = 0;
+                while (offset < bytes.Length)
+                {
+                    int n = file.Read(bytes,offset,bytes.Length-offset);
+                    if (n == 0) throw new EndOfStreamException();
+                    offset += n;
+                }
+                var digest = hash.ComputeHash(bytes);
+                for (int k=0;k<HashSize;k++)
+                    if (file.ReadByte() != digest[k]) throw new InvalidDataException();
+                return new MemoryStream(bytes,false);
+            }
+
+            var buffer = new byte[64*1024];
+            long left = length;
+            while (left > 0)
+            {
+                int n = file.Read(buffer,0,(int)Math.Min(left,buffer.Length));
+                if (n == 0) throw new EndOfStreamException();
+                hash.TransformBlock(buffer,0,n,buffer,0);
+                left -= n;
+            }
+            hash.TransformFinalBlock(Array.Empty<byte>(),0,0);
+            var expected = hash.Hash;
+            for (int k=0;k<HashSize;k++)
+                if (file.ReadByte() != expected[k]) throw new InvalidDataException();
+            file.Position=0;
+            return file;
         }
     }
 
-    private Progress Read(string path,bool verifyOnly = false)
+    // All work through this method uses managed data only. Unity state,
+    // including the mask dimensions, is sampled before dispatching the task.
+    private static Progress Read(string path, int maskLength)
     {
         using (var file = File.OpenRead(path))
-        using (var reader = new BinaryReader(file,Encoding.UTF8,true))
         {
-            // Verify the entire file before deserializing or making any change to the scene.
-            const int chunk = 64 * 1024;
-            long remaining = file.Length - HashSize;
-            if (remaining < 16) throw new InvalidDataException();
-            var buffer = new byte[chunk];
-            using (var hash = SHA256.Create())
+            long length = file.Length - HashSize;
+            using (var payload = VerifiedPayload(file,length))
+            using (var reader = new BinaryReader(payload,Encoding.UTF8,true))
             {
-                while (remaining > 0)
-                {
-                    int n = file.Read(buffer,0,(int)Math.Min(remaining,chunk));
-                    if (n == 0) throw new EndOfStreamException();
-                    hash.TransformBlock(buffer,0,n,buffer,0);
-                    remaining -= n;
-                }
-                hash.TransformFinalBlock(Array.Empty<byte>(),0,0);
-                if (!hash.Hash.SequenceEqual(reader.ReadBytes(HashSize))) throw new InvalidDataException();
+                if (reader.ReadInt32() != Magic || reader.ReadInt32() != Version)
+                    throw new InvalidDataException();
+                var result = new Progress { json = reader.ReadString() };
+                int nBits = reader.ReadInt32();
+                if (nBits < 0 || (nBits != 0 && nBits != maskLength)) throw new InvalidDataException();
+                result.wiped = reader.ReadBytes(nBits);
+                int nPhotos = reader.ReadInt32();
+                if (nPhotos < 0 || nPhotos > (length-payload.Position)/20) throw new InvalidDataException();
+                for (int i=0;i<nPhotos;i++) result.photos.Add(new PhotoData(reader));
+                if (payload.Position != length) throw new InvalidDataException();
+                return result;
             }
-            file.Position = 0;
-            if (reader.ReadInt32() != Magic || reader.ReadInt32() != Version) throw new InvalidDataException();
-            var result = new Progress { visit = JsonUtility.FromJson<Visit>(reader.ReadString()) };
-            Validate(result.visit);
-            int nBits = reader.ReadInt32();
-            if (nBits != 0 && (!WipeMiniGameUI.Instance || nBits != WipeMiniGameUI.Instance.MaskLength))
-                throw new InvalidDataException();
-            if (verifyOnly) file.Position += nBits;
-            else result.wiped = reader.ReadBytes(nBits);
-            int nPhotos = reader.ReadInt32();
-            if (nPhotos < 0 || nPhotos > (file.Length-HashSize-file.Position)/20) throw new InvalidDataException();
-            for (int i=0;i<nPhotos;i++)
-            {
-                if (verifyOnly) PhotoData.Verify(reader);
-                else result.photos.Add(new PhotoData(reader));
-            }
-            if (file.Position != file.Length - HashSize) throw new InvalidDataException();
-            return result;
         }
+    }
+
+    public bool IsResuming { get; private set; }
+
+    private static bool CanResume => !GardenUiInput.Playing && Move3D.Active &&
+        TimeManager.Instance && InventoryManager.Instance && AlbumManager.Instance && UniversalCamera.Instance;
+
+    private void CheckProgress(Progress data)
+    {
+        data.visit = JsonUtility.FromJson<Visit>(data.json);
+        Validate(data.visit);
     }
 
     public bool TryResume(out bool backup)
     {
         backup = false;
-        if (GardenUiInput.Playing || !Move3D.Active || !TimeManager.Instance || !InventoryManager.Instance ||
-            !AlbumManager.Instance || !UniversalCamera.Instance) return false;
-        Progress data = null;
+        if (IsSaving || IsResuming || !CanResume) return false;
+        var wipe = WipeMiniGameUI.Instance;
+        int maskLength = wipe ? wipe.MaskLength : 0;
         foreach (var path in new[]{FileName,FileName+".bak"})
         {
             if (!File.Exists(path)) continue;
+            Progress data;
             try
             {
-                data = Read(path);
-                backup = path != FileName;
-                break;
+                data = Read(path,maskLength);
+                CheckProgress(data);
             }
             catch (Exception e)
             {
                 Debug.LogWarning("Garden visit unavailable: " + e.GetType().Name);
+                continue;
+            }
+            usedBackup = backup = path != FileName;
+            primaryKnownGood = !backup;
+            Restore(data);
+            return true;
+        }
+        return false;
+    }
+
+    public System.Collections.IEnumerator ResumeAsync(Action<bool,bool> completed)
+    {
+        if (IsSaving || IsResuming || !CanResume) { completed(false,false); yield break; }
+        IsResuming = true;
+        var wipe = WipeMiniGameUI.Instance;
+        int maskLength = wipe ? wipe.MaskLength : 0;
+        Progress data = null;
+        bool backup = false;
+        try
+        {
+            foreach (var path in new[]{FileName,FileName+".bak"})
+            {
+                System.Threading.Tasks.Task<Progress> job;
+                try { job = System.Threading.Tasks.Task.Run(()=>File.Exists(path) ? Read(path,maskLength) : null); }
+                catch (Exception e)
+                {
+                    Debug.LogWarning("Garden visit could not start: " + e.GetType().Name);
+                    break;
+                }
+                // The initiating click must never also activate Start on a fast failure.
+                do { yield return null; } while (!job.IsCompleted);
+                try
+                {
+                    var candidate = job.GetAwaiter().GetResult();
+                    if (candidate == null) continue;
+                    CheckProgress(candidate);
+                    data = candidate;
+                    backup = path != FileName;
+                    break;
+                }
+                catch (Exception e)
+                {
+                    Debug.LogWarning("Garden visit unavailable: " + e.GetType().Name);
+                }
+            }
+            if (data == null || !CanResume) data = null;
+            else
+            {
+                usedBackup = backup;
+                primaryKnownGood = !backup;
+                RestoreWorld(data);
+                if (data.visit.era == TimeManager.TimeState.Prosperity)
+                {
+                    Physics.SyncTransforms();
+                    var plants = FindObjectOfType<GardenBotanyRig>();
+                    // On timeout, normal gameplay LateUpdate completes any remaining work before draw.
+                    double until = Time.unscaledTimeAsDouble + .48;
+                    while (plants && Time.unscaledTimeAsDouble < until)
+                    {
+                        // Entering the garden builds the last two terrain-dependent beds.
+                        // Do not combine that commit with a completed preparation slice.
+                        // A disabled or unavailable prewarm returns without consuming a frame.
+                        double start = Time.realtimeSinceStartupAsDouble;
+                        bool pending = plants.PrepareBeforeApply();
+                        if (!pending && Time.realtimeSinceStartupAsDouble - start < .00025) break;
+                        yield return null;
+                        if (!pending) break;
+                    }
+                }
+                EnterRestoredGarden(data.visit);
             }
         }
-        if (data == null) return false;
-        usedBackup = backup;
-        Restore(data);
-        return true;
+        finally { IsResuming = false; }
+        completed(data != null,data != null && backup);
     }
 
     private void Restore(Progress data)
+    {
+        RestoreWorld(data);
+        EnterRestoredGarden(data.visit);
+    }
+
+    private void RestoreWorld(Progress data)
     {
         var v = data.visit;
         var bag = InventoryManager.Instance;
@@ -329,6 +532,10 @@ public sealed class GardenJournal : MonoBehaviour
         foreach (var photo in data.photos) AlbumManager.Instance.SavePhoto(photo);
         foreach (var lake in FindObjectsOfType<LakeWaterController>(true)) lake.SyncToRepairs();
 
+    }
+
+    private void EnterRestoredGarden(Visit v)
+    {
         TimeManager.Instance.ApplyState(v.era);
         var player = Move3D.Active;
         player.WarpToSurface(v.position,Quaternion.Euler(0,v.facing,0));

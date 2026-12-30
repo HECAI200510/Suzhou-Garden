@@ -1,3 +1,7 @@
+// Garden.Touch.v1
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+using Input=GardenTouchInput;
+#endif
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.UI;
@@ -217,9 +221,17 @@ public class AlbumManager : MonoBehaviour
         GardenPaper.Box(index,"Binding",-674,0,2,754,GardenPaper.Gold);
         GardenPaper.Text(index,"Title","影册",-572,333,158,62,39,GardenPaper.Ink);
         progress = GardenPaper.Text(index,"Collection","",-387,332,160,47,23,GardenPaper.Jade);
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+        GardenPaper.Action(index,"Close album","返回",560,333,178,72,CloseAlbum,true);
+#else
         GardenPaper.Action(index,"Close album","返回",560,333,178,51,CloseAlbum,true);
+#endif
         GardenPaper.Box(index,"Rule",8,282,1290,1.5f,GardenPaper.Gold);
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+        empty = GardenPaper.Text(index,"First photo","点相机取景，再点快门",0,0,680,80,30,GardenPaper.Jade);
+#else
         empty = GardenPaper.Text(index,"First photo","R 取景，左键拍摄",0,0,680,80,30,GardenPaper.Jade);
+#endif
         for (int i=0;i<Capacity;i++)
         {
             int slot = i;
@@ -233,8 +245,16 @@ public class AlbumManager : MonoBehaviour
             seals[i] = GardenPaper.Box(panel.transform,"Paper corner",174,-95,18,18,GardenPaper.Seal);
             GardenUiMotion.Attach(panel.gameObject);
         }
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+        previous = GardenPaper.Action(index,"Previous page","←",-114,-331,102,75,()=>Step(-1),true);
+#else
         previous = GardenPaper.Action(index,"Previous page","←",-98,-331,66,43,()=>Step(-1),true);
+#endif
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+        next = GardenPaper.Action(index,"Next page","→",114,-331,102,75,()=>Step(1),true);
+#else
         next = GardenPaper.Action(index,"Next page","→",98,-331,66,43,()=>Step(1),true);
+#endif
         pageLabel = GardenPaper.Text(index,"Page","",0,-331,118,44,21,GardenPaper.Ink);
 
         detail = GardenPaper.Box(layer,"Reading",0,0,1470,795,GardenPaper.Paper,true,true).rectTransform;
@@ -245,7 +265,11 @@ public class AlbumManager : MonoBehaviour
         technique = GardenPaper.Text(GardenPaper.Box(detail,"Seal",246,291,44,73,GardenPaper.Seal).transform,
             "Composition","",0,0,29,68,22,GardenPaper.Paper);
         GardenPaper.Box(detail,"Rule",454,235,466,2,GardenPaper.Gold);
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+        GardenPaper.Action(detail,"Back to album","返回",621,296,120,70,CloseFullScreen,true);
+#else
         GardenPaper.Action(detail,"Back to album","返回",621,296,120,50,CloseFullScreen,true);
+#endif
         reading = GardenPaper.Scroll(detail,"Annotation",441,-33,431,492,out var viewport);
         annotation = GardenPaper.Text(viewport,"Garden essay","",0,0,0,492,24,GardenPaper.Ink,TMPro.TextAlignmentOptions.TopLeft);
         annotation.lineSpacing = 18;
@@ -262,9 +286,21 @@ public class AlbumManager : MonoBehaviour
         bar.targetGraphic = grip;
         bar.direction = Scrollbar.Direction.BottomToTop;
         reading.verticalScrollbar = bar;
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+        GardenPaper.Action(detail,"Previous photo","←",285,-321,103,72,()=>Step(-1),true);
+#else
         GardenPaper.Action(detail,"Previous photo","←",285,-321,103,51,()=>Step(-1),true);
+#endif
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+        GardenPaper.Action(detail,"Next photo","→",618,-321,103,72,()=>Step(1),true);
+#else
         GardenPaper.Action(detail,"Next photo","→",618,-321,103,51,()=>Step(1),true);
+#endif
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+        GardenPaper.Action(detail,"Leave album","关闭",450,-321,175,51,CloseAlbum);
+#else
         GardenPaper.Action(detail,"Leave album","Tab 关闭",450,-321,175,51,CloseAlbum);
+#endif
         GardenUiMotion.Attach(index.gameObject);
         GardenUiMotion.Attach(detail.gameObject);
     }

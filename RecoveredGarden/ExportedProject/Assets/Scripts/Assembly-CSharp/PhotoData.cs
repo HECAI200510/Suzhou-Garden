@@ -4,7 +4,6 @@ using UnityEngine;
 [Serializable]
 public class PhotoData
 {
-    private const int FullLimit = 12 * 1024 * 1024, ThumbnailLimit = 1024 * 1024;
     public string photoID;
     public string title;
     public string annotation;
@@ -12,46 +11,59 @@ public class PhotoData
     [NonSerialized] private byte[] thumbnail;
     public float Aspect { get; private set; }
 
-    public PhotoData(string id, string name, string description, Texture2D capture)
+    // EncodeArrayToJPG is the thread-safe Unity array encoder. No Texture2D,
+    // camera or scene object is accessed from this worker.
+    internal PhotoData(string id, string name, string description, byte[] rgba, int width, int height)
     {
         photoID = id;
         title = name;
         annotation = description;
-        Aspect = (float)capture.width / capture.height;
-        ValidateHeader();
-        // Only JPEGs stay in the album. Decoded thumbnails live on the visible page.
-        full = capture.EncodeToJPG(92);
-        ValidateImage(full,FullLimit);
-        int width = Aspect >= 1 ? 400 : Mathf.Max(1, Mathf.RoundToInt(400 * Aspect));
-        int height = Mathf.Max(1, Mathf.RoundToInt(width / Aspect));
-        var active = RenderTexture.active;
-        var rt = RenderTexture.GetTemporary(width, height, 0, RenderTextureFormat.ARGB32);
-        Texture2D small = null;
-        try
+        Aspect = (float)width / height;
+        if (rgba == null || rgba.Length != width * height * 4)
+            throw new InvalidOperationException("Invalid photo readback");
+        full = Encode(rgba,width,height,92);
+        int w = Math.Min(width, Math.Max(1,(int)Math.Round(400f * Math.Min(1f,Aspect))));
+        int h = Math.Max(1,(int)Math.Round(w / Aspect));
+        // Box filter on the same readback. No second GPU copy or texture upload.
+        var small = new byte[w*h*4];
+        for (int y=0;y<h;y++)
         {
-            Graphics.Blit(capture, rt);
-            RenderTexture.active = rt;
-            small = new Texture2D(width, height, TextureFormat.RGB24, false);
-            small.ReadPixels(new Rect(0,0,width,height),0,0,false);
-            thumbnail = small.EncodeToJPG(87);
-            ValidateImage(thumbnail,ThumbnailLimit);
+            int top=y*height/h, bottom=(y+1)*height/h;
+            for (int x=0;x<w;x++)
+            {
+                int left=x*width/w, right=(x+1)*width/w;
+                int r=0,g=0,b=0;
+                for (int row=top;row<bottom;row++)
+                    for (int p=(row*width+left)*4,end=(row*width+right)*4;p<end;p+=4)
+                    {
+                        r+=rgba[p];g+=rgba[p+1];b+=rgba[p+2];
+                    }
+                int count=(bottom-top)*(right-left), dst=(y*w+x)*4;
+                small[dst]=(byte)(r/count);
+                small[dst+1]=(byte)(g/count);
+                small[dst+2]=(byte)(b/count);
+                small[dst+3]=255;
+            }
         }
-        finally
-        {
-            RenderTexture.active = active;
-            RenderTexture.ReleaseTemporary(rt);
-            if (small) UnityEngine.Object.Destroy(small);
-        }
+        thumbnail=Encode(small,w,h,87);
+    }
+
+    private static byte[] Encode(byte[] rgba,int width,int height,int quality)
+    {
+        var bytes=ImageConversion.EncodeArrayToJPG(rgba,
+            UnityEngine.Experimental.Rendering.GraphicsFormat.R8G8B8A8_UNorm,
+            (uint)width,(uint)height,0,quality);
+        if (bytes == null || bytes.Length == 0) throw new InvalidOperationException("Empty photo");
+        return bytes;
     }
 
     // Keep the exact original JPEG and the small preview. Re-encoding would
     // lose detail on each save and require all photos to be decoded at once.
+    // A shallow copy freezes the mutable labels. Encoded bytes never change.
+    internal PhotoData Snapshot() => (PhotoData)MemberwiseClone();
+
     internal void Write(System.IO.BinaryWriter writer)
     {
-        // Reject records the v1 reader would refuse before committing the visit.
-        ValidateHeader();
-        ValidateImage(full,FullLimit);
-        ValidateImage(thumbnail,ThumbnailLimit);
         writer.Write(photoID);
         writer.Write(title ?? "");
         writer.Write(Aspect);
@@ -61,65 +73,44 @@ public class PhotoData
         writer.Write(thumbnail);
     }
 
-    private void ValidateHeader()
-    {
-        if (!(Aspect > 0 && Aspect <= 1600) || (title != null && title.Length > 128) ||
-            PhotoTarget.Technique(photoID) == "园景") throw new System.IO.InvalidDataException();
-    }
-
-    private static void ValidateImage(byte[] b,int limit)
-    {
-        if (b == null || b.Length < 4 || b.Length > limit || b[0] != 0xff || b[1] != 0xd8 ||
-            b[b.Length-2] != 0xff || b[b.Length-1] != 0xd9) throw new System.IO.InvalidDataException();
-    }
-
-    private static byte[] ReadImage(System.IO.BinaryReader reader,int limit,bool verifyOnly)
+    private static byte[] ReadImage(System.IO.BinaryReader reader,int limit)
     {
         int n = reader.ReadInt32();
         if (n < 4 || n > limit) throw new System.IO.InvalidDataException();
-        // GardenJournal already hashed all bytes. Check just the JPEG markers when
-        // deciding whether to rotate a backup, without loading another album.
-        byte[] b;
-        if (verifyOnly)
-        {
-            b = new byte[4];
-            b[0] = reader.ReadByte();
-            b[1] = reader.ReadByte();
-            reader.BaseStream.Seek(n-4,System.IO.SeekOrigin.Current);
-            b[2] = reader.ReadByte();
-            b[3] = reader.ReadByte();
-        }
-        else
-        {
-            b = reader.ReadBytes(n);
-            if (b.Length != n) throw new System.IO.InvalidDataException();
-        }
-        ValidateImage(b,limit);
-        return verifyOnly ? null : b;
+        var b = reader.ReadBytes(n);
+        if (b.Length != n || b[0] != 0xff || b[1] != 0xd8 || b[n-2] != 0xff || b[n-1] != 0xd9)
+            throw new System.IO.InvalidDataException();
+        return b;
     }
 
-    internal static void Verify(System.IO.BinaryReader reader) => new PhotoData(reader,true);
-
-    internal PhotoData(System.IO.BinaryReader reader) : this(reader,false) { }
-
-    private PhotoData(System.IO.BinaryReader reader,bool verifyOnly)
+    internal PhotoData(System.IO.BinaryReader reader)
     {
         photoID = reader.ReadString();
         title = reader.ReadString();
         Aspect = reader.ReadSingle();
-        ValidateHeader();
-        if (!verifyOnly) annotation = PhotoSystem.GetAnnotationByID(photoID);
-        full = ReadImage(reader,FullLimit,verifyOnly);
-        thumbnail = ReadImage(reader,ThumbnailLimit,verifyOnly);
+        if (!(Aspect > 0 && Aspect <= 1600) || title.Length > 128 || PhotoTarget.Technique(photoID) == "园景")
+            throw new System.IO.InvalidDataException();
+        annotation = PhotoSystem.GetAnnotationByID(photoID);
+        full = ReadImage(reader, 12 * 1024 * 1024);
+        thumbnail = ReadImage(reader, 1024 * 1024);
     }
 
     public Texture2D Decode(bool large)
     {
         var bytes = large ? full : thumbnail;
         if (bytes == null || bytes.Length == 0) return null;
-        var texture = new Texture2D(2,2,TextureFormat.RGB24,false) { name = title, wrapMode = TextureWrapMode.Clamp };
-        if (texture.LoadImage(bytes,true)) return texture;
-        UnityEngine.Object.Destroy(texture);
-        return null;
+        var texture = new Texture2D(2,2,TextureFormat.RGB24,false);
+        bool loaded = false;
+        try
+        {
+            texture.name = title;
+            texture.wrapMode = TextureWrapMode.Clamp;
+            loaded = texture.LoadImage(bytes,true);
+            return loaded ? texture : null;
+        }
+        finally
+        {
+            if (!loaded) UnityEngine.Object.Destroy(texture);
+        }
     }
 }

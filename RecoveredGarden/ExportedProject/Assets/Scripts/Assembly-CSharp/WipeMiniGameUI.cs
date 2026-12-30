@@ -1,3 +1,7 @@
+// Garden.Touch.v1
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+using Input=GardenTouchInput;
+#endif
 using System;
 using UnityEngine;
 using UnityEngine.UI;
@@ -168,7 +172,11 @@ public class WipeMiniGameUI : MonoBehaviour
         int percent = goal == 0 ? 100 : Mathf.Min(100,Mathf.FloorToInt(100f*cleaned/goal));
         if (percent == lastPercent) return;
         lastPercent = percent;
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+        message.text = "滑动擦拭   " + percent + "%";
+#else
         message.text = "按住左键擦拭   " + percent + "%    Esc 返回";
+#endif
     }
 
     public void Cancel() => Finish(false);

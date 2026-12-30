@@ -1,0 +1,110 @@
+{
+  "source_sha256": "cdb969808ff8d1210861abc3e44f690995d7f2bfa3532a62afdf5c69bef019ad",
+  "frames": 200,
+  "fps": 24.0,
+  "first_frame": 1,
+  "last_frame": 200,
+  "scale_to_unity": 0.01,
+  "basis": "(-X,Z,-Y) world converted to Unity player-local frame, then remove existing parent transform",
+  "pieces": {
+    "polySurface1": {
+      "vertices": 203,
+      "triangles": 402,
+      "constant_indices": true,
+      "static": true,
+      "visibility": true
+    },
+    "polySurface2": {
+      "vertices": 361,
+      "triangles": 718,
+      "constant_indices": false,
+      "static": false,
+      "visibility": true
+    },
+    "polySurface4": {
+      "vertices": 136,
+      "triangles": 268,
+      "constant_indices": false,
+      "static": false,
+      "visibility": true
+    },
+    "polySurface5": {
+      "vertices": 16,
+      "triangles": 28,
+      "constant_indices": true,
+      "static": true,
+      "visibility": true
+    },
+    "polySurface6": {
+      "vertices": 96,
+      "triangles": 188,
+      "constant_indices": true,
+      "static": true,
+      "visibility": true
+    }
+  },
+  "local_bounds_metres": {
+    "1": {
+      "min_m": [
+        -2.1943,
+        -0.0025,
+        -0.643
+      ],
+      "max_m": [
+        1.4105,
+        1.6657,
+        0.6841
+      ]
+    },
+    "50": {
+      "min_m": [
+        -1.905,
+        0.0137,
+        -0.3743
+      ],
+      "max_m": [
+        1.4105,
+        1.6657,
+        0.4373
+      ]
+    },
+    "100": {
+      "min_m": [
+        -1.4695,
+        0.0137,
+        -0.1499
+      ],
+      "max_m": [
+        1.4105,
+        1.6657,
+        0.1499
+      ]
+    },
+    "150": {
+      "min_m": [
+        -1.4105,
+        0.0137,
+        -0.1499
+      ],
+      "max_m": [
+        1.4105,
+        1.6687,
+        0.1499
+      ]
+    },
+    "200": {
+      "min_m": [
+        -1.4105,
+        0.0137,
+        -0.1499
+      ],
+      "max_m": [
+        1.4105,
+        1.6687,
+        0.1499
+      ]
+    }
+  },
+  "cache_sha256": "1e5cd96bf49e761c16f4f60705e501a5a4d9e10950fb47fe243f60d4af49bb8f",
+  "cache_size": 2383604
+}

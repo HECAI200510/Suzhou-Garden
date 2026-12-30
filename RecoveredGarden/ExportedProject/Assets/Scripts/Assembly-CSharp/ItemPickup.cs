@@ -22,7 +22,7 @@ public class ItemPickup : DualStateObject, IInteractable
         {
             int count = bag.inventory.FindAll(i => i && i.DisplayName == itemToAdd.DisplayName).Count;
             string label = itemToAdd.DisplayName;
-            UIManager.Instance.Notify("已拾取 " + label + (count > 1 ? " ×" + count : ""));
+            UIManager.Instance.NotifyPickup("已拾取 " + label + (count > 1 ? " ×" + count : ""));
         }
         Destroy(gameObject);
     }

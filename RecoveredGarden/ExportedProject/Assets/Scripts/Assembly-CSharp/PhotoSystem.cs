@@ -1,3 +1,7 @@
+// Garden.Touch.v1
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+using Input=GardenTouchInput;
+#endif
 using System;
 using System.Collections;
 using UnityEngine;
@@ -39,9 +43,6 @@ public class PhotoSystem : MonoBehaviour
     public string FocusedId => currentTarget ? currentTarget.id : null;
     private readonly Plane[] planes = new Plane[6];
     private RaycastHit[] hits = new RaycastHit[24];
-    private readonly Image[] corners = new Image[8];
-    private RectTransform viewfinder;
-    private TMPro.TMP_Text status;
     private string actionLabel;
     private float noticeUntil, nextShot;
     private bool tooFar, blocked, offAxis;
@@ -52,50 +53,69 @@ public class PhotoSystem : MonoBehaviour
 
     private void Start()
     {
-        if (photoUI) photoUI.SetActive(false);
         if (flashImage) { flashImage.raycastTarget = false; flashImage.gameObject.SetActive(false); }
         if (!mainCamera) mainCamera = Camera.main;
         if (!uniCam) uniCam = UniversalCamera.Instance;
-        normalColor = GardenPaper.Paper;
-        validColor = new Color(1f, .829f, .43f);
-        viewfinder = GardenPaper.Layer(transform, "Viewfinder", 68, false);
-        viewfinder.gameObject.SetActive(false);
-        for (int i=0;i<4;i++)
+        if (photoUI) photoUI.SetActive(false);
+        if (focusFrame)
         {
-            int x = i%2 == 0 ? -1 : 1;
-            int y = i<2 ? -1 : 1;
-            corners[2*i] = GardenPaper.Box(viewfinder,"Frame",x*239,y*165,42,3,normalColor);
-            corners[2*i+1] = GardenPaper.Box(viewfinder,"Frame",x*259,y*145,3,43,normalColor);
+            // Reuse the original full-screen illustration from the scene.
+            var rt = focusFrame.rectTransform;
+            rt.anchorMin=Vector2.zero; rt.anchorMax=Vector2.one; rt.localScale=Vector3.one;
+            rt.offsetMin=Vector2.zero;rt.offsetMax=Vector2.zero;
+            focusFrame.preserveAspect=false;
+            focusFrame.raycastTarget=false;
+            focusFrame.color=normalColor;
         }
-        GardenPaper.Box(viewfinder,"Centre",0,0,5,5,normalColor);
-        status = GardenPaper.Hint(viewfinder, "",420);
+        if(targetNameText)
+        {
+            var label = targetNameText.rectTransform;
+            label.anchorMin=label.anchorMax=new Vector2(.5f,.9375f);
+            label.anchoredPosition=Vector2.zero;
+            targetNameText.text="";
+            targetNameText.raycastTarget=false;
+            targetNameText.resizeTextForBestFit=true;
+            targetNameText.resizeTextMinSize=15;
+            targetNameText.resizeTextMaxSize=28;
+            targetNameText.color=GardenPaper.Ink;
+        }
     }
-
+    void TopLabel(string text)
+    {
+        if(!targetNameText)return;
+        if(photoUI && photoUI.transform is RectTransform parent){
+            float w=parent.rect.width*.132f, h=parent.rect.height*.049f;
+            Vector2 size=new Vector2(w,h);
+            if((targetNameText.rectTransform.sizeDelta-size).sqrMagnitude>.2f)targetNameText.rectTransform.sizeDelta=size;
+        }
+        if(targetNameText.text!=text)targetNameText.text=text;
+    }
     private void LateUpdate()
     {
+        if (pending != null) { AdvanceCapture(false); return; }
         bool active = uniCam && mainCamera && uniCam.currentMode == UniversalCamera.CameraMode.Photo &&
             !GardenUiInput.BlockWorldInput && !uniCam.isInputLocked;
-        if (viewfinder.gameObject.activeSelf != active)
+        if(photoUI && photoUI.activeSelf != active)
         {
-            viewfinder.gameObject.SetActive(active);
-            if (!active) { noticeUntil = 0; currentTarget = null; }
+            photoUI.SetActive(active);
+            if(!active){noticeUntil=0;currentTarget=null;labelledTarget=null;TopLabel("");}
         }
-        if (!active) return;
+        if(!active)return;
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+        if (Input.GetMouseButtonDown(0) && Time.unscaledTime >= nextShot)
+#else
         if (Input.GetMouseButtonDown(0) && Time.unscaledTime >= nextShot && !GardenUiInput.PointerOverUI)
+#endif
             TakePhoto();
         else CheckSubjects();
-        var frameColor = currentTarget ? validColor : normalColor;
-        if (corners[0].color != frameColor)
-            foreach (var corner in corners) corner.color = frameColor;
-        if (Time.unscaledTime < noticeUntil) return;
+        if(focusFrame)focusFrame.color=currentTarget?validColor:normalColor;
+        if(Time.unscaledTime < noticeUntil)return;
         if (labelledTarget != currentTarget)
         {
-            labelledTarget = currentTarget;
-            if (currentTarget) actionLabel = "左键 拍摄 " + currentTarget.displayName + "     R 返回";
+            labelledTarget=currentTarget;
+            actionLabel=currentTarget?"[ " + currentTarget.displayName + " ]":"";
         }
-        string hint = currentTarget ? actionLabel : (AlembicPhotoEventListener.IsRepairing ?
-            "照壁修缮中     R 返回" : "对准景物     Q 降 E 升     R 返回");
-        if (status.text != hint) status.text = hint;
+        TopLabel(currentTarget?actionLabel:"");
     }
 
     public void CheckSubjects()
@@ -175,7 +195,7 @@ public class PhotoSystem : MonoBehaviour
 
     private void Notice(string message, float duration = 1.45f)
     {
-        status.text = message;
+        TopLabel(message);
         noticeUntil = Time.unscaledTime + duration;
     }
 
@@ -186,32 +206,50 @@ public class PhotoSystem : MonoBehaviour
         nextShot = Time.unscaledTime + .45f;
         if (!currentTarget)
         {
-            Notice(AlembicPhotoEventListener.IsRepairing ? "照壁修缮中" : blocked ? "有遮挡，换个角度" :
-                offAxis ? "把景物移到框内" : tooFar ? "距离太远，靠近一些" : "未找到可记录的景物");
+            Notice(AlembicPhotoEventListener.IsRepairing ? "正在修补照壁" : blocked ? "挡住了，换个角度" :
+                offAxis ? "把镜头对准景物" : tooFar ? "太远了，靠近些" : "镜头里还没找到景物");
             return;
         }
-        var target = currentTarget;
-        if (!AlbumManager.Instance) { Notice("相册暂不可用"); return; }
-        Texture2D capture = null;
+        if (!AlbumManager.Instance) { Notice("暂时打不开影册"); return; }
+        var shot = new Capture {
+            id = currentTarget.id, title = currentTarget.displayName,
+            annotation = GetAnnotationByID(currentTarget.id)
+        };
+        capturing = this;
+        pending = shot;
         try
         {
-            capture = CaptureCameraView();
-            var photo = new PhotoData(target.id,target.displayName,GetAnnotationByID(target.id),capture);
-            AlbumManager.Instance.SavePhoto(photo);
+            RenderShot(shot);
+            StartCoroutine(FlashEffect());
+            if (SystemInfo.supportsAsyncGPUReadback)
+            {
+                try
+                {
+                    shot.request = AsyncGPUReadback.Request(shot.target,0,TextureFormat.RGBA32);
+                    shot.reading = true;
+                }
+                catch (Exception) { /* Driver rejected async reads. Keep the original target. */ }
+            }
+            if (!shot.reading) AdvanceCapture(false);
         }
-        catch (Exception ex)
-        {
-            Notice("未保存，请重新拍摄");
-            Debug.LogException(ex);
-            return;
-        }
-        finally { if (capture) Destroy(capture); }
-        StartCoroutine(FlashEffect());
-        Notice("已收录 · " + PhotoTarget.Technique(target.id) + "     Tab 相册");
-        OnPhotoTakenSuccess?.Invoke(target.id);
+        catch (Exception e) { CaptureFailed(e); }
     }
 
-    private Texture2D CaptureCameraView()
+    // One transaction at a time, including the thumbnail. Keep the render target
+    // alive until the request completes, including during a pause or scene unload.
+    private sealed class Capture
+    {
+        public string id,title,annotation;
+        public RenderTexture target;
+        public bool reading;
+        public AsyncGPUReadbackRequest request;
+        public System.Threading.Tasks.Task<PhotoData> encode;
+    }
+    private Capture pending;
+    private static PhotoSystem capturing;
+    internal static bool IsCapturing => capturing && capturing.pending != null;
+
+    private void RenderShot(Capture shot)
     {
         int width = Mathf.Max(1,mainCamera.pixelWidth);
         int height = Mathf.Max(1,mainCamera.pixelHeight);
@@ -220,41 +258,108 @@ public class PhotoSystem : MonoBehaviour
         height = Mathf.Max(1,Mathf.RoundToInt(height*scale));
         var previous = RenderTexture.active;
         var original = mainCamera.targetTexture;
-        var destination = RenderTexture.GetTemporary(width,height,24,RenderTextureFormat.ARGB32);
-        Texture2D texture = null;
+        shot.target = RenderTexture.GetTemporary(width,height,24,RenderTextureFormat.ARGB32);
         try
         {
             RenderPipeline.SubmitRenderRequest(mainCamera,
-                new UniversalRenderPipeline.SingleCameraRequest { destination = destination });
-            RenderTexture.active = destination;
-            texture = new Texture2D(width,height,TextureFormat.RGB24,false);
-            texture.ReadPixels(new Rect(0,0,width,height),0,0,false);
-            texture.Apply(false,false);
-            return texture;
-        }
-        catch
-        {
-            if (texture) Destroy(texture);
-            throw;
+                new UniversalRenderPipeline.SingleCameraRequest { destination = shot.target });
         }
         finally
         {
             mainCamera.targetTexture = original;
             RenderTexture.active = previous;
-            RenderTexture.ReleaseTemporary(destination);
         }
     }
+
+    private static byte[] ReadNow(RenderTexture rt)
+    {
+        var previous=RenderTexture.active;
+        Texture2D cpu=null;
+        try
+        {
+            RenderTexture.active=rt;
+            cpu=new Texture2D(rt.width,rt.height,TextureFormat.RGBA32,false);
+            cpu.ReadPixels(new Rect(0,0,rt.width,rt.height),0,0,false);
+            return cpu.GetRawTextureData<byte>().ToArray();
+        }
+        finally
+        {
+            RenderTexture.active=previous;
+            if (cpu) Destroy(cpu);
+        }
+    }
+
+    private void AdvanceCapture(bool drain)
+    {
+        var shot = pending;
+        if (shot == null) return;
+        try
+        {
+            if (shot.encode == null)
+            {
+                byte[] pixels = null;
+                if (shot.reading)
+                {
+                    if (drain && !shot.request.done) shot.request.WaitForCompletion();
+                    if (!shot.request.done && !shot.request.hasError) return;
+                    shot.reading = false;
+                    if (!shot.request.hasError)
+                        pixels = shot.request.GetData<byte>().ToArray();
+                }
+                if (pixels == null) pixels = ReadNow(shot.target);
+                int w = shot.target.width, h = shot.target.height;
+                RenderTexture.ReleaseTemporary(shot.target);
+                shot.target = null;
+                shot.encode = System.Threading.Tasks.Task.Run(
+                    ()=>new PhotoData(shot.id,shot.title,shot.annotation,pixels,w,h));
+            }
+            if (!drain && !shot.encode.IsCompleted) return;
+            var result = shot.encode.GetAwaiter().GetResult();
+            if (!AlbumManager.Instance) throw new InvalidOperationException("Album unavailable");
+            AlbumManager.Instance.SavePhoto(result);
+        }
+        catch (Exception e) { CaptureFailed(e); return; }
+
+        ClearCapture();
+        Notice("已收录 · " + PhotoTarget.Technique(shot.id));
+        OnPhotoTakenSuccess?.Invoke(shot.id);
+    }
+
+    private void CaptureFailed(Exception error)
+    {
+        ClearCapture();
+        Notice("照片没存上，请重拍");
+        Debug.LogWarning("Garden photo failed: " + error.GetType().Name + " " + error.Message);
+    }
+
+    private void ClearCapture()
+    {
+        var shot = pending;
+        pending = null;
+        if (capturing == this) capturing = null;
+        if (shot == null) return;
+        try
+        {
+            if (shot.reading && !shot.request.done) shot.request.WaitForCompletion();
+            if (shot.encode != null && !shot.encode.IsCompleted) shot.encode.Wait();
+        }
+        catch (Exception e) { Debug.LogWarning("Garden photo cleanup: " + e.GetType().Name); }
+        finally { if (shot.target) RenderTexture.ReleaseTemporary(shot.target); }
+    }
+
+    private void OnApplicationPause(bool paused) { if (paused) AdvanceCapture(true); }
+    private void OnDisable() => ClearCapture();
 
 	public static string GetAnnotationByID(string targetID)
 	{
 		return targetID switch
 		{
-			"zhaobi_full" => "障景，又称“抑景”，在园林入口处设置山石或是其他景物，适当藏住园中风光，抑制视线，亦能引导游人转变游览路线。在园林中，抑，是为了更好的显，所谓“欲扬先抑”，游人转过重重迷障之后，忽而柳暗花明，更能体现出一种含蓄无尽的意味。\r\n《红楼梦》第十七回，贾政领人游园，园门左右粉墙雪白，下面虎皮石随势而砌，不落俗套，开门只见一带翠嶂挡在前面，众人连声赞好，贾政道：“非此一山，一进来园中所有之景悉入目中，则有何趣？”如若一览无余，则佳趣尽失，谈何幽致？必得叠石成山，苔藓斑斑，小径随意曲折，藤木随意遮映，方觉含蓄蕴藉。含蓄，往往比直白耐人寻味。园林掇山，除了增添一份山林野趣之外，还能起到抑景的作用。", 
-			"louchuang" => "隔景，利用粉墙、游廊、篱落等划分空间，分隔景区，使得庭院内外，景色迥异，这种造景手法叫做隔景。隔景重在“隔”，隔出庭院深深的深致，隔出柳暗花明的幽趣。", 
-			"duijing_ting" => "对景，位于园林轴线及风景视线端点的景叫做对景。对景的设计，使两处景点互见，相映成趣。拙政园中部远香堂对山面水，轩敞通透，立于厅堂中北望，土山上秋色微微，雪香云蔚亭恰与远香堂相对，相得益彰。", 
-			"kuangjing" => "框景，框景是园林造景艺术中十分常见的手法，即有选择地将园中好景摄取到景框中来，充当景框的可以是洞门、空窗、石洞、乔木的枝干等。地区公园和园林“佳则收之，俗则屏之”，景框与框中之景，共同组成一幅意境隽永的中国画。", 
-			"loujing" => "漏景，漏景是由框景演变而来的更高阶玩法。它利用花窗、漏明墙、漏屏风等带有孔隙的隔断，让光线和景色产生“透风漏景”的效果。它比框景更含蓄，讲究的是“似隔非隔、影影绰绰”，不能让你一眼看透全貌。", 
-			"jiejing" => "借景，“借”之一字，极为巧妙。借景就是将园外的景色“偷梁换柱”般组合到园内来，使之成为园景的一部分，从而打破园林物理空间的局限性，达到“无限”的视觉体验。借景没有定式，邻家一枝红杏、远处一抹青山、甚至天上的明月，只要动人情思，皆可借取。", 
+			"zhaobi_full" => "还记得缺口那边的长窗吗？青砖补齐，照壁当中开出一朵金梅。想再看那扇窗，得绕过墙角。", 
+			"louchuang" => "七块碎片，拼回一扇透窗。人走在廊下，竹长在另一院。隔着花格，几竿竹子也陪人走了一程。", 
+			"duijing_ting" => "从水榭望出去，对岸正是月到风来亭。若有人倚着亭栏往回看，水榭，连同站在这里的你，都在他的景里。", 
+			"kuangjing" => "这幅画的框，是泥瓦匠砌的。挪半步，竹子让出一角，远处的红亭便入了画。", 
+			"loujing" => "月洞门那头，圆盘只露一角。循着石径走进竹庭，才看清日晷上围坐的四象。", 
+			"jiejing" => "那座塔想必不在园子的地契上。站到山亭往外看，塔身半掩在树后，层层飞檐却都借进了园里。", 
 			_ => "游园留影", 
 		};
 	}

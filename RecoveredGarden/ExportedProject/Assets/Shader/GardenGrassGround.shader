@@ -29,21 +29,85 @@ Shader "Garden/Grass Ground"
    o.positionWS=TransformObjectToWorld(v.positionOS.xyz);o.positionCS=TransformWorldToHClip(o.positionWS);o.normalWS=TransformObjectToWorldNormal(v.normalOS);
    OUTPUT_LIGHTMAP_UV(v.uvLM,unity_LightmapST,o.lightmapUV);OUTPUT_SH(o.normalWS,o.vertexSH);o.fog=ComputeFogFactor(o.positionCS.z);return o;
   }
+  // Set by the existing level0 botany rig. The atlas is linear, bilinear and clamped.
+  TEXTURE2D(_GardenHabitat09); SAMPLER(sampler_GardenHabitat09);
+  float _GardenTurfSeason,_GardenHabitatReady09;
+  TEXTURE2D(_GardenPatch09); SAMPLER(sampler_GardenPatch09);
+  half3 groundNormal(float2 uv,float2 crossUV,half3 baseN,half weight,half strength)
+  {
+    half2 slope=UnpackNormal(SAMPLE_TEXTURE2D(_BumpMap,sampler_BumpMap,uv)).xy;
+    #if !defined(SHADER_API_MOBILE)
+      half2 b=UnpackNormal(SAMPLE_TEXTURE2D(_BumpMap,sampler_BumpMap,crossUV)).xy;
+      slope=lerp(slope,half2(.8h*b.x+.6h*b.y,-.6h*b.x+.8h*b.y),weight);
+    #endif
+    half3 gradient=half3(slope.x,0,slope.y);
+    return normalize(baseN+(gradient-baseN*dot(baseN,gradient))*strength);
+  }
   half4 frag(V i):SV_Target {
    UNITY_SETUP_INSTANCE_ID(i);
-   float2 uv=i.positionWS.xz/max(_TileMeters,.01);
-   half3 albedo=SAMPLE_TEXTURE2D(_BaseMap,sampler_BaseMap,uv).rgb;
-   half luminance=dot(albedo,half3(.2126,.7152,.0722));
-   albedo=lerp(luminance.xxx,albedo,_Saturation);
-   albedo=lerp(half3(.22,.245,.12),albedo,_DetailContrast)*_BaseColor.rgb;
-   float macro=sin(i.positionWS.x*.27+sin(i.positionWS.z*.16))*sin(i.positionWS.z*.31+i.positionWS.x*.08);
-   albedo*=1+macro*.065;
-   half3 sampled=UnpackNormal(SAMPLE_TEXTURE2D(_BumpMap,sampler_BumpMap,uv));
-   half3 normal=normalize(i.normalWS+half3(sampled.x,0,sampled.y)*_NormalStrength);
-   InputData data=(InputData)0;data.positionWS=i.positionWS;data.normalWS=normal;data.viewDirectionWS=GetWorldSpaceNormalizeViewDir(i.positionWS);
-   data.shadowCoord=TransformWorldToShadowCoord(i.positionWS);data.fogCoord=i.fog;data.vertexLighting=VertexLighting(i.positionWS,normal);
-   data.bakedGI=SAMPLE_GI(i.lightmapUV,i.vertexSH,normal);data.normalizedScreenSpaceUV=GetNormalizedScreenSpaceUV(i.positionCS);data.shadowMask=half4(1,1,1,1);
-   SurfaceData surface=(SurfaceData)0;surface.albedo=albedo;surface.normalTS=half3(0,0,1);surface.alpha=1;surface.occlusion=1;surface.smoothness=_Smoothness;
+   float3 world=i.positionWS;
+   half3 baseN=normalize(i.normalWS);
+   float2 p=world.xz;
+   half4 site=SAMPLE_TEXTURE2D(_GardenHabitat09,sampler_GardenHabitat09,(p+float2(24,144))/float2(40,160))*_GardenHabitatReady09;
+   float2 patchUV=float2(.044*p.x-.033*p.y,.033*p.x+.044*p.y);
+   half4 patchNoise=SAMPLE_TEXTURE2D(_GardenPatch09,sampler_GardenPatch09,patchUV);
+   patchNoise=lerp(.5h,patchNoise,_GardenHabitatReady09);
+   // Two independent height shears keep steep cuts from stretching both layers
+   // in the same direction. Only the albedo and normals bend, never the foot map.
+   float2 bent=p+.124*(patchNoise.ba-.5h);
+   float scale=rcp(max(.01,_TileMeters));
+   float2 uv=(bent+world.y*float2(.62,-.79))*scale;
+   float2 q=(p-.11*(patchNoise.ab-.5h)+world.y*float2(.79,.62))*scale;
+   float2 crossUV=float2(.8*q.x-.6*q.y,.6*q.x+.8*q.y)*.667+float2(1.57,-.31);
+   half3 a=SAMPLE_TEXTURE2D(_BaseMap,sampler_BaseMap,uv).rgb;
+   half3 b=SAMPLE_TEXTURE2D(_BaseMap,sampler_BaseMap,crossUV).rgb;
+   half fleck=saturate(patchNoise.g+1.55h*(a.g-b.g));
+   half bed=saturate(.83h*patchNoise.r+.54h*fleck+.22h*patchNoise.a-.295h);
+   float3 face=cross(ddy(world),ddx(world));
+   half3 fn=face*rsqrt(max(dot(face,face),1e-18));
+   half bank=1-smoothstep(.35h,.83h,min(abs(fn.y),baseN.y));
+   half2 coverage=abs(half2(dot(fn,half3(-.62h,1,.79h)),dot(fn,half3(-.79h,1,-.62h))));
+   half weight=lerp(.1h+.8h*smoothstep(.18h,.85h,bed),saturate(.5h+.74h*(coverage.y-coverage.x)),bank);
+   half3 straw=lerp(a,b,weight);
+   half value=dot(straw,half3(.2126h,.7152h,.0722h));
+   half fade=saturate(.43h+fleck*.77h+.25h*patchNoise.b);
+   half wear=site.r*fade;
+   half wall=site.a*fade;
+   half shelter=saturate(site.g+.52h*wall);
+   half water=site.b*(1-smoothstep(.44,1.9,world.y));
+   half damp=saturate(.92h*water+.55h*wall+.28h*site.g+.19h*(1-bed));
+   half moss=saturate(damp*.71h+shelter*.57h);
+   half contact=saturate((max(site.a,site.g*.76h)-.19h)*1.43h);
+   half grit=saturate(.77h-1.2h*fleck+1.34h*(a.r-b.g));
+   half soil=saturate(wear*(.77h+.73h*grit)+bank*.96h+grit*(.28h+contact*.48h));
+   half lightness=lerp(.15h,.037h+.82h*value,_DetailContrast);
+   half3 shoot=lerp(half3(.27h,.76h,.43h),half3(.92h,1.31h,.36h),bed);
+   half3 autumn=lerp(half3(.65h,.69h,.40h),half3(1.45h,1.13h,.53h),bed);
+   half3 pigment=lerp(autumn,shoot,_GardenTurfSeason);
+   pigment=lerp(pigment,half3(.32h,.68h,.36h),moss*(.58h+.36h*fleck));
+   pigment=lerp(pigment,half3(1.08h,.79h,.51h),soil);
+   half3 base=lightness*lerp(half3(1,1,1),pigment,saturate(_Saturation+.21h));
+   half3 albedo=max(.006h,base+.18h*(straw-value.xxx))*_BaseColor.rgb;
+   albedo*=1-.062h*damp-.075h*shelter-.36h*contact;
+   // Bring back the value of the thatch under the gallery eaves. Keep shadow
+   // attenuation entirely in the URP light response, with no emission.
+   albedo*=1+.13h*(1-_GardenTurfSeason)+.045h*shelter;
+   float3 delta=_WorldSpaceCameraPos.xyz-world;
+   half nearView=saturate(1.-dot(delta,delta)*.005);
+   half rough=saturate((1-_Smoothness)-.21h*damp-.055h*wear+.08h*(fleck-.5h));
+   half strength=(_NormalStrength+.15h*nearView)*(1-.45h*wear-.18h*damp);
+   half3 normal=groundNormal(uv,crossUV,baseN,weight,strength);
+   InputData data=(InputData)0;data.positionWS=world;data.normalWS=normal;data.viewDirectionWS=GetWorldSpaceNormalizeViewDir(world);
+   #if defined(_MAIN_LIGHT_SHADOWS_SCREEN)
+     data.shadowCoord=ComputeScreenPos(TransformWorldToHClip(world));
+   #else
+     data.shadowCoord=TransformWorldToShadowCoord(world);
+   #endif
+   data.fogCoord=i.fog;data.vertexLighting=VertexLighting(world,normal);
+   data.bakedGI=SAMPLE_GI(i.lightmapUV,i.vertexSH,normal);data.normalizedScreenSpaceUV=GetNormalizedScreenSpaceUV(i.positionCS);
+   data.shadowMask=SAMPLE_SHADOWMASK(i.lightmapUV);
+   SurfaceData surface=(SurfaceData)0;surface.albedo=albedo;surface.normalTS=half3(0,0,1);
+   surface.alpha=1;surface.occlusion=1-.22h*wall-.13h*site.g;surface.smoothness=1-rough;
    half4 color=UniversalFragmentPBR(data,surface);color.rgb=MixFog(color.rgb,i.fog);return color;
   }
   V shadowVert(A v) {

@@ -10,7 +10,7 @@ public class RubbleInteraction : DualStateObject, IInteractable
     {
         if (!requiredTool || !InventoryManager.Instance) return null;
         if (!InventoryManager.Instance.HasItem(requiredTool))
-            return missing ?? (missing = "需" + requiredTool.DisplayName + " · T 切换时空");
+            return missing ?? (missing = "需" + requiredTool.DisplayName + " · T 切换兴衰");
         return action ?? (action = requiredTool.id == "tool_clean1" ? "E 剪开藤蔓" : "E 清理障碍");
     }
 
@@ -20,13 +20,14 @@ public class RubbleInteraction : DualStateObject, IInteractable
         if (!bag || !requiredTool) return;
         if (!bag.HasItem(requiredTool))
         {
-            if (UIManager.Instance) UIManager.Instance.Notify("去兴盛时寻找" + requiredTool.DisplayName);
+            if (UIManager.Instance) UIManager.Instance.Notify("去兴盛时找" + requiredTool.DisplayName);
             return;
         }
         // There is one pair of shears and two independent vine barriers.
         if (requiredTool.id != "tool_clean1") bag.RemoveItem(requiredTool);
+        else GardenAudio.Prune();
         if (gateToOpen) gateToOpen.SetActive(false);
-        if (UIManager.Instance) UIManager.Instance.Notify("障碍已清理");
+        if (UIManager.Instance) UIManager.Instance.NotifyWorldChange("障碍已清理");
         Destroy(gameObject);
     }
 }

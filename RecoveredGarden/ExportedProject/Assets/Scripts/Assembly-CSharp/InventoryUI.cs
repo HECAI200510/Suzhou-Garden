@@ -1,3 +1,7 @@
+// Garden.Touch.v1
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+using Input=GardenTouchInput;
+#endif
 using UnityEngine;
 using UnityEngine.UI;
 
@@ -103,7 +107,7 @@ public class InventoryUI : MonoBehaviour
         next.gameObject.SetActive(total > 1);
         previous.interactable = page > 0;
         next.interactable = page+1 < total;
-        selection.text = groups.Count == 0 ? "尚未拾取物品" : groups[selected].DisplayName;
+        selection.text = groups.Count == 0 ? "行囊还是空的" : groups[selected].DisplayName;
         for (int i=0;i<PageSize;i++)
         {
             int index = page * PageSize + i;
@@ -113,7 +117,11 @@ public class InventoryUI : MonoBehaviour
                 new Color(.84f,.775f,.594f) : new Color(.83f,.84f,.76f);
             icons[i].sprite = present ? groups[index].icon : null;
             icons[i].enabled = present && icons[i].sprite;
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+            quantities[i].text = present && index==selected && counts[index] > 1 ? "×" + counts[index] : "";
+#else
             quantities[i].text = present && counts[index] > 1 ? "×" + counts[index] : "";
+#endif
         }
     }
 
@@ -125,7 +133,11 @@ public class InventoryUI : MonoBehaviour
         GardenPaper.Text(card,"Title","行囊",-304,234,140,62,36,GardenPaper.Ink);
         GardenPaper.Box(card,"Seal",-374,235,9,32,GardenPaper.Seal);
         GardenPaper.Box(card,"Rule",0,187,750,2,GardenPaper.Gold);
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+        GardenPaper.Action(card,"Close bag","返回",306,235,135,74,Close,true);
+#else
         GardenPaper.Action(card,"Close bag","返回",306,235,135,48,Close,true);
+#endif
         for (int i=0;i<PageSize;i++)
         {
             int index = i;
@@ -141,8 +153,16 @@ public class InventoryUI : MonoBehaviour
         }
         selection=GardenPaper.Text(card,"Item name","",0,-226,360,59,29,GardenPaper.Jade);
         pages=GardenPaper.Text(card,"Page","",278,-226,75,42,21,GardenPaper.Ink);
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+        previous=GardenPaper.Action(card,"Previous page","←",196,-226,72,70,()=>Page(-1),true);
+#else
         previous=GardenPaper.Action(card,"Previous page","←",210,-226,54,42,()=>Page(-1),true);
+#endif
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+        next=GardenPaper.Action(card,"Next page","→",349,-226,72,70,()=>Page(1),true);
+#else
         next=GardenPaper.Action(card,"Next page","→",349,-226,54,42,()=>Page(1),true);
+#endif
         GardenUiMotion.Attach(card.gameObject);
     }
 }

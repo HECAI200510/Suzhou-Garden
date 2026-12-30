@@ -1,3 +1,7 @@
+// Garden.Touch.v1
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+using Input=GardenTouchInput;
+#endif
 using System;
 using System.Collections;
 using UnityEngine;
@@ -42,7 +46,7 @@ public class TimeManager : MonoBehaviour
         if (!Input.GetKeyDown(KeyCode.T) || IsSwitching || !GardenUiInput.CanExplore) return;
         if (AlembicPhotoEventListener.IsRepairing || PlaqueWipeInteraction.IsFinishing)
         {
-            if (UIManager.Instance) UIManager.Instance.Notify("请等修缮完成");
+            if (UIManager.Instance) UIManager.Instance.Notify("这处还在修缮，稍等片刻");
             return;
         }
         StartCoroutine(SwitchTimeRoutine());
@@ -60,7 +64,7 @@ public class TimeManager : MonoBehaviour
             yield return Fade(1, 0);
         }
         finally { FinishSwitch(); }
-        if (UIManager.Instance) UIManager.Instance.Notify(CurrentState == TimeState.Decay ? "衰败时" : "兴盛时", 1.35f);
+        if (UIManager.Instance) UIManager.Instance.NotifyWorldChange(CurrentState == TimeState.Decay ? "衰败时" : "兴盛时", 1.35f);
     }
 
     public void ApplyState(TimeState state)

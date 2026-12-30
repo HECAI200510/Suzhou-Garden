@@ -20,6 +20,8 @@ public class AlembicPhotoEventListener : MonoBehaviour
     public static bool IsRepairing => active;
     private bool hasTriggered;
     private float elapsed;
+    // Both native Alembic playback and the baked mobile wall advance this clock.
+    public float RepairProgress => Mathf.Clamp01(elapsed / Mathf.Max(.01f, duration));
 
     private void OnEnable()
     {

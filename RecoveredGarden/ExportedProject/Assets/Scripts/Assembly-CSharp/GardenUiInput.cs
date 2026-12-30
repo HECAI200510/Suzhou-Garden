@@ -1,3 +1,4 @@
+// Garden.Touch.v1
 using TMPro;
 using UnityEngine;
 using UnityEngine.EventSystems;
@@ -8,6 +9,9 @@ using UnityEngine.UI;
 public static class GardenUiInput
 {
     private static MonoBehaviour owner;
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+    internal static MonoBehaviour TouchOwner => owner;
+#endif
     private static CursorLockMode previousCursor;
     private static bool previousVisible;
     private static int releasedFrame = -1;
@@ -15,7 +19,9 @@ public static class GardenUiInput
     public static bool Playing { get; private set; }
     public static bool HasOwner => owner;
     public static bool OwnedBy(MonoBehaviour candidate) => owner && owner == candidate;
-    public static bool CanConfigure => (!owner || owner is Maomao) && !InTransition &&
+    public static bool CanConfigure => !GardenScrollView.BlocksInput && !PhotoSystem.IsCapturing &&
+        (!GardenJournal.Instance || !GardenJournal.Instance.IsResuming) &&
+        (!owner || owner is Maomao) && !InTransition &&
         (!Move3D.Active || !Move3D.Active.InAir);
 
     public static bool IsTyping
@@ -33,28 +39,41 @@ public static class GardenUiInput
         UniversalCamera.Instance.currentMode == UniversalCamera.CameraMode.Transition;
 
     public static bool WorldVisible => Playing && !owner && !GardenApiSettingsPanel.IsOpen && !InTransition;
-    public static bool BlockWorldInput => !WorldVisible || releasedFrame == Time.frameCount ||
-        GardenApiSettingsPanel.BlockGameplayInput || GardenTutorialHud.PointerRequested || IsTyping;
+    private static bool WorldBlocked => PhotoSystem.IsCapturing || !WorldVisible || releasedFrame == Time.frameCount ||
+        GardenApiSettingsPanel.BlockGameplayInput || GardenScrollView.UsingArrows || IsTyping;
+    public static bool BlockWorldInput => WorldBlocked || GardenTutorialHud.PointerRequested;
 
     public static bool Exploring => WorldVisible && (!UniversalCamera.Instance ||
         UniversalCamera.Instance.currentMode == UniversalCamera.CameraMode.ThirdPerson);
-    public static bool CanExplore => Exploring && !BlockWorldInput &&
+    public static bool CanExplore => ReadyToExplore && !GardenTutorialHud.PointerRequested;
+    private static bool ReadyToExplore => Exploring && !WorldBlocked &&
         (!Move3D.Active || (!Move3D.Active.isInputLocked && !Move3D.Active.InAir));
     public static bool PointerOverUI => Cursor.lockState != CursorLockMode.Locked &&
         EventSystem.current && EventSystem.current.IsPointerOverGameObject();
 
     public static void SetPlaying(bool value)
     {
-        if (!value) owner = null;
+        if (!value) { GardenScrollView.ResetVisit(); owner = null; }
         Playing = value;
         releasedFrame = Time.frameCount;
         SetPointer(!value);
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+        // The touch guide is opened by the illustrated help button.
+#else
         GardenTutorialHud.SetGameActive(value);
+#endif
     }
 
     public static bool Begin(MonoBehaviour candidate, bool pointer, bool allowPhoto = false)
     {
-        if (!candidate || (allowPhoto ? BlockWorldInput : !CanExplore)) return false;
+        if (!candidate) return false;
+        // Alt exposes the desktop question mark. Only its own sheet may take
+        // that pointer, and only when all ordinary exploration locks are clear.
+        if (candidate is GardenScrollView)
+        {
+            if (!ReadyToExplore) return false;
+        }
+        else if (allowPhoto ? BlockWorldInput : !CanExplore) return false;
         owner = candidate;
         previousCursor = Cursor.lockState;
         previousVisible = Cursor.visible;
@@ -77,7 +96,11 @@ public static class GardenUiInput
 
     public static void SetPointer(bool visible)
     {
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+        Cursor.lockState = CursorLockMode.None;
+#else
         Cursor.lockState = visible ? CursorLockMode.None : CursorLockMode.Locked;
+#endif
         Cursor.visible = visible;
     }
 }

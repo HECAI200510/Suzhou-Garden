@@ -42,9 +42,9 @@ public static class GardenApiSettings
         normalized=""; error="";
         if(!Uri.TryCreate((endpoint ?? "").Trim(),UriKind.Absolute,out var uri) ||
            (uri.Scheme!="https" && !(uri.Scheme=="http" && uri.IsLoopback)) || !string.IsNullOrEmpty(uri.UserInfo) || !string.IsNullOrEmpty(uri.Fragment))
-        { error="请填 HTTPS 或本机地址"; return false; }
-        if(string.IsNullOrWhiteSpace(model)) { error="请填写服务商提供的模型名。"; return false; }
-        if(string.IsNullOrWhiteSpace(key) || key.Contains("\r") || key.Contains("\n")) { error="密钥不能为空或含换行"; return false; }
+        { error="仅支持 HTTPS 或本机地址"; return false; }
+        if(string.IsNullOrWhiteSpace(model)) { error="填入服务商提供的模型名"; return false; }
+        if(string.IsNullOrWhiteSpace(key) || key.Contains("\r") || key.Contains("\n")) { error="密钥须填在一行内，不能留空"; return false; }
         var builder=new UriBuilder(uri);
         var path=builder.Path.TrimEnd('/');
         if(path=="") builder.Path="/v1/chat/completions";
@@ -63,13 +63,13 @@ public static class GardenApiSettings
             Endpoint=normalized; Model=model.Trim(); ApiKey=key.Trim(); RememberKey=remember; loaded=true; LoadNotice="";
             return true;
         }
-        catch { error="保存失败，请取消本机记住后重试"; return false; }
+        catch { error="保存失败，取消“本机记住”后重试"; return false; }
     }
     public static void ClearKey()
     {
         EnsureLoaded(); ApiKey=""; RememberKey=false;
         try { File.WriteAllText(ConfigPath,JsonUtility.ToJson(new Saved{endpoint=Endpoint,model=Model,protectedKey=""},true)); }
-        catch { if(File.Exists(ConfigPath)) throw new IOException("本机密钥文件无法清除，请检查目录权限。"); }
+        catch { if(File.Exists(ConfigPath)) throw new IOException("无法清除本机密钥文件，请检查目录权限。"); }
     }
     [StructLayout(LayoutKind.Sequential)] private struct Blob { public int size; public IntPtr data; }
     [DllImport("crypt32.dll",CharSet=CharSet.Unicode,SetLastError=true)] private static extern bool CryptProtectData(ref Blob data,string description,IntPtr entropy,IntPtr reserved,IntPtr prompt,int flags,out Blob output);

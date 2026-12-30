@@ -52,8 +52,8 @@ public class FragmentCombineInteract : DualStateObject, IInteractable
             if (UIManager.Instance)
             {
                 var part = requiredFragments[0];
-                UIManager.Instance.Notify(part.id == "budding_branch" ? "去兴盛时寻找带芽枝条" :
-                    requiredFragments.Count == 1 ? "请先寻找" + part.DisplayName : "还需收集" + prompt);
+                UIManager.Instance.Notify(part.id == "budding_branch" ? "兴盛时才有带芽枝条" :
+                    requiredFragments.Count == 1 ? "还缺" + part.DisplayName : "收集" + prompt);
             }
             return;
         }
@@ -65,7 +65,7 @@ public class FragmentCombineInteract : DualStateObject, IInteractable
         var origin = spawnPoint ? spawnPoint : transform;
         if (combineEffect) Instantiate(combineEffect, origin.position, Quaternion.identity);
         if (combineSound) AudioSource.PlayClipAtPoint(combineSound, origin.position, GardenAudio.Effects);
-        if (UIManager.Instance) UIManager.Instance.Notify("修缮完成");
+        if (UIManager.Instance) UIManager.Instance.NotifyWorldChange("修好了", .85f);
         Destroy(gameObject);
     }
 

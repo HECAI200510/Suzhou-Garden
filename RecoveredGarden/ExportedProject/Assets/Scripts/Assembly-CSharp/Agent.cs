@@ -55,6 +55,24 @@ public class Agent : MonoBehaviour
             if (guide.targeter == visitor.transform) guide.PlaceBeside(visitor);
     }
 
+    // The summit's seats are decorative, so the baked surface continues
+    // underneath them. Keep RB5's landing and sidesteps on the open floor.
+    private static bool OnPavilion(Vector3 p)
+    {
+        return p.y > 15.1f && p.y < 17.5f &&
+               Mathf.Abs(p.x-3.55282f) < 2.7f && Mathf.Abs(p.z+121.98902f) < 2.7f;
+    }
+
+    private static bool ClearOfSeats(Vector3 p)
+    {
+        if (!OnPavilion(p)) return true;
+        float x = p.x - 3.55282f, z = p.z + 121.98902f;
+        float a = .993394f*x - .11475f*z, b = .596073f*x + .80293f*z;
+        const float clearance = .39f;
+        return Mathf.Max(Mathf.Abs(a),Mathf.Abs(b)) <= 1.49f - clearance &&
+               Mathf.Abs(b-a) <= 1.97717f - clearance;
+    }
+
     private void PlaceBeside(Move3D visitor)
     {
         CancelSideStep();
@@ -68,12 +86,14 @@ public class Agent : MonoBehaviour
         var f = Vector3.ProjectOnPlane(root.forward,Vector3.up).normalized;
         var path = new NavMeshPath();
         if (!NavMesh.SamplePosition(step,out var ground,1.45f,filter)) return;
+        float spacing = OnPavilion(ground.position) ? 1.08f : 1.68f;
         float best = float.PositiveInfinity;
         Vector3 spot = default;
         for (int i=0;i<16;i++)
         {
             var side = Quaternion.Euler(0, 80 + i*22.5f, 0) * f;
-            if (!NavMesh.SamplePosition(ground.position + side*1.68f,out var pad,1.12f,filter)) continue;
+            if (!NavMesh.SamplePosition(ground.position + side*spacing,out var pad,1.12f,filter)) continue;
+            if (!ClearOfSeats(pad.position)) continue;
             var delta = pad.position-step;
             float horizontal = Vector3.ProjectOnPlane(delta,Vector3.up).magnitude;
             if (horizontal < .91f || horizontal > 2.22f || Mathf.Abs(delta.y)>.84f ||
@@ -145,7 +165,7 @@ public class Agent : MonoBehaviour
             for (int sign=1; sign>=-1; sign-=2)
             {
                 var wanted = floor.position + right*(sign*.84f-Mathf.Abs(current));
-                if (!NavMesh.SamplePosition(wanted,out var pad,.57f,query) ||
+                if (!NavMesh.SamplePosition(wanted,out var pad,.57f,query) || !ClearOfSeats(pad.position) ||
                     Mathf.Abs(pad.position.y-floor.position.y)>.38f ||
                     NavMesh.Raycast(floor.position,pad.position,out _,query) ||
                     GardenLakeSurface.Depth(pad.position)>Move3D.DeepWater) continue;

@@ -1,3 +1,4 @@
+// Garden.Touch.v1
 using System;
 using TMPro;
 using UnityEngine;
@@ -40,7 +41,11 @@ public class GardenApiSettingsPanel : MonoBehaviour
     {
         if(!parent || parent.Find("AI configuration")) return;
         var ui=Ensure(); ui.ResolveFont();
-        var button=ui.ButtonAt(parent,"AI configuration","AI 设置 F8",Vector2.zero,new Vector2(168,44),Open);
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+        var button=ui.ButtonAt(parent,"AI configuration","问答设置",Vector2.zero,new Vector2(168,44),Open);
+#else
+        var button=ui.ButtonAt(parent,"AI configuration","问答设置",Vector2.zero,new Vector2(168,44),Open);
+#endif
         var rect=button.GetComponent<RectTransform>();
         rect.anchorMin=rect.anchorMax=chat?new Vector2(1,1):Vector2.zero;
         rect.pivot=chat?new Vector2(1,1):Vector2.zero;
@@ -77,12 +82,24 @@ public class GardenApiSettingsPanel : MonoBehaviour
         if(movement) {oldMoveLock=movement.isInputLocked; movement.isInputLocked=true;}
         if(cameraControl) {oldCameraLock=cameraControl.isInputLocked; cameraControl.isInputLocked=true;}
         oldCursorLock=Cursor.lockState; oldCursorVisible=Cursor.visible;
-        Cursor.lockState=CursorLockMode.None; Cursor.visible=true; panel.SetActive(true);
+        Cursor.lockState=CursorLockMode.None; Cursor.visible=true; ShowLayers(false); panel.SetActive(true);
     }
+    private CanvasGroup underlay;
+    private float oldAlpha;
+    private void ShowLayers(bool visible)
+    {
+        if(visible){ if(underlay)underlay.alpha=oldAlpha;underlay=null; return; }
+        BasePanel child=PanelMgr.Instance.GetPanel<SettingPanel>();
+        if(!child)child=PanelMgr.Instance.GetPanel<StartPanel>();
+        if(child && !child.isHide && child.group){
+            underlay=child.group;oldAlpha=1;underlay.alpha=0;
+        }
+    }
+    private void LateUpdate(){ if(IsOpen && underlay)underlay.alpha=0; }
     private void Hide()
     {
         if(!IsOpen) return;
-        panel.SetActive(false); key.text=""; closedFrame=Time.frameCount;
+        panel.SetActive(false); ShowLayers(true); key.text=""; closedFrame=Time.frameCount;
         if(movement) movement.isInputLocked=oldMoveLock;
         if(cameraControl) cameraControl.isInputLocked=oldCameraLock;
         Cursor.lockState=oldCursorLock; Cursor.visible=oldCursorVisible;
@@ -95,6 +112,7 @@ public class GardenApiSettingsPanel : MonoBehaviour
     private TMP_Text TextAt(Transform parent,string name,string text,Vector2 pos,Vector2 size,int fontSize)
     {
         var label=Rect(parent,name,pos,size).gameObject.AddComponent<TextMeshProUGUI>(); label.font=font;
+        if (name=="Label" || name=="Title") GardenLettering.Heading(label);
         label.text=text; label.fontSize=fontSize; label.color=Ink; label.raycastTarget=false; label.richText=false;
         label.alignment=TextAlignmentOptions.MidlineLeft; return label;
     }
@@ -102,7 +120,7 @@ public class GardenApiSettingsPanel : MonoBehaviour
     {
         var r=Rect(parent,name,pos,size); var img=r.gameObject.AddComponent<Image>(); img.color=new Color(.15f,.25f,.21f,.97f);
         img.sprite=GardenDialoguePresentation.RoundedSprite();img.type=Image.Type.Sliced;
-        var button=r.gameObject.AddComponent<Button>(); button.targetGraphic=img; button.onClick.AddListener(action);
+        var button=r.gameObject.AddComponent<Button>(); button.targetGraphic=img; GardenUiMotion.Attach(r.gameObject); button.onClick.AddListener(action);
         var label=TextAt(r,"Label",text,Vector2.zero,size-Vector2.one*8,22); label.alignment=TextAlignmentOptions.Center; label.color=Color.white;
         return button;
     }
@@ -136,7 +154,7 @@ public class GardenApiSettingsPanel : MonoBehaviour
         var shade=Rect(panel.transform,"Dim",Vector2.zero,Vector2.zero); shade.anchorMin=Vector2.zero; shade.anchorMax=Vector2.one;
         shade.gameObject.AddComponent<Image>().color=new Color(.064f,.126f,.104f,1f);
         var card=Rect(panel.transform,"Connection card",Vector2.zero,new Vector2(940,710)); card.gameObject.AddComponent<Image>().color=Paper;
-        TextAt(card,"Title","AI",new Vector2(0,275),new Vector2(800,48),34);
+        // Only display the three field labels and their actions.
         TextAt(card,"Endpoint label","地址",new Vector2(0,196),new Vector2(800,34),22);
         endpoint=InputAt(card,"Endpoint","",151);
         TextAt(card,"Model label","模型",new Vector2(0,98),new Vector2(800,34),22);
@@ -161,6 +179,7 @@ public class GardenApiSettingsPanel : MonoBehaviour
         GardenPaper.Action(notice.transform,"Acknowledge","返回",0,-66,155,48,()=>{notice.SetActive(false);editorCard.SetActive(true);});
         notice.SetActive(false);
         GardenUiMotion.RegisterPanel(card.gameObject);
+        GardenUiMotion.RegisterTree(panel);
         panel.SetActive(false);
     }
 }

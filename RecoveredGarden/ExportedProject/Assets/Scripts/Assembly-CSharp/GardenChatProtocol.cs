@@ -21,11 +21,11 @@ public static class GardenChatProtocol
     }
     public static string ErrorMessage(long status)
     {
-        if(status==401 || status==403) return "请检查密钥及权限";
-        if(status==404) return "请检查地址和模型";
-        if(status==429) return "请稍后重试或检查额度";
-        if(status>=500) return "服务暂不可用";
-        if(status==0) return "连接失败，请检查网络";
-        return "请检查服务配置";
+        if(status==401 || status==403) return "请核对密钥和访问权限";
+        if(status==404) return "找不到服务，检查地址和模型名";
+        if(status==429) return "稍后再试，或查看可用额度";
+        if(status>=500) return "问答服务暂不可用";
+        if(status==0) return "未能连接，请检查网络";
+        return "问答请求失败，请查看设置";
     }
 }

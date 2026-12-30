@@ -1,3 +1,7 @@
+// Garden.Touch.v1
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+using Input=GardenTouchInput;
+#endif
 using UnityEngine;
 
 public class Move3D : MonoBehaviour
@@ -64,6 +68,7 @@ public class Move3D : MonoBehaviour
     private bool preparing, jumping;
     private Vector3 dryRest;
     private bool hasDryRest;
+    private Quaternion entryRotation;
     private float shoreTimer;
     private readonly RaycastHit[] footingHits = new RaycastHit[32];
     private int runLayer = -1, lowLayer = -1, lastAnimation = -1;
@@ -81,6 +86,9 @@ public class Move3D : MonoBehaviour
     {
         nowStatu = E_Status.idle;
         controller = GetComponent<CharacterController>();
+        // At high frame rates a resting gravity step can be shorter than
+        // 1 mm. Let the controller resolve those contacts before pausing.
+        if (controller) controller.minMoveDistance = 0f;
         animator = GetComponent<Animator>();
         if (animator)
         {
@@ -88,6 +96,7 @@ public class Move3D : MonoBehaviour
             lowLayer = animator.GetLayerIndex("Layer2");
         }
         lastSafe = dryRest = spawn = transform.position;
+        entryRotation = transform.rotation;
         hasDryRest = true;
     }
 
@@ -155,9 +164,45 @@ public class Move3D : MonoBehaviour
             : moveDirection * speed;
         // Preserve access to the original sunken stones in the shallows.
         if (!jumping && moving && WaterDepth > .16f) planar *= .66f;
-        var flags = controller.Move((planar + Vector3.up * verticalSpeed) * Time.deltaTime);
+        var flags = controller.Move(GuardSummitStep(controller, (planar + Vector3.up * verticalSpeed) * Time.deltaTime));
         if ((flags & CollisionFlags.Above) != 0 && verticalSpeed > 0) verticalSpeed = 0;
         CheckFooting((flags & CollisionFlags.Below) != 0);
+    }
+
+    // Keep the avatar on the Mesh960 platform. The four side seats sit inside the outer rim.
+    private static Vector3 GuardSummitStep(CharacterController body, Vector3 step)
+    {
+        if (step.x == 0f && step.z == 0f) return step;
+        Transform actor = body.transform;
+        Vector3 p = actor.position;
+        if (p.y < 16f || p.y > 18.25f) return step;
+        float x = p.x - 3.552820f, z = p.z + 121.989017f;
+        if (Mathf.Abs(x) > 2.6f || Mathf.Abs(z) > 2.6f) return step;
+
+        // Local U is normal to the open sides (1/4), T parallel to them.
+        const float cx = -.3973166f, sz = -.9176816f, sin60 = .8660254f;
+        float u = cx*x - sz*z, t = sz*x + cx*z;
+        float a = Mathf.Abs(u), b = .5f*a + sin60*Mathf.Abs(t);
+        Vector3 scale = actor.lossyScale;
+        float radius = body.radius * Mathf.Max(Mathf.Abs(scale.x), Mathf.Abs(scale.z));
+        const float rim = 1.97717f;
+        if (Mathf.Max(a,b) > rim + radius) return step;
+        float side = Mathf.Max(rim - radius, a);
+        float slope = Mathf.Max(1.49f - radius, b);
+
+        // Mirror into a single quadrant. The four wooden seats sit inside
+        // the stone rim. The current pose is always a legal endpoint.
+        u += cx*step.x - sz*step.z;
+        t += sz*step.x + cx*step.z;
+        a = Mathf.Abs(u);
+        float h = Mathf.Abs(t), beyond = .5f*a + sin60*h - slope;
+        if (a <= side && beyond <= 0f) return step;
+        float to = Mathf.Clamp(a - .5f*Mathf.Max(0f,beyond),0f,side);
+        float du = Mathf.Sign(u)*(a-to);
+        float dt = Mathf.Sign(t)*Mathf.Max(0f,h-(slope-.5f*to)/sin60);
+        step.x -= cx*du + sz*dt;
+        step.z -= cx*dt - sz*du;
+        return step;
     }
 
     private void CheckFooting(bool grounded)
@@ -171,7 +216,7 @@ public class Move3D : MonoBehaviour
                 if (GardenLakeSurface.Depth(safe - Vector3.up * FootOffset) > .12f) safe = spawn;
                 WarpToSurface(safe, transform.rotation);
                 lastSafe = transform.position;
-                if (UIManager.Instance) UIManager.Instance.Notify("水深，已回岸边");
+                if (UIManager.Instance) UIManager.Instance.Notify("水太深，已送你回岸边");
             }
             return;
         }
@@ -247,6 +292,16 @@ public class Move3D : MonoBehaviour
         StopMovement();
         if (wasEnabled) controller.enabled = true;
         if (UniversalCamera.Instance) UniversalCamera.Instance.SnapToPlayer();
+    }
+
+    public void ReturnToGate()
+    {
+        // A missed photograph must remain reachable after boarding or reading.
+        // Use the authored scene start, including when continuing an old save.
+        WarpToSurface(spawn, entryRotation);
+        lastSafe = dryRest = spawn;
+        hasDryRest = true;
+        Agent.Rejoin(this);
     }
 
     public void TriggerJumpForce()
@@ -339,7 +394,7 @@ public class Move3D : MonoBehaviour
         if (UIManager.Instance)
         {
             if (focus != null) UIManager.Instance.ShowInteractPrompt(prompt);
-            else if (Maomao.IsPlayerNearAnyRobot) UIManager.Instance.ShowInteractPrompt("B 交谈    I 背包", true);
+            else if (Maomao.IsPlayerNearAnyRobot) UIManager.Instance.ShowInteractPrompt("B 交谈    I 行囊", true);
             else UIManager.Instance.HideInteractPrompt();
         }
         CurrentAction = focus;

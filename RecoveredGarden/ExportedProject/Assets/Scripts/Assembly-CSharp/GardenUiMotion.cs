@@ -17,7 +17,7 @@ public sealed class GardenUiMotion : MonoBehaviour
     private IEnumerator Discover(){yield return null;RegisterScenePanels();ScanControls();}
     public static GardenJellyMotion Attach(GameObject go)
     {
-        if(!go || !(go.transform is RectTransform) || go.GetComponent<Canvas>() || go.GetComponent<Animator>() || go.GetComponent<Animation>())return null;
+        if(!go || go.GetComponent<UnityEngine.UI.InputField>() || go.GetComponent<TMPro.TMP_InputField>() || !(go.transform is RectTransform) || go.GetComponent<Canvas>() || go.GetComponent<Animator>() || go.GetComponent<Animation>())return null;
         var motion=go.GetComponent<GardenJellyMotion>();return motion?motion:go.AddComponent<GardenJellyMotion>();
     }
     public static void RegisterTree(GameObject root)
@@ -27,6 +27,7 @@ public sealed class GardenUiMotion : MonoBehaviour
     public static void RegisterPanel(GameObject root)
     {
         if(!root)return;
+        if(root.GetComponent<StartPanel>()){RegisterTree(root);return;}
         if(root.GetComponent<Canvas>())
         {
             foreach(Transform child in root.transform)if(child.GetComponent<Graphic>() || child.GetComponentsInChildren<Selectable>(true).Length>0)Attach(child.gameObject);
@@ -40,9 +41,9 @@ public sealed class GardenUiMotion : MonoBehaviour
         foreach(var p in Object.FindObjectsOfType<BasePanel>(true))RegisterPanel(p.gameObject);
         foreach(var p in Object.FindObjectsOfType<AlbumManager>(true)){RegisterPanel(p.albumUIPanel);RegisterPanel(p.fullScreenPanel);}
         foreach(var p in Object.FindObjectsOfType<InventoryUI>(true))RegisterPanel(p.inventoryPanel);
-        foreach(var p in Object.FindObjectsOfType<UIManager>(true))RegisterPanel(p.interactUIPanel);
+        // Guide and viewfinder stay fixed while targeting.
         foreach(var p in Object.FindObjectsOfType<Maomao>(true)){RegisterPanel(p.dialoguePanel);RegisterPanel(p.loadingPanel);}
-        foreach(var p in Object.FindObjectsOfType<PhotoSystem>(true))RegisterPanel(p.photoUI);
+        foreach(var p in Object.FindObjectsOfType<PhotoSystem>(true))RegisterTree(p.photoUI);
         foreach(var p in Object.FindObjectsOfType<WipeMiniGameUI>(true))RegisterPanel(p.wipePanel);
         foreach(var p in Object.FindObjectsOfType<VideoReadInteract>(true)){RegisterPanel(p.videoCanvasObject);RegisterPanel(p.nextUIPanel);}
     }

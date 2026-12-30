@@ -1,3 +1,4 @@
+// Garden.Touch.v1
 using TMPro;
 using UnityEngine;
 using UnityEngine.UI;
@@ -29,6 +30,7 @@ public static class GardenDialoguePresentation
                     songFont.fallbackFontAssetTable = new System.Collections.Generic.List<TMP_FontAsset>();
                 if (fallback && fallback != songFont && !songFont.fallbackFontAssetTable.Contains(fallback))
                     songFont.fallbackFontAssetTable.Add(fallback);
+                songFont = GardenLettering.Ink(source,songFont);
             }
         }
         return songFont ? songFont : fallback;
@@ -159,7 +161,11 @@ public static class GardenDialoguePresentation
 
         AddLabel(cardRect, "Garden dialogue title", "园林问答", font, 31, Ink,
             new Vector2(0f, 1f), new Vector2(0f, 1f), new Vector2(0f, 1f), new Vector2(60f, -23f), new Vector2(360f, 45f));
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+        AddLabel(cardRect, "Garden dialogue controls", "左上角退出", font, 17,
+#else
         AddLabel(cardRect, "Garden dialogue controls", "Esc 离开", font, 17,
+#endif
             new Color(.21f, .29f, .22f), new Vector2(0f, 0f), new Vector2(0f, 0f), new Vector2(0f, 0f),
             new Vector2(42f, 7f), new Vector2(450f, 24f));
 
@@ -238,6 +244,7 @@ public static class GardenDialoguePresentation
             sendLabel.font = font;
             sendLabel.fontSize = 20f;
             sendLabel.color = new Color(1f, .98f, .91f);
+            GardenLettering.Heading(sendLabel);
             sendLabel.text = "发 送";
             sendLabel.alignment = TextAlignmentOptions.Center;
         }
@@ -254,7 +261,11 @@ public static class GardenDialoguePresentation
             var launcherImage = button.GetComponent<Image>();
             SkinImage(launcherImage, new Color(.89f, .87f, .77f, 1f), new Color(.68f, .59f, .42f, .8f), 1f);
             var launcherText = button.GetComponentInChildren<TMP_Text>(true);
+#if UNITY_ANDROID || UNITY_IOS || GARDEN_TOUCH_TEST
+            if (launcherText) { launcherText.font = font; launcherText.color = Ink; launcherText.fontSize = 18f; launcherText.text = "设置"; }
+#else
             if (launcherText) { launcherText.font = font; launcherText.color = Ink; launcherText.fontSize = 18f; launcherText.text = "F8 设置"; }
+#endif
         }
 
         GardenUiMotion.RegisterPanel(cardRect.gameObject);

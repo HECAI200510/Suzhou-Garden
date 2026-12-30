@@ -17,6 +17,7 @@ public abstract class BasePanel : MonoBehaviour
         group = GetComponent<CanvasGroup>();
         if (!group) group = gameObject.AddComponent<CanvasGroup>();
         Init();
+        foreach (var label in GetComponentsInChildren<UnityEngine.UI.Text>(true)) GardenLettering.Apply(label);
     }
 
     protected abstract void Init();

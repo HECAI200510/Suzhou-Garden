@@ -37,7 +37,7 @@ public class PlaqueWipeInteraction : DualStateObject, IInteractable
         }
         if (animator && !string.IsNullOrEmpty(wipeSuccessAnimationStateName))
             animator.SetTrigger("WipeFinished");
-        if (UIManager.Instance) UIManager.Instance.Notify("牌匾已拭净");
+        if (UIManager.Instance) UIManager.Instance.NotifyWorldChange("牌匾擦净了", .92f);
         StartCoroutine(Reveal());
     }
 

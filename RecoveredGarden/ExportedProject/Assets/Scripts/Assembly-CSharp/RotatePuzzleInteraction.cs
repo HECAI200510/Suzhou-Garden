@@ -25,6 +25,39 @@ public class RotatePuzzleInteraction : DualStateObject, IInteractable
     private bool climbing;
     public string GetPrompt() => climbing ? null : !completed ? "E 调查机关" : summit ? "E 登山亭" : null;
 
+    protected override void Start()
+    {
+        // The authored moon gate has a removable vine mesh but no collider.
+        // Both sides lead to the original dial, including a v1 save past the gate.
+        if (!isSequential && rewardItem && rewardItem.id == "disk" && obj &&
+            gameObject.scene.name == "level0" && !obj.GetComponent<Collider>() &&
+            obj.TryGetComponent<MeshFilter>(out var mesh) && mesh.sharedMesh)
+        {
+            var scale = obj.transform.lossyScale;
+            var bounds = mesh.sharedMesh.bounds;
+            var block = obj.AddComponent<BoxCollider>();
+            block.center = bounds.center;
+            block.size = new Vector3(Mathf.Min(bounds.size.x, 2.9f / Mathf.Abs(scale.x)),
+                bounds.size.y, .22f / Mathf.Abs(scale.z));
+            var obstacle = obj.AddComponent<UnityEngine.AI.NavMeshObstacle>();
+            obstacle.shape = UnityEngine.AI.NavMeshObstacleShape.Box;
+            obstacle.center = block.center;
+            obstacle.size = block.size;
+            obstacle.carving = true;
+
+            var approach = new GameObject("Moon gate dial");
+            approach.transform.SetParent(obj.transform, false);
+            approach.layer = gameObject.layer;
+            var reach = approach.AddComponent<BoxCollider>();
+            reach.center = block.center;
+            reach.size = block.size + Vector3.forward * (.20f / Mathf.Abs(scale.z));
+            reach.isTrigger = true;
+            approach.AddComponent<GardenDialGate>().dial = this;
+        }
+        base.Start();
+    }
+
+
     public void OnInteract()
     {
         if (completed && summit && !climbing && Move3D.Active && GardenUiInput.Begin(this,false))
@@ -41,7 +74,7 @@ public class RotatePuzzleInteraction : DualStateObject, IInteractable
         climbing = true;
         try { yield return TeleportInteract.Cross(Move3D.Active,summit,fade,.58f); }
         finally { EndAscent(); }
-        if (UIManager.Instance) UIManager.Instance.Notify("T 切换时空寻找剪刀", 3);
+        if (UIManager.Instance) UIManager.Instance.Notify("T 切换兴衰，找剪刀", 3);
     }
 
     private void EndAscent()

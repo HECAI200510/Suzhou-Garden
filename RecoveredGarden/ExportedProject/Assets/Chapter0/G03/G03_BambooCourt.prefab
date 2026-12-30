@@ -1,0 +1,144 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &5635727206748448131
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 3277573160068801802}
+  - component: {fileID: 326568162393639916}
+  m_Layer: 0
+  m_Name: G03_BambooCourt
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &3277573160068801802
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5635727206748448131}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &326568162393639916
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 5635727206748448131}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 37a53aab96daba8488acfd76332231e0, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  sharedFoliage: {fileID: 2100000, guid: bf51b93836e8f2f4d9e03d0d9ac768a0, type: 2}
+  bronzeFace: {fileID: 4800000, guid: 8290d7401ad84ae5beb70f200dd6ea39, type: 3}
+  seed: 32209
+  compact: 0
+  replaceOldPlants: 1
+  path:
+  - {x: -5.42, y: -94.44}
+  - {x: -5.31, y: -95.07}
+  - {x: -5.01, y: -95.67}
+  - {x: -4.56, y: -96.16}
+  - {x: -4, y: -96.53}
+  - {x: -3.45, y: -96.92}
+  - {x: -3.05, y: -97.43}
+  beds:
+  - label: "\u897F \u2022 \u8FCE\u95E8"
+    centre: {x: -0.18, y: -95.28}
+    radius: {x: 1.54, y: 0.59}
+    yaw: 18
+    vigour: 0.77
+    culms: 7
+  - label: "\u897F \u2022 \u4F4E\u68A2"
+    centre: {x: -7.34, y: -98.94}
+    radius: {x: 1.79, y: 0.73}
+    yaw: 63
+    vigour: 0.74
+    culms: 6
+  - label: "\u897F \u2022 \u53E4\u6728\u4E0B"
+    centre: {x: -8.36, y: -96.82}
+    radius: {x: 2.75, y: 1.08}
+    yaw: 13
+    vigour: 1.03
+    culms: 13
+  - label: "\u897F \u2022 \u77F3\u540E"
+    centre: {x: -6.58, y: -101.69}
+    radius: {x: 1.92, y: 1.17}
+    yaw: 37
+    vigour: 0.89
+    culms: 11
+  - label: "\u897F \u2022 \u501F\u5F71"
+    centre: {x: -9.68, y: -104.28}
+    radius: {x: 2.45, y: 0.83}
+    yaw: -13
+    vigour: 1.06
+    culms: 11
+  - label: "\u897F \u2022 \u8FDC\u6797"
+    centre: {x: -14.85, y: -102.98}
+    radius: {x: 3.41, y: 1.31}
+    yaw: 19
+    vigour: 0.97
+    culms: 13
+  - label: "\u4E1C \u2022 \u95E8\u4E0B"
+    centre: {x: 2.21, y: -95.45}
+    radius: {x: 1.03, y: 0.58}
+    yaw: 4
+    vigour: 0.81
+    culms: 6
+  - label: "\u4E1C \u2022 \u4E2D\u5EAD"
+    centre: {x: 2.13, y: -98.17}
+    radius: {x: 1.77, y: 0.81}
+    yaw: -42
+    vigour: 0.92
+    culms: 9
+  - label: "\u4E1C \u2022 \u5939\u77F3"
+    centre: {x: 4.93, y: -100.84}
+    radius: {x: 2.04, y: 0.96}
+    yaw: 51
+    vigour: 1.08
+    culms: 11
+  - label: "\u4E1C \u2022 \u9AD8\u679D"
+    centre: {x: 5.67, y: -96.74}
+    radius: {x: 2.1, y: 0.85}
+    yaw: 9
+    vigour: 1.12
+    culms: 10
+  - label: "\u6677\u540E \u2022 \u5165\u753B"
+    centre: {x: 0.48, y: -103.21}
+    radius: {x: 1.69, y: 0.8}
+    yaw: 22
+    vigour: 0.93
+    culms: 7
+  - label: "\u6677\u540E \u2022 \u98CE\u9699"
+    centre: {x: -4.81, y: -104.27}
+    radius: {x: 1.55, y: 0.7}
+    yaw: -21
+    vigour: 0.96
+    culms: 7
+  - label: "\u6677\u540E \u2022 \u659C\u7167"
+    centre: {x: -1.66, y: -105.28}
+    radius: {x: 1.56, y: 0.42}
+    yaw: 6
+    vigour: 0.68
+    culms: 4
+  - label: "\u4E1C \u2022 \u80CC\u6797"
+    centre: {x: 3.67, y: -104.29}
+    radius: {x: 2.09, y: 0.79}
+    yaw: -17
+    vigour: 1.09
+    culms: 11
