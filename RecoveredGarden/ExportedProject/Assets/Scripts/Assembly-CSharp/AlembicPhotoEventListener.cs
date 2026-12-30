@@ -36,6 +36,7 @@ public class AlembicPhotoEventListener : MonoBehaviour
         StopAllCoroutines();
     }
 
+    // 只有匹配的照壁照片能启动这段复原。重拍或重新启用监听器，都不能再生成一次正在拼合的墙。
     private void HandlePhotoTaken(string targetID)
     {
         if (hasTriggered || (!string.IsNullOrEmpty(requiredTargetID) && targetID != requiredTargetID)) return;

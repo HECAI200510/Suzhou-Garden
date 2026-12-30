@@ -81,6 +81,7 @@ public sealed class GardenJellyMotion : MonoBehaviour, IPointerEnterHandler, IPo
         value=mark?new Vector2(.923f,1.065f):new Vector2(.991f,.982f);
         velocity=mark?new Vector2(.75f,-.48f):new Vector2(.09f,.22f);Apply();
     }
+    // 触发时沿用当前运动状态。改力度后应试一次快速连点，留意文字是否在回弹途中跳回原位。
     public void Pulse()
     {
         if(!isActiveAndEnabled)return;
@@ -103,6 +104,7 @@ public sealed class GardenJellyMotion : MonoBehaviour, IPointerEnterHandler, IPo
         if(IsSettled){value=goal;velocity=Vector2.zero;}
         Apply();
     }
+    // 按钮外观与点击区域分开。题字只跟随约六成半的变形，细笔画在连续回弹时才不会被压扁。
     void Apply()
     {
         if(caption)caption.localScale=new Vector3(captionScale.x*(1+(value.x-1)*.65f),captionScale.y*(1+(value.y-1)*.65f),captionScale.z);

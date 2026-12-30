@@ -49,6 +49,7 @@ public class InventoryManager : MonoBehaviour
     public IEnumerable<ItemData> Used => used;
 
     // Restore both sets before notifying observers. Water levels depend on the entire set.
+    // 手上带着的物件和已经用过的物件分两类恢复。后者决定哪些障碍、碎片和机关在旧档里已经处理过。
     public void Restore(IEnumerable<ItemData> held, IEnumerable<ItemData> consumed)
     {
         inventory.Clear();

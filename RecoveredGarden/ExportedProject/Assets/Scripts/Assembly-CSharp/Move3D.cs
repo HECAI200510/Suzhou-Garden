@@ -170,6 +170,7 @@ public class Move3D : MonoBehaviour
     }
 
     // Keep the avatar on the Mesh960 platform. The four side seats sit inside the outer rim.
+    // 山亭的栏座并不与世界轴平行。这里修正本次移动量，保留沿栏滑动的分量，玩家才有空间走到剪刀旁。
     private static Vector3 GuardSummitStep(CharacterController body, Vector3 step)
     {
         if (step.x == 0f && step.z == 0f) return step;
@@ -281,6 +282,7 @@ public class Move3D : MonoBehaviour
         Warp(marker,rotation);
     }
 
+    // 移动前先暂时关闭角色控制器，清掉起跳和下落的残量。落点确定后再让第三人称镜头跟上。
     public void Warp(Vector3 position, Quaternion rotation)
     {
         bool wasEnabled = controller && controller.enabled;
@@ -294,6 +296,7 @@ public class Move3D : MonoBehaviour
         if (UniversalCamera.Instance) UniversalCamera.Instance.SnapToPlayer();
     }
 
+    // 返门沿用初始出生点。读完书或坐过船仍应能回来补拍之前漏掉的景。
     public void ReturnToGate()
     {
         // A missed photograph must remain reachable after boarding or reading.
@@ -354,6 +357,7 @@ public class Move3D : MonoBehaviour
         return true;
     }
 
+    // 焦点同时决定底部提示和按键对象。连续清除两道藤时，上一条成功通知不应遮住下一次可用动作。
     private void UpdateFocus()
     {
         // One query supplies both the visible prompt and the action for this frame.

@@ -1,0 +1,66 @@
+classDiagram
+    direction TB
+    class StartPanel {
+        Continue()
+        ContinueAfterRead(ok, backup)
+    }
+    class GardenJournal {
+        Snapshot()
+        Commit(data)
+        ResumeAsync(completed)
+        RestoreWorld(data)
+    }
+    class InventoryManager {
+        HasItem(item)
+        RemoveItem(item)
+        Restore(held, consumed)
+    }
+    class GardenUiInput {
+        +bool CanExplore
+        Begin(candidate, pointer, allowPhoto)
+        End(candidate)
+    }
+    class Move3D {
+        UpdateFocus()
+        Interact()
+        Warp(position, rotation)
+    }
+    class IInteractable {
+        <<interface>>
+        GetPrompt()
+        OnInteract()
+    }
+    class RubbleInteraction {
+        requiredTool
+        OnInteract()
+    }
+    class FragmentCombineInteract {
+        requiredFragments
+        OnInteract()
+    }
+    class AlbumManager {
+        SavePhoto(photo)
+        ToggleAlbum()
+    }
+    class PhotoSystem {
+        CheckSubjects()
+        TakePhoto()
+        AdvanceCapture(drain)
+        OnPhotoTakenSuccess
+    }
+    class AlembicPhotoEventListener {
+        requiredTargetID
+        HandlePhotoTaken(targetID)
+    }
+    StartPanel ..> GardenJournal : 续游
+    GardenJournal ..> Move3D : 放回站位
+    GardenJournal ..> InventoryManager : 恢复物品
+    GardenJournal ..> AlbumManager : 回填照片
+    Move3D ..> GardenUiInput : 查询输入权
+    Move3D ..> IInteractable : 读取提示并交互
+    IInteractable <|.. RubbleInteraction
+    IInteractable <|.. FragmentCombineInteract
+    RubbleInteraction ..> InventoryManager : 检查工具
+    FragmentCombineInteract ..> InventoryManager : 检查碎片
+    PhotoSystem ..> AlbumManager : 先入册
+    AlembicPhotoEventListener ..> PhotoSystem : 订阅拍摄成功

@@ -1,0 +1,33 @@
+sequenceDiagram
+    autonumber
+    actor P as 玩家
+    participant C as 相机
+    participant F as PhotoSystem
+    participant A as AlbumManager
+    participant W as 照壁监听器
+    P->>C: R 切入取景
+    C-->>F: 当前模式与视点
+    P->>F: 按快门
+    F->>F: CheckSubjects 检查距离、射线与遮挡
+    alt 没有合适目标
+        F-->>P: 提示调整视角或位置
+    else 识别有效目标
+        F->>F: RenderShot 固定画面与题材
+        alt 异步回读
+            F->>F: 后续帧等待像素就绪
+        else 回读失败
+            F->>F: ReadNow 读取原目标
+        end
+        F->>F: 编码照片
+        alt 编码或入册失败
+            F-->>P: 清理资源并允许重试
+        else 照片可用
+            F->>A: SavePhoto
+            A->>A: 保存照片，按题材去重
+            F-->>W: OnPhotoTakenSuccess
+            opt 首次匹配照壁
+                W->>W: 播放墙体复原
+                W-->>P: 新的遮挡改变游线
+            end
+        end
+    end

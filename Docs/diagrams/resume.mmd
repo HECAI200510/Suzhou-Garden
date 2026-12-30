@@ -1,0 +1,26 @@
+stateDiagram-v2
+    direction TB
+    [*] --> Menu
+    state "标题页可操作" as Menu
+    state "等待主档读取" as Primary
+    state "检查备份" as Backup
+    state "校验记录及引用" as Check
+    state "分批准备植被" as Preparation
+    state "回填物件与影册" as Restore
+    state "恢复时态和视角" as Enter
+    state "恢复菜单输入" as Failed
+    state "世界可操作" as Explore
+    Menu --> Primary: 继续
+    Primary --> Check: 读到主档
+    Primary --> Backup: 缺失或读取失败
+    Backup --> Check: 读到备份
+    Backup --> Failed: 无可读内容
+    Check --> Backup: 主档无效
+    Check --> Failed: 备份无效
+    Check --> Restore: 校验通过
+    Restore --> Preparation: 兴盛存档
+    Preparation --> Enter: 准备结束
+    Restore --> Enter: 衰败存档
+    Enter --> Explore
+    Failed --> Menu
+    Explore --> [*]

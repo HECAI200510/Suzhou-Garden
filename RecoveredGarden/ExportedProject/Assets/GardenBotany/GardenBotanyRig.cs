@@ -455,6 +455,7 @@ public sealed class GardenBotanyRig : MonoBehaviour
         preparingTable=false;fallenTile=null;
     }
     bool beforeApply;
+    // 兴盛存档的植被分批准备，维持标题页遮盖。最后一批和正式显景挤到同一帧，会让第一次移动前出现停顿。
     internal bool PrepareBeforeApply()
     {
         if(!HoldTitleForGarden || !dormantBuilt || !dormant || !canopy)return false;

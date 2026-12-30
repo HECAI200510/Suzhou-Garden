@@ -1,25 +1,31 @@
-# 游园：修缮志 · 苏州园林
+# 游园：修缮志 · 第零章
 
-## 导出 Windows 试玩版
+![月门版开始页](Docs/images/portal.jpg)
 
-从菜单 Garden 选择「构建 Windows 演示版」，在空目录中保存 GardenWalk.exe。参见 [换机与构建](PORTABILITY.md)。
+一堵塌墙，能让人一眼望穿后院。把它修好，反倒要绕个弯。到山亭再试试减法，剪去挡眼的两枝藤，园外的塔就进来了。
 
-在园林中游览、拍摄和修缮，透过窗洞取景，完成牌匾、石景和书斋等互动。
+这是苏州园林探索解谜游戏《游园》的月门版工程。玩家在兴盛与衰败之间行走，借工具、补花窗、修断桥，用相机记录六种造景。整座园子是《修缮志》的第零章。
 
-[下载与试玩](https://github.com/HECAI200510/Suzhou-Garden/releases/tag/snapshot-2026-12-25) · [换机与维护](PORTABILITY.md) · [全部项目](https://github.com/HECAI200510/Game-Projects)
+## 先打开这里
 
-**Unity 2022.3.62f3**　`RecoveredGarden/ExportedProject`　`Assets/Scenes/level0.unity`
+1. 选择分支 `codex/chapter-zero-moon-gate`，使用 Unity 2022.3.62f3。
+2. 在 Unity Hub 添加 [RecoveredGarden/ExportedProject](RecoveredGarden/ExportedProject)。
+3. 打开 [level0.unity](RecoveredGarden/ExportedProject/Assets/Scenes/level0.unity)，点击播放。开始页会自动叠加独立的月门场景。
+4. 进入教学，或直接开始。用 WASD 行走，E 互动，T 换时，R 开关相机，左键拍照，Tab 看影册，F5 保存。
 
-从已有 Windows 游戏包恢复的工程已修复台阶、坡面、树冠和墙体碰撞，补齐了亭前石阶、伙伴让路、修缮、影册、翻页和手动存档。按 T 切换时空，R 取景，Tab 看影册，站稳后按 F5 保存。
+## 文档与图纸
 
-## 快速开始
+| 想了解什么 | 去哪里看 |
+| --- | --- |
+| 目标、规则、八处游线和六景 | [游戏设计书 GDD](Docs/GDD.md) · [游玩流程图](Docs/diagrams/flow.svg) |
+| 美术、镜头、交互和声音 | [场景与体验设计](Docs/Design.md) |
+| 类之间的依赖及关键调用顺序 | [软件设计与 UML](Docs/Architecture.md) · [类图](Docs/diagrams/classes.svg) · [快门时序图](Docs/diagrams/photo.svg) · [续游状态图](Docs/diagrams/resume.svg) |
+| 编辑图纸 | [Mermaid 源文件与 SVG](Docs/diagrams) |
+| 从源码准备两端构建 | [打开与构建](Docs/Build.md) · [减重与构建工具](Tools/MoonBuild) |
+| 验收边界、包体及测试方法 | [测试与复测](Docs/QA.md) · [八轮菜单数据](Docs/data/menu.csv) |
 
-只看演示时解压 Garden-Showcase.zip，双击 Garden/Garden-Showcase.html，左右键翻看 30 张实机截图。试玩要先取得源码，双击「打开游园工程.cmd」或在 Unity 中打开 level0.unity 进入播放模式。
+## 交接边界
 
-用 Unity Hub 添加 RecoveredGarden/ExportedProject，打开 Assets/Scenes/level0.unity。首次导入网格和贴图耗时较长。
+工程保留可编辑资源。769 项发行替代资源单独存放，构建工具只对仓库外的工作副本操作。首次导入会重新生成 Unity 缓存。当前仓库内容不包含签名私钥、聊天配置、玩家进度或新生成的发行包。
 
-工程由现有版本恢复。Review2026 中的脚本记录恢复与维护过程，日常打开工程无需重跑恢复脚本。旧工程目录和本机玩家存档不随仓库迁移。
-
-## 2026.12.27.1 · 存档备份修复
-
-想接着上次的进度玩，请选「继续游园」。主档损坏时会尝试上一份备份。直接开新局再保存时，坏主档也不会顶掉已有备份。沿用 v1 存档格式。详见[改动、换机和离线自检](Review2026/JournalChecks/README.md)。
+[上一维护版本](https://github.com/HECAI200510/Suzhou-Garden/tree/dac0994) 的资料仍可查阅。仓库里更早的演示、启动器和换机说明按原历史保留，月门版请使用上面的入口。

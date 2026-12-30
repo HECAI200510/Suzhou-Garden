@@ -6,6 +6,7 @@ public class RubbleInteraction : DualStateObject, IInteractable
     public GameObject gateToOpen;
     private string missing, action;
 
+    // 两处藤障各自判定、共用一把剪刀。提示和执行必须读取同一份背包状态。
     public string GetPrompt()
     {
         if (!requiredTool || !InventoryManager.Instance) return null;

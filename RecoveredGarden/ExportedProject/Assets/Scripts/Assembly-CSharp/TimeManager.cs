@@ -52,6 +52,7 @@ public class TimeManager : MonoBehaviour
         StartCoroutine(SwitchTimeRoutine());
     }
 
+    // 淡到最暗时切换整座园子的状态。让出一帧后再显景，禁用或中断也要交还输入权。
     private IEnumerator SwitchTimeRoutine()
     {
         if (IsSwitching || !GardenUiInput.Begin(this, false)) yield break;
@@ -67,6 +68,7 @@ public class TimeManager : MonoBehaviour
         if (UIManager.Instance) UIManager.Instance.NotifyWorldChange(CurrentState == TimeState.Decay ? "衰败时" : "兴盛时", 1.35f);
     }
 
+    // 先通知双态物件，再同步物理变换。换时以后立刻按互动键，射线应看到新墙面和新水位下的碰撞体。
     public void ApplyState(TimeState state)
     {
         CurrentState = state;

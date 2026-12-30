@@ -58,6 +58,7 @@ public sealed class GardenScrollView : MonoBehaviour, IBeginDragHandler, IDragHa
         waitForArrows=false;
     }
 
+    // 从标题页和园内问号打开的是同一卷书。关闭时应回到来处，打开教学本身不能改变游玩进度。
     public static bool Open(StartPanel panel = null)
     {
         if (BlocksInput || GardenApiSettingsPanel.BlockGameplayInput || GardenUiInput.IsTyping ||
@@ -136,6 +137,7 @@ public sealed class GardenScrollView : MonoBehaviour, IBeginDragHandler, IDragHa
         }
     }
 
+    // 一卷只复用一张解码纹理。读完便释放页图的 TextAsset，后续按需载入，避免手机同时保留整册像素。
     void Bind(string key)
     {
         var data = Resources.Load<TextAsset>(Root+key);
@@ -224,6 +226,7 @@ public sealed class GardenScrollView : MonoBehaviour, IBeginDragHandler, IDragHa
         if (sheet.localScale!=scale) sheet.localScale=scale;
     }
 
+    // 传入的页码从 1 起算。目录使用独立图片键 Index，九个章节的跳转表另存为 IndexStarts。
     void Show(int page,bool directory)
     {
         Bind(directory ? "Index" : keys[page-1]);
@@ -252,6 +255,7 @@ public sealed class GardenScrollView : MonoBehaviour, IBeginDragHandler, IDragHa
         }
     }
 
+    // 连按、点按和拖动可能在同一帧结束。统一在这个入口确认翻页，别再从触屏回调单独递增页码。
     void Navigate(int page,bool directory)
     {
         if (!ready || current!=this || lastAction==Time.frameCount || page<1 || page>keys.Length ||
@@ -326,6 +330,7 @@ public sealed class GardenScrollView : MonoBehaviour, IBeginDragHandler, IDragHa
     }
     void OnApplicationFocus(bool focused){finger=int.MinValue;lastAction=Time.frameCount;}
 
+    // 收卷后要解除图片绑定、清理本次阅读的资源，并让同帧的余下输入失效。
     public static void Close()
     {
         if(!current)return;

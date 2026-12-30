@@ -1,0 +1,27 @@
+flowchart TD
+    Title([月门 · 开始页]) --> Choice{怎样进园}
+    Choice -->|教学| Scroll[选目录 · 读手卷]
+    Scroll -->|收卷| Title
+    Choice -->|新游| Walk[走近目标 · 看清缺口]
+    Choice -->|继续| Load{主档或备份可读}
+    Load -->|恢复成功| Walk
+    Load -->|均不可用| Title
+    Walk --> Need{眼下还缺什么}
+    Need -->|工具或材料| Time[换时 · 拾取 · 回到原处]
+    Time --> Walk
+    Need -->|机关或断路| Repair[拼窗 · 补桥 · 拭匾 · 解盘]
+    Repair --> Walk
+    Need -->|构图| Lens[举镜 · 调整位置]
+    Lens --> Visible{距离、方向和遮挡合适}
+    Visible -->|移动或绕行| Lens
+    Visible -->|可以拍摄| Save[按快门 · 照片入册]
+    Save -->|照壁首次匹配| Wall[补好照壁 · 绕墙前进]
+    Wall --> Walk
+    Save -->|继续找景| Walk
+    Save --> Read[翻影册 · 去书斋对照]
+    Read -->|有遗漏，返门补拍| Walk
+    Read -->|本次到此| End([存档 · 离园])
+    classDef special fill:#164e45,color:#fff,stroke:#164e45
+    classDef choice fill:#f5e5c9,stroke:#92643a
+    class Title,End,Save special
+    class Choice,Need,Load,Visible choice

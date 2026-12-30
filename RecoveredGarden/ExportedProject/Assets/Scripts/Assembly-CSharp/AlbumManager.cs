@@ -72,6 +72,7 @@ public class AlbumManager : MonoBehaviour
         if (key || legacy) ToggleAlbum();
     }
 
+    // 影册按拍摄顺序收照片，六景进度按题材计数。同一扇漏窗拍两遍，也只占六景中的一项。
     public void SavePhoto(PhotoData photo)
     {
         if (photo == null) return;

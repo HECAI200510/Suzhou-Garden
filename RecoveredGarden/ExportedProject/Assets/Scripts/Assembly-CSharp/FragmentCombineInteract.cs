@@ -44,6 +44,7 @@ public class FragmentCombineInteract : DualStateObject, IInteractable
         return prompt;
     }
 
+    // 碎片是否凑齐由持有物决定。改动碎片数量时，同步检查场景摆放、提示、教学页和旧档恢复。
     public void OnInteract()
     {
         if (GetPrompt() == null) return;

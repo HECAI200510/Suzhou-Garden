@@ -64,6 +64,7 @@ public static class GardenUiInput
 #endif
     }
 
+    // 每个弹层持有自己的输入权。相机处在取景模式时，只有显式允许的界面才能接手。
     public static bool Begin(MonoBehaviour candidate, bool pointer, bool allowPhoto = false)
     {
         if (!candidate) return false;
@@ -83,6 +84,7 @@ public static class GardenUiInput
         return true;
     }
 
+    // 只让原持有者交还输入。关闭按钮的这一帧仍要拦住世界操作，否则合卷的点击可能顺手拍下一张照片。
     public static void End(MonoBehaviour candidate)
     {
         if (!OwnedBy(candidate)) return;

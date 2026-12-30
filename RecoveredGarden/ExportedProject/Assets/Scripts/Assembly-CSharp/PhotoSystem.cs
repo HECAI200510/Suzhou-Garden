@@ -118,6 +118,7 @@ public class PhotoSystem : MonoBehaviour
         TopLabel(currentTarget?actionLabel:"");
     }
 
+    // 先查视线中央，再检查边缘采样。窗格中间常是空的，仅靠一根中心射线会漏掉已经对正的窗框。
     public void CheckSubjects()
     {
         currentTarget = null;
@@ -173,6 +174,7 @@ public class PhotoSystem : MonoBehaviour
         }
     }
 
+    // 命中取景目标后，还要排除镜头到目标之间的实墙。目标自身的子碰撞体不能把自己判成遮挡。
     private bool Occluded(Ray ray, float distance, PhotoTarget target)
     {
         int count;
@@ -249,6 +251,7 @@ public class PhotoSystem : MonoBehaviour
     private static PhotoSystem capturing;
     internal static bool IsCapturing => capturing && capturing.pending != null;
 
+    // 快门时锁定取景内容。随后的回读和图像编码可以跨帧，不能再去读玩家已经移动过的实时相机。
     private void RenderShot(Capture shot)
     {
         int width = Mathf.Max(1,mainCamera.pixelWidth);
@@ -289,6 +292,7 @@ public class PhotoSystem : MonoBehaviour
         }
     }
 
+    // 异步回读不可用或失败时保留同步路径。影册接受照片后才发出成功事件，照壁等机关据此响应。
     private void AdvanceCapture(bool drain)
     {
         var shot = pending;
@@ -332,6 +336,7 @@ public class PhotoSystem : MonoBehaviour
         Debug.LogWarning("Garden photo failed: " + error.GetType().Name + " " + error.Message);
     }
 
+    // 正常完成、切到后台和失败清理共用这份资源。放开下一次快门前归还本次拍摄占用的目标纹理。
     private void ClearCapture()
     {
         var shot = pending;
@@ -350,6 +355,7 @@ public class PhotoSystem : MonoBehaviour
     private void OnApplicationPause(bool paused) { if (paused) AdvanceCapture(true); }
     private void OnDisable() => ClearCapture();
 
+	// 这些标识还用于老存档和影册计数。改赏析文字可以保留原标识，改名则需同时处理已有存档。
 	public static string GetAnnotationByID(string targetID)
 	{
 		return targetID switch

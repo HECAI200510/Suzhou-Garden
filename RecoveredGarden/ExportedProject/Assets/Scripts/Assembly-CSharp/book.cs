@@ -43,6 +43,7 @@ public class book : MonoBehaviour
     public void PlayAnimation() => Turn(1);
     public void Previous() => Turn(-1);
 
+    // 六幅跨页共用五段翻页动画。相邻页能正放或倒放，首尾循环没有独立过渡片段。
     private void Turn(int direction)
     {
         if (!animator || turning || !isActiveAndEnabled || Time.frameCount == openedFrame) return;
@@ -220,6 +221,7 @@ public sealed class GardenBookPaper08 : BaseMeshEffect
         }
     }
 
+    // 按当前真正显示的 Sprite 决定纸面文字。倒翻收尾会校正一次画面，仅按目标页码排字会短暂串页。
     internal void Sync()
     {
         if (!paper) return;

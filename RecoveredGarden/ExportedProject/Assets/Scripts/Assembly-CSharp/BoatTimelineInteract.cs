@@ -30,6 +30,7 @@ public class BoatTimelineInteract : DualStateObject, IInteractable
 
     public string GetPrompt() => riding ? null : "E 乘船";
 
+    // 登船前保存父节点、脚下位置和摄像机开关。若过场提前停止，也能把玩家送回可操作的位置。
     public void OnInteract()
     {
         if (riding || !boatDirector || !boatDirector.playableAsset || !playerSeat ||
@@ -74,6 +75,7 @@ public class BoatTimelineInteract : DualStateObject, IInteractable
             Disembark(true);
     }
 
+    // 只有时间轴自然到站才算抵达。禁用组件走另一条下船路径，不能把中断误记为成功过河。
     private void Arrive(PlayableDirector director) => Disembark(true);
 
     private void Disembark(bool atDock)

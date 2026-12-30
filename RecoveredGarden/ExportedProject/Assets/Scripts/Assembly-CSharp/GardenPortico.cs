@@ -22,6 +22,7 @@ public sealed class GardenPortico : MonoBehaviour
 
     // Give the first presented frame a full-bleed background even while the
     // additive scene is joining. Only the sheet moves, never level0 or its camera.
+    // 主场景一直保留世界和存档服务。门景用叠加加载，进园时只卸载这一层，避免重建整座园子。
     public static void Show()
     {
         if (active || loading) return;
@@ -70,6 +71,7 @@ public sealed class GardenPortico : MonoBehaviour
         rect.offsetMin=rect.offsetMax=Vector2.zero;
         var layer=go.AddComponent<T>();layer.raycastTarget=false;return layer;
     }
+    // 屏幕宽高比变化时重算纸幅。月门与题字必须使用同一套参考尺寸，超宽屏也要检查按钮是否仍对得上。
     static void Fit()
     {
         if(!image || !painting || Screen.width<1 || Screen.height<1)return;
@@ -104,6 +106,7 @@ public sealed class GardenPortico : MonoBehaviour
         if(SceneManager.GetActiveScene()!=gameObject.scene && gameObject.scene.isLoaded)
             SceneManager.UnloadSceneAsync(gameObject.scene);
     }
+    // 门景的绘画由 JPEG 临时解码而来。场景卸载时同时释放纹理，避免回到菜单时又多留一张画。
     void OnDestroy()
     {
         if(active!=this)return;

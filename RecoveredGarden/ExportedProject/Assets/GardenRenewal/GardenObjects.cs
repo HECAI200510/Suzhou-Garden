@@ -71,6 +71,7 @@ public sealed class GardenObjects:MonoBehaviour {
   geometry.Add(id,s);
   return true;
  }
+ // 从二进制流写顶点后要显式恢复包围盒。曾经出现网格有面却整片消失，原因是视锥拿到了零尺寸边界。
  Mesh CreateMesh<T>(string id,NativeArray<Vertex> data,NativeArray<T> indices) where T:struct{
   var mesh=new Mesh{name="Jiangnan | "+id};
   mesh.hideFlags=HideFlags.DontSave;
@@ -160,6 +161,7 @@ public sealed class GardenObjects:MonoBehaviour {
 #endif
   return r;
  }
+ // 替换美术网格时沿用原交互根节点。剪藤和拾取都要能一次收走近景、远景两套模型，重进也不能复生。
  void Place(string id,MeshRenderer src,Vector3 p, Quaternion orient, Vector3 extents,bool replace=true) {
   int key=id=="weave" ? Routes.Length+2 : src ? slot : Routes.Length+(id=="lamp" ? 0 : 1);
   var cached=Reusable[key];

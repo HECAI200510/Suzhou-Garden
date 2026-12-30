@@ -125,6 +125,7 @@ public sealed class GardenJournal : MonoBehaviour
     private Action<bool> onWritten;
     public bool IsSaving => write != null;
 
+    // 在主线程上把背包、相机记录和场景状态取成快照。写盘线程不再访问任何仍可能变化的 Unity 对象。
     private Checkpoint Snapshot()
     {
         bool paused = GardenUiInput.OwnedBy(GetComponent<GardenPause>());
@@ -164,6 +165,7 @@ public sealed class GardenJournal : MonoBehaviour
         };
     }
 
+    // 先写临时文件，再替换主档。若刚从备份恢复，切勿拿损坏的旧主档覆盖仅存的可读备份。
     private static void Commit(Checkpoint data)
     {
         string temp = data.path + ".tmp";
@@ -294,6 +296,7 @@ public sealed class GardenJournal : MonoBehaviour
         if (write != null) FinishWrite();
     }
 
+    // 先核对物品和机关引用，避免只恢复了半座园子。新增可存物件时，也要在这里考虑旧档中缺失的情况。
     private void Validate(Visit v)
     {
         if (v == null || !(v.position.sqrMagnitude < 1000*1000) || v.position.y < -6 ||
@@ -420,6 +423,7 @@ public sealed class GardenJournal : MonoBehaviour
         return false;
     }
 
+    // 按主档、备份的顺序读取。把磁盘等待和场景恢复分开，读完文件并不意味着此刻已经能走动。
     public System.Collections.IEnumerator ResumeAsync(Action<bool,bool> completed)
     {
         if (IsSaving || IsResuming || !CanResume) { completed(false,false); yield break; }
@@ -492,6 +496,7 @@ public sealed class GardenJournal : MonoBehaviour
         EnterRestoredGarden(data.visit);
     }
 
+    // 先复原解谜进度和物件可见性，再落下角色。若顺序颠倒，可能把玩家放回尚未清掉的障碍里。
     private void RestoreWorld(Progress data)
     {
         var v = data.visit;
@@ -534,6 +539,7 @@ public sealed class GardenJournal : MonoBehaviour
 
     }
 
+    // 在恢复完环境后再交还视角。复测时应同时检查续游首帧、第一步和紧接着打开的取景器。
     private void EnterRestoredGarden(Visit v)
     {
         TimeManager.Instance.ApplyState(v.era);

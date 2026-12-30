@@ -20,6 +20,7 @@ public class StartPanel : BasePanel
     private bool Available => isActiveAndEnabled && !isHide && !resuming && group && group.interactable &&
         !GardenUiInput.Playing && !GardenApiSettingsPanel.BlockGameplayInput && !GardenScrollView.BlocksInput;
 
+    // 无存档时只布置新游入口。有主档或备份才显示“继续”，直到点击后才验证内容是否仍然可读。
     protected override void Init()
     {
         speed=6.5f;
@@ -175,6 +176,7 @@ public class StartPanel : BasePanel
         }
     }
 
+    // 先锁住菜单再异步读取。连续点击两次应只触发一次恢复，失败时由回调重新放行。
     private void Continue()
     {
         if (!Available || !GardenJournal.Instance) return;
@@ -183,6 +185,7 @@ public class StartPanel : BasePanel
         StartCoroutine(GardenJournal.Instance.ResumeAsync(ContinueAfterRead));
     }
 
+    // 入口上的“失效”只说明本次读取失败。这里保留开始新游的选择，不主动清除旧文件。
     private void ContinueAfterRead(bool ok, bool backup)
     {
         resuming = false;
